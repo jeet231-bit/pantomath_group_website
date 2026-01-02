@@ -32,7 +32,7 @@ const Header = () => {
             About Us <span className="arrow"><img src={bottomangle} alt="" /></span>
             <div className="dropdown">
               <div className="dropdown-inner">
-                <a href="/aboutus">Who We Are</a>
+                <a href="/about">Who We Are</a>
                 <a href="/leadership">Leadership</a>
               </div>
             </div>
