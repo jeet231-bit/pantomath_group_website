@@ -1,8 +1,8 @@
 import React, { useState } from "react";
-import Headlogo from "../assets/images/headlogo.png";
-import bottomangle from "../assets/images/bottomangle.png";
-import DiagArrowicn from "../assets/images/arrowicn.png";
-import greyarrowicn from "../assets/images/greyarrowicn.png";
+import Headlogo from "../assets/images/pantomath-headLogo.svg";
+import bottomangle from "../assets/images/arrow-downWh.svg";
+import DiagArrowicn from "../assets/images/arrow-downMb.svg";
+import greyarrowicn from "../assets/images/arrow-downMb.svg";
 
 
 const Header = () => {

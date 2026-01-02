@@ -1,0 +1,21 @@
+@font-face {
+    font-family: "Amplitude";
+    src: url("../fonts/Amplitude-Regular.woff2") format("woff2"),
+        url("../fonts/Amplitude-Regular.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --font-amplitude: "Amplitude", sans-serif;
+
+    --fs-48: 48px;
+    --lh-55: 55px;
+
+    --fs-40: 40px;
+    --lh-48: 48px;
+
+    --fs-16: 16px;
+    --lh-23: 23px;
+}

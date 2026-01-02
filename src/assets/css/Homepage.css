@@ -1,7 +1,7 @@
 .homepage-banner {
   position: relative;
   width: 100%;
-  height: 100vh;
+  height: 120vh;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -52,23 +52,33 @@
   height: auto;
 }
 
-/* BOTTOM OVERLAY STRIP */
+/* Bottom overlay container */
 .banner-bottom-strip {
   position: absolute;
   bottom: 40px;
   left: 80px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  width: calc(100% - 160px);
+  color: #ffffff;
   font-family: "Amplitude";
   font-weight: 400;
   font-size: 16px;
   line-height: 23px;
-  color: #ffffff;
 }
 
-.banner-slider-separator {
-  opacity: 0.6;
+/* First column title with top border */
+.banner-slider-title {
+  padding-top: 12px;
+  border-top: 2px solid #D99BCF;
+  text-align: center;
+}
+
+/* Second column title */
+.banner-slider-subtitle {
+  padding-top: 14px;
+  text-align: center;
 }
 
 /* RESPONSIVE */
@@ -90,13 +100,328 @@
   }
 
   .banner-bottom-strip {
+    grid-template-columns: 1fr;
+    gap: 16px;
     left: 24px;
-    bottom: 24px;
-    flex-wrap: wrap;
+    width: calc(100% - 48px);
   }
 
   .banner-main-title {
     font-size: 36px;
     line-height: 44px;
+  }
+}
+
+/* ================= HEADER BASE ================= */
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  background: transparent;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 80px;
+}
+
+.head-logo img {
+  height: 42px;
+}
+
+/* ================= DESKTOP NAV ================= */
+.desktop-only {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.nav-item {
+  position: relative;
+  font-family: "Amplitude";
+  font-size: 16px;
+  line-height: 23px;
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-item a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Arrow */
+.arrow img {
+  width: 12px;
+}
+
+/* ================= DROPDOWN ================= */
+.has-sub:hover .dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 260px;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(6px);
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+.dropdown-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dropdown-inner a {
+  color: #ffffff;
+  font-family: "Amplitude";
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.dropdownfstchld {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ================= MOBILE ================= */
+.hamburger {
+  display: none;
+  font-size: 26px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+/* ================= MOBILE MENU ================= */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.95);
+  padding: 100px 24px 24px;
+  overflow-y: auto;
+}
+
+.mobile-item-outer {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.mobile-item {
+  font-family: "Amplitude";
+  font-size: 16px;
+  color: #ffffff;
+  padding: 16px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.mobile-arrow img {
+  width: 14px;
+  transition: transform 0.3s ease;
+}
+
+.mobile-arrow.rotate img {
+  transform: rotate(180deg);
+}
+
+.mobile-submenu {
+  display: none;
+  flex-direction: column;
+  padding-left: 12px;
+  padding-bottom: 12px;
+}
+
+.mobile-submenu.show {
+  display: flex;
+}
+
+.mobile-submenu a {
+  font-family: "Amplitude";
+  font-size: 14px;
+  color: #ffffff;
+  padding: 10px 0;
+  text-decoration: none;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .desktop-only {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .navbar {
+    padding: 20px 24px;
+  }
+}
+
+/* ================= FOOTER BASE ================= */
+.footer {
+  background: #ffffff;
+  border-top: 4px solid #8B307C;
+  font-family: "Amplitude";
+  color: #000000;
+}
+
+/* ================= MAIN GRID ================= */
+.footer-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1.6fr;
+  gap: 15px;
+  padding: 80px 80px 60px;
+  align-items: start;
+}
+
+/* ================= MENU COLUMNS ================= */
+.footer-column h4 {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column li {
+  margin-bottom: 12px;
+}
+
+.footer-column a {
+  font-size: 14px;
+  color: #000000;
+  text-decoration: none;
+}
+
+/* ================= LOGO + CONTACT COLUMN ================= */
+.footer-column-logo {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.logo-section img {
+  width: 200px;
+}
+
+/* ================= CONTACT INFO ================= */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.contact-row img {
+  width: 18px;
+  margin-top: 4px;
+}
+
+.contact-row p,
+.contact-row a {
+  font-size: 14px;
+  line-height: 22px;
+  color: #000000;
+  text-decoration: none;
+}
+
+/* ================= EMAIL SUBSCRIPTION ================= */
+.email-subscription {
+  display: flex;
+  margin-top: 8px;
+  box-shadow: 50px 40px 90px 0px #00000012;
+  border-radius: 12px;
+}
+
+.email-subscription input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  outline: none;
+}
+
+.email-subscription button {
+  background: #8B307C;
+  color: #ffffff;
+  border: none;
+  padding: 0 20px;
+  cursor: pointer;
+}
+
+/* ================= SOCIAL ROW ================= */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 32px 0;
+}
+
+.social-icons img {
+  width: 22px;
+}
+
+/* ================= COPYRIGHT STRIP ================= */
+.footer-copy {
+  background: #8B307C;
+  color: #ffffff;
+  text-align: center;
+  padding: 16px 24px;
+  font-size: 13px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 60px 40px;
+  }
+
+  .footer-column-logo {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    padding: 48px 24px;
+  }
+
+  .social-icons {
+    padding: 24px 0;
   }
 }

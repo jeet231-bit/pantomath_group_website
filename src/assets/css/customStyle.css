@@ -1,0 +1,63 @@
+/* Transparent header overlay */
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    background: transparent;
+}
+
+/* Navbar alignment */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 80px;
+}
+
+/* Desktop navigation text */
+.nav-links .nav-item,
+.nav-links a {
+    color: #ffffff;
+    font-family: "Amplitude";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 23px;
+    text-decoration: none;
+}
+
+/* Dropdown background on transparent header */
+.dropdown {
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(6px);
+}
+
+/* Dropdown links */
+.dropdown a {
+    color: #ffffff;
+}
+
+/* Logo sizing consistency */
+.head-logo img {
+    height: 40px;
+}
+
+/* Hamburger for mobile */
+.hamburger {
+    color: #ffffff;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Mobile menu overlay */
+.mobile-menu {
+    background: rgba(0, 0, 0, 0.9);
+    backdrop-filter: blur(8px);
+}
+
+/* Mobile menu links */
+.mobile-item,
+.mobile-submenu a {
+    color: #ffffff;
+}
