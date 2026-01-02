@@ -12,12 +12,26 @@
 
     --fs-48: 48px;
     --lh-55: 55px;
-
     --fs-40: 40px;
     --lh-48: 48px;
-
     --fs-16: 16px;
     --lh-23: 23px;
+    --font-fira: 'Fira Sans', sans-serif;
+    --head-txt-clr: #4B5963;
+    --head-hover-bgclr: #8B307C;
+    --light-grey: #E5E7EB;
+    --light-pink-bg: #F4EDF1;
+    --p-tag-color: #4B5963;
+    --comn-title-spanclr: #776B7A;
+}
+
+* {
+    box-shadow: none;
+    box-sizing: border-box;
+    font-family: var(--font-fira);
+    margin: 0;
+    outline: 0;
+    padding: 0;
 }
 
 .cust-container {
