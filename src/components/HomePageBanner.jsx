@@ -30,7 +30,6 @@ const HomePageBanner = () => {
         <span className="banner-slider-title">
           Pantomath at the Forefront
         </span>
-        <span className="banner-slider-separator">|</span>
         <span className="banner-slider-subtitle">
           Inside India’s Financial Landscape
         </span>

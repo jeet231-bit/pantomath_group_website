@@ -1,9 +1,12 @@
-import React from 'react'
+import React from 'react';
+import HomePageBanner from '../components/HomePageBanner'
 
 const Homepage = () => {
-  return (
-    <div>Homepage</div>
-  )
+    return (
+        <>
+            <HomePageBanner />
+        </>
+    )
 }
 
 export default Homepage
