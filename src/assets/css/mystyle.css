@@ -679,6 +679,17 @@ button.MuiButton-contained {
   text-decoration: underline;
 }
 
+.pantalogoimg.final{
+  width: 40%;
+  padding-left: 0px;
+  padding-top: 0px;
+}
+
+.linkcolor{
+  color: #8B307C;
+  font-weight: 500;
+}
+
 /* ========================= */
 /* RESPONSIVE BREAKPOINTS */
 /* ========================= */
@@ -1213,7 +1224,7 @@ button.MuiButton-contained {
 
 .progress {
   flex: 1;
-  height: 2px;
+  height: 2px !important;
   background: #ead1df;
   position: relative;
 }
