@@ -27,6 +27,7 @@ import insight1 from "../assets/images/home/insight1.png";
 import insight2 from "../assets/images/home/insight2.png";
 import insight3 from "../assets/images/home/insight3.png";
 import HomePageBanner from "../components/HomePageBanner";
+import arrow from "../assets/images/home/arrow.png";
 
 const Homepage = () => {
   const insights = [
@@ -117,60 +118,59 @@ const Homepage = () => {
     { label: "Corporate Connects", value: "5,000+" },
     { label: "Client Assets", value: "10,000 Cr+" },
   ];
-  const companies = [
-    {
-      logo: Frame1,
-      title: "Pantomath Capital",
-      desc: [
-        "India’s largest independent investment bank for emerging enterprises.",
-        "Executed IPO, ECM transactions across sectors.",
-        "Strong deal pipeline with global and domestic investors.",
-        "Specialises in IPOs, M&A, QIP, Private Equity transactions.",
-        "Strong research and compliance-driven process infrastructure.",
-      ],
-      link: "Read More Our Investment Banking Vertical →",
-    },
-    {
-      logo: Frame2,
-      title: "The Wealth Company AIF",
-      desc: [
-        "SEBI-registered Category I AIF.",
-        "Curates sector-specific and thematic private investments.",
-        "Successfully managing 10,000 Cr+ AUM through 4 seperate funds",
-        "Focus on mid-market growth capital by hand-picking value-creation opportunities.",
-        "Driven by fundamental research, governance and exit visibility.",
-      ],
-      link: "Read More about Wealth Company →",
-    },
-    {
-      logo: Frame3,
-      title: "The Wealth Company MF",
-      desc: [
-        "Incorporated to drive retail & HNI participation in public markets.",
-        "SEBI application for mutual fund AMC Approved",
-        "Launching Multiple MF schemes in 2025 for retail MF Investors",
-        "AI-enabled portfolio construction & risk management.",
-        "Plans to introduce India’s first thematic, rules-based MF schemes with active management",
-      ],
-      link: "Read More about TWC AMC →",
-    },
-    {
-      logo: Frame4,
-      title: "ACMIL",
-      desc: [
-        "SEBI-registered stockbroker & DP with 40+ years of legacy.",
-        "Retail and institutional brokerage services.",
-        "Led by Asit C. Mehta and Deena Mehta, visionary industry stalwarts",
-        "Digital-first experience across equities, derivatives, commodities.",
-        "Subsidiary of Pantomath Group.",
-      ],
-      link: "Read More about our Broking Vertical →",
-    },
-  ];
+  // const companies = [
+  //   {
+  //     logo: Frame1,
+  //     title: "Pantomath Capital",
+  //     desc: [
+  //       "India’s largest independent investment bank for emerging enterprises.",
+  //       "Executed IPO, ECM transactions across sectors.",
+  //       "Strong deal pipeline with global and domestic investors.",
+  //       "Specialises in IPOs, M&A, QIP, Private Equity transactions.",
+  //       "Strong research and compliance-driven process infrastructure.",
+  //     ],
+  //     link: "Read More Our Investment Banking Vertical →",
+  //   },
+  //   {
+  //     logo: Frame2,
+  //     title: "The Wealth Company AIF",
+  //     desc: [
+  //       "SEBI-registered Category I AIF.",
+  //       "Curates sector-specific and thematic private investments.",
+  //       "Successfully managing 10,000 Cr+ AUM through 4 seperate funds",
+  //       "Focus on mid-market growth capital by hand-picking value-creation opportunities.",
+  //       "Driven by fundamental research, governance and exit visibility.",
+  //     ],
+  //     link: "Read More about Wealth Company →",
+  //   },
+  //   {
+  //     logo: Frame3,
+  //     title: "The Wealth Company MF",
+  //     desc: [
+  //       "Incorporated to drive retail & HNI participation in public markets.",
+  //       "SEBI application for mutual fund AMC Approved",
+  //       "Launching Multiple MF schemes in 2025 for retail MF Investors",
+  //       "AI-enabled portfolio construction & risk management.",
+  //       "Plans to introduce India’s first thematic, rules-based MF schemes with active management",
+  //     ],
+  //     link: "Read More about TWC AMC →",
+  //   },
+  //   {
+  //     logo: Frame4,
+  //     title: "ACMIL",
+  //     desc: [
+  //       "SEBI-registered stockbroker & DP with 40+ years of legacy.",
+  //       "Retail and institutional brokerage services.",
+  //       "Led by Asit C. Mehta and Deena Mehta, visionary industry stalwarts",
+  //       "Digital-first experience across equities, derivatives, commodities.",
+  //       "Subsidiary of Pantomath Group.",
+  //     ],
+  //     link: "Read More about our Broking Vertical →",
+  //   },
+  // ];
 
   const swiperRef = useRef(null);
   const [activeIndex, setActiveIndex] = useState(0);
-
 
   const ServiceData = [
     {
@@ -233,9 +233,8 @@ const Homepage = () => {
           </div>
         </div>
       </section>
-
       {/* Powering Growth  section new */}
-      <section className="group-section">
+      {/* <section className="group-section">
         <div className="group-container">
           <h2 className="group-title">
             Powering Growth for Businesses and Investors
@@ -247,8 +246,9 @@ const Homepage = () => {
                 <div className="card-logo">
                   <img src={item.logo} alt={item.title} />
                 </div>
-
+            
                 <div className="card-content">
+                  
                   <h3>{item.title}</h3>
                   <ul>
                     {item.desc.map((point, i) => (
@@ -259,6 +259,156 @@ const Homepage = () => {
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+      </section> */}
+
+      <section>
+        <div className="group-container">
+          <h2 className="group-title">
+            Powering Growth for Businesses and Investors
+          </h2>
+          <div className="vision-wrapper">
+            <div className="vision-shadow"></div>
+
+            <div className="vision-card expvisioncard">
+              <div className="vision-icon">
+                <img src={Frame1} alt="" className="pantalogoimg final" />
+              </div>
+              <div className="vision-content pantalogovisioncontent">
+                <h3>Pantomath Capital</h3>
+                <ul>
+                  <li>
+                    India’s largest independent investment bank for emerging
+                    enterprises.                                   
+                  </li>
+                  <li>
+                    Executed 150+ ECM transactions across multiple sectors.
+                  </li>
+                  <li>
+                    Strong deal pipeline with a planned capital raise of ₹15,000
+                    Cr.
+                  </li>
+                  <li>
+                    Specialises in IPOs, M&A, QIP, and Private Equity
+                    transactions.
+                  </li>
+                  <li>
+                    Strong research and compliance-driven process
+                    infrastructure.
+                  </li>
+                </ul>
+
+                <a className="linkcolor" href="#">
+                  Read More Our Investment Banking Vertical{" "}
+                </a>
+                <img src={arrow} alt="" />
+              </div>
+            </div>
+          </div>
+
+          <div className="vision-wrapper">
+            <div className="vision-shadow"></div>
+
+            <div className="vision-card expvisioncard">
+              <div className="vision-icon">
+                <img src={Frame2} alt="" className="pantalogoimg final" />
+              </div>
+              <div className="vision-content pantalogovisioncontent">
+                <h3>The Wealth Company AIF</h3>
+                <ul>
+                  <li>SEBI-registered Category I AIF.</li>
+                  <li>
+                    Curates sector-specific and thematic private investments.
+                  </li>
+                  <li>
+                    Successfully managing ₹10,000 Cr+ AUM through 4 separate
+                    funds.
+                  </li>
+                  <li>
+                    Focus on mid-market growth capital by hand-picking
+                    value-creation opportunities.
+                  </li>
+                  <li>
+                    Driven by fundamental research, governance, and exit
+                    visibility.
+                  </li>
+                </ul>
+                <a className="linkcolor" href="#">
+                  Read More about Wealth Company{" "}
+                </a>
+                <img src={arrow} alt="" />
+              </div>
+            </div>
+          </div>
+
+          <div className="vision-wrapper">
+            <div className="vision-shadow"></div>
+
+            <div className="vision-card expvisioncard">
+              <div className="vision-icon">
+                <img src={Frame3} alt="" className="pantalogoimg final" />
+              </div>
+              <div className="vision-content pantalogovisioncontent">
+                <h3>The Wealth Company MF</h3>
+                <ul>
+                  <li>
+                    Incorporated to drive retail and HNI participation in public
+                    markets.
+                  </li>
+                  <li>SEBI approval received for Mutual Fund AMC.</li>
+                  <li>
+                    Launching multiple Mutual Fund schemes in 2025 for retail MF
+                    investors.
+                  </li>
+                  <li>
+                    AI-enabled portfolio construction and risk management.
+                  </li>
+                  <li>
+                    Plans to introduce India’s first thematic, rules-based MF
+                    schemes with active management.
+                  </li>
+                </ul>
+
+                <a className="linkcolor" href="#">
+                  Read More about TWC AMC{" "}
+                </a>
+                <img src={arrow} alt="" />
+              </div>
+            </div>
+          </div>
+
+          <div className="vision-wrapper">
+            <div className="vision-shadow"></div>
+
+            <div className="vision-card expvisioncard">
+              <div className="vision-icon">
+                <img src={Frame4} alt="" className="pantalogoimg final" />
+              </div>
+              <div className="vision-content pantalogovisioncontent">
+                <h3>ACMIIL</h3>
+                <ul>
+                  <li>
+                    SEBI-registered stockbroker & DP with 40+ years of legacy.
+                  </li>
+                  <li>Retail and institutional brokerage services.</li>
+                  <li>
+                    Led by Asit C. Mehta and Deena Mehta, visionary industry
+                    stalwarts.
+                  </li>
+                  <li>
+                    Digital-first experience across equities, derivatives, and
+                    commodities.
+                  </li>
+                  <li>Subsidiary of Pantomath Group.</li>
+                </ul>
+
+                <a className="linkcolor" href="#">
+                  Read More about our Broking Vertical{" "}
+                </a>
+                <img src={arrow} alt="" />
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -356,9 +506,7 @@ const Homepage = () => {
           </div>
         </div>
       </section>
-
       {/* Investment Banking section new */}
-
       <section className="investment-outlook">
         <div className="io-container">
           {/* LEFT IMAGE */}
@@ -390,9 +538,7 @@ const Homepage = () => {
           </div>
         </div>
       </section>
-
       {/* Capital. Advisory. section new */}
-
       <section className="financial-section">
         <div className="financial-container">
           <h2 className="financial-title">
@@ -417,7 +563,6 @@ const Homepage = () => {
           </div>
         </div>
       </section>
-
       <section className="panomath-capital">
         <div class="panomath-capital-inner lightpink-bg">
           <div class="panomath-capital-left">
@@ -477,9 +622,7 @@ const Homepage = () => {
           </div>
         </div>
       </section>
-
       {/* Key insight section */}
-
       <section className="keyinsights">
         <h2 className="keymain">Key Insights</h2>
 
