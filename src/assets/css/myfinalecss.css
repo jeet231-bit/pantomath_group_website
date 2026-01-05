@@ -10,6 +10,7 @@
 
 .banniner-title {
     padding-block: 5vw;
+    padding-top: 6rem;
 }
 
 .banniner-title>h1 {
@@ -130,6 +131,7 @@
     color: #ffffff;
 }
 
+<<<<<<< HEAD
 .newAboutboxdes:hover .defapng {
     display: none;
 }
@@ -148,6 +150,8 @@
 
 
 
+=======
+>>>>>>> fixHead
 .three-col-item:hover h4 {
     font-weight: 400;
     font-size: 20px;
