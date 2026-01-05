@@ -10,6 +10,7 @@
 
 .banniner-title {
     padding-block: 5vw;
+    padding-top: 6rem;
 }
 
 .banniner-title>h1 {
@@ -119,32 +120,40 @@
     padding: 40px 20px 40px 20px;
     border-radius: 16px;
 }
+
 .three-col-item.bgwhite {
     background: #fff;
 }
+
 .three-col-item:hover h4,
 .three-col-item:hover p {
     color: #ffffff;
 }
+
 .three-col-item:hover h4 {
     font-weight: 400;
     font-size: 20px;
 }
+
 .three-col-item:hover p {
     font-weight: 300;
     font-size: 14px;
 }
+
 .lightpink-bg {
     background: var(--light-pink-bg);
 }
+
 .threecol-itm-img {
     margin-bottom: 20px;
 }
+
 .threecol-desc h4 {
     font-size: 20px;
     line-height: 26px;
     color: #000;
 }
+
 .threecol-desc p {
     font-size: 16px;
     color: var(--p-tag-color);
