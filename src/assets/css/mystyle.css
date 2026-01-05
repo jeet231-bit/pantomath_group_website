@@ -61,216 +61,15 @@ ul {
 }
 
 /* ========Start Header CSS =============*/
-.header {
-    width: 100%;
-    background: white;
-    /* box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); */
-    border-bottom: 2px solid var(--head-hover-bgclr);
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-}
 
-/* --- TOP BAR --- */
-.navbar {
-    max-width: 1440px;
-    padding: 10px 100px;
-    margin: auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.head-logo img {
-    width: auto;
-    height: 50px;
-}
-
-.nav-links {
-    display: flex;
-    gap: 30px;
-}
-
-.nav-item {
-    position: relative;
-    cursor: pointer;
-    padding: 10px 0;
-
-    font-size: 14px;
-    line-height: 18px;
-    color: var(--head-txt-clr);
-}
-
-.nav-item .arrow>img {
-    width: 12px;
-    margin-left: 5px;
-}
-
-/* --- Button--- */
-
-
-
-button.MuiButton-contained {
-    padding: 16px 32px !important;
-    border-radius: 0 !important;
-
-}
-
-.MuiButton-colorPrimary {
-    background-color: var(--head-hover-bgclr) !important;
-}
-
-/* --- DROPDOWN PANEL --- */
-.dropdown {
-    position: absolute;
-    top: 38px;
-    left: -12px;
-    background: transparent;
-    width: 278px;
-    display: none;
-    padding: 0 12px;
-}
-
-.dropdown .dropdown-inner {
-    background: #fff;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-    padding: 12px;
-    /* border-top: 2px solid grey; */
-    border-bottom-left-radius: 10px;
-    border-bottom-right-radius: 10px;
-    margin-top: 20px;
-}
-
-.nav-item:hover .dropdown {
-    display: block;
-}
-
-/* DROPDOWN LINKS */
-.dropdown a {
-    display: block;
-    padding: 12px;
-    color: var(--head-hover-bgclr);
-
-    font-size: 14px;
-    line-height: 15px;
-    transition: .3s;
-    background: transparent;
-    border-radius: 6px;
-    border: none;
-}
-
-.dropdown a:hover {
-    transition: .3s;
-    background: var(--head-hover-bgclr);
-    color: #fff;
-}
-
-.dropdown .dropdownfstchld {
-    font-size: 16px;
-    line-height: 18px;
-}
-
-.dropdown .dropdownfstchld>img {
-    width: 10px;
-    margin-left: 10px;
-}
-
-.dropdown .dropdownfstchld:hover img {
-    filter: brightness(1000);
-    opacity: 1;
-}
-
-/* --- MOBILE --- */
-.hamburger {
-    font-size: 18px;
-    font-family: var(--font-fira);
-    cursor: pointer;
-    display: none;
-    color: var(--head-txt-clr);
-}
-
-.mobile-menu {
-    display: none;
-    flex-direction: column;
-    padding: 20px;
-    background: #fff;
-    /* gap: 10px; */
-    border-bottom: 1px solid var(--head-hover-bgclr);
-
-}
-
-.mobile-item {
-    font-size: 16px;
-
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    color: var(--head-hover-bgclr);
-
-
-}
-
-.mobile-item-outer {
-    padding: 20px 0;
-    border-bottom: 1px solid var(--head-hover-bgclr);
-}
-
-.mobile-item-outer:last-child {
-    border-bottom: none;
-}
-
-.mobile-submenu {
-    display: none;
-}
-
-.mobile-submenu a {
-    display: block;
-    padding: 6px 0;
-
-    font-size: 14px;
-    color: var(--head-txt-clr);
-    line-height: 16px;
-    padding: 12px 0;
-    border-bottom: 1px solid #f1ebeb;
-}
-
-.mobile-submenu a:first-child {
-    padding-top: 20px;
-}
-
-.mobile-submenu a:last-child {
-    border-bottom: none;
-    padding-bottom: 0;
-}
-
-.show {
-    display: block !important;
-}
-
-.mobile-arrow {
-    transition: .2s;
-}
-
-.mobile-arrow.rotate {
-    transform: rotate(180deg);
-    transition: .2s;
-}
-
-.dropdownfstchld.mobdropdownfirst {
-    font-size: 16px;
-}
-
-.dropdownfstchld.mobdropdownfirst>img {
-    width: 10px;
-    margin-left: 16px;
-}
 
 /* ========End Header CSS =============*/
 
 /* ========Start Footer CSS =============*/
 .footer {
     background: #fff;
-    padding: 60px 0 0;
+    /* padding: 60px 0 0; */
+    padding: 0 0;
     border-top: 2px solid var(--head-hover-bgclr);
 }
 
@@ -290,17 +89,17 @@ button.MuiButton-contained {
     /* min-width: 230px; */
 }
 
-.footer-column.thefirst-foot-col {
+/* .footer-column.thefirst-foot-col {
     width: 15%;
-}
+} */
 
-.footer-column {
+/* .footer-column {
     width: 25%;
 }
 
 .footer-column.footer-column-logo {
     width: 30%;
-}
+} */
 
 /* Make Logo Column Appear First on Mobile */
 .footer-column-logo {
@@ -435,7 +234,8 @@ button.MuiButton-contained {
 
 /* ------ Social Icons ------ */
 .social-icons {
-    margin-top: 40px;
+    /* margin-top: 40px; */
+    margin-top: 0;
     display: flex;
     align-items: center;
     justify-content: center;

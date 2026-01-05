@@ -26,6 +26,7 @@ import cap3 from "../assets/images/home/cap3.png";
 import insight1 from "../assets/images/home/insight1.png";
 import insight2 from "../assets/images/home/insight2.png";
 import insight3 from "../assets/images/home/insight3.png";
+import HomePageBanner from "../components/HomePageBanner";
 
 const Homepage = () => {
   const insights = [
@@ -207,7 +208,7 @@ const Homepage = () => {
   return (
     <>
       {/* banner  section new */}
-      
+      <HomePageBanner />
 
       {/* Impact section  section new */}
       <section

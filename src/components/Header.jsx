@@ -70,7 +70,7 @@ const Header = () => {
           </div>
 
           <a className="nav-item" href="/insight">Insights</a>
-          <a className="nav-item" href="/contactus">Contact Us</a>
+          <a className="nav-item headerBtn" href="/contactus">Contact Us</a>
         </nav>
 
         {/* ---------------- MOBILE TOGGLE ---------------- */}

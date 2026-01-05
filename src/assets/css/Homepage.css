@@ -294,7 +294,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1.6fr;
   gap: 15px;
-  padding: 80px 80px 60px;
+  padding: 50px 80px 60px;
   align-items: start;
 }
 
@@ -369,7 +369,7 @@
 .email-subscription input {
   flex: 1;
   padding: 12px;
-  border: 1px solid #cccccc;
+  border: 0px solid #cccccc;
   outline: none;
 }
 
@@ -379,6 +379,7 @@
   border: none;
   padding: 0 20px;
   cursor: pointer;
+  border-radius: 10px;
 }
 
 /* ================= SOCIAL ROW ================= */
@@ -386,7 +387,8 @@
   display: flex;
   justify-content: center;
   gap: 24px;
-  padding: 32px 0;
+  /* padding: 32px 0; */
+  padding: 0;
 }
 
 .social-icons img {

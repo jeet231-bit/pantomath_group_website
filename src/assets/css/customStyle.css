@@ -1,63 +1,193 @@
-/* Transparent header overlay */
+/* ================= HEADER SCOPE ================= */
 .header {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    z-index: 100;
-    background: transparent;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  background: transparent;
 }
 
-/* Navbar alignment */
-.navbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 24px 80px;
+/* ================= NAVBAR (Scoped) ================= */
+.header .navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 80px;
+  background: transparent;
 }
 
-/* Desktop navigation text */
-.nav-links .nav-item,
-.nav-links a {
-    color: #ffffff;
-    font-family: "Amplitude";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 23px;
-    text-decoration: none;
+/* ================= LOGO ================= */
+.header .head-logo img {
+  height: 42px;
 }
 
-/* Dropdown background on transparent header */
-.dropdown {
-    background: rgba(0, 0, 0, 0.75);
-    backdrop-filter: blur(6px);
+/* ================= DESKTOP NAV ================= */
+.header .desktop-only {
+  display: flex;
+  align-items: center;
+  gap: 36px;
 }
 
-/* Dropdown links */
-.dropdown a {
-    color: #ffffff;
+.header .nav-links {
+  display: flex;
+  align-items: center;
 }
 
-/* Logo sizing consistency */
-.head-logo img {
-    height: 40px;
+.header .nav-item {
+  position: relative;
+  font-family: "Amplitude";
+  font-size: 16px;
+  line-height: 23px;
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
 }
 
-/* Hamburger for mobile */
-.hamburger {
-    color: #ffffff;
-    font-size: 24px;
-    cursor: pointer;
+/* Prevent Bootstrap nav-link interference */
+.header .nav-item,
+.header .nav-item a {
+  background: transparent;
+  border: none;
 }
 
-/* Mobile menu overlay */
-.mobile-menu {
-    background: rgba(0, 0, 0, 0.9);
-    backdrop-filter: blur(8px);
+.header .nav-item a {
+  color: #ffffff;
+  text-decoration: none;
 }
 
-/* Mobile menu links */
-.mobile-item,
-.mobile-submenu a {
-    color: #ffffff;
+/* ================= ARROW ================= */
+.header .arrow img {
+  width: 12px;
+}
+
+/* ================= DROPDOWN (BOOTSTRAP SAFE) ================= */
+.header .has-sub:hover > .dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.header .dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 260px;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(6px);
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.25s ease;
+  pointer-events: none;
+  z-index: 200;
+}
+
+.header .dropdown-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.header .dropdown-inner a {
+  font-family: "Amplitude";
+  font-size: 14px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.header .dropdownfstchld {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ================= MOBILE ================= */
+.header .hamburger {
+  display: none;
+  font-size: 26px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+/* ================= MOBILE MENU ================= */
+.header .mobile-menu {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.95);
+  padding: 100px 24px 24px;
+  overflow-y: auto;
+  z-index: 999;
+}
+
+.header .mobile-item-outer {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.header .mobile-item {
+  font-family: "Amplitude";
+  font-size: 16px;
+  color: #ffffff;
+  padding: 16px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.header .mobile-arrow img {
+  width: 14px;
+  transition: transform 0.3s ease;
+}
+
+.header .mobile-arrow.rotate img {
+  transform: rotate(180deg);
+}
+
+.header .mobile-submenu {
+  display: none;
+  flex-direction: column;
+  padding-left: 12px;
+  padding-bottom: 12px;
+}
+
+.header .mobile-submenu.show {
+  display: flex;
+}
+
+.header .mobile-submenu a {
+  font-family: "Amplitude";
+  font-size: 14px;
+  color: #ffffff;
+  padding: 10px 0;
+  text-decoration: none;
+}
+
+.headerBtn {
+  background: #8B307C !important;
+  border-radius: 8px;
+  padding-top: 12px;
+  padding-right: 24px;
+  padding-bottom: 12px;
+  padding-left: 24px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .header .desktop-only {
+    display: none;
+  }
+
+  .header .hamburger {
+    display: block;
+  }
+
+  .header .navbar {
+    padding: 20px 24px;
+  }
 }
