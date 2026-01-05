@@ -2,22 +2,30 @@ import React from 'react'
 import { useState } from "react";
 import arowIcn from "../assets/images/about/anchorarw.png";
 import diagnalarw from "../assets/images/about/diagnalarw.png";
+import whitedigarr from "../assets/images/about/whitedigarr.svg";
 import testimitem1 from "../assets/images/about/testimitem1.jpg";
 import testiv1 from "../assets/images/about/testiv1.mp4";
 import whiteplybtn from "../assets/images/about/whiteplybtn.png";
 import building from '../assets/images/about/building1b.png'
 import icon from '../assets/images/about/Icon.png'
-import icon2 from '../assets/images/about/ourbusiness.svg'
+import iconwht from '../assets/images/about/IconWht.png'
+import icon2 from '../assets/images/about/xyz.svg'
+import icon2b from '../assets/images/about/stockssvg.png'
 import icon3 from '../assets/images/about/group-ecosystem.svg'
+import icon3b from '../assets/images/about/icon3b.png'
 import icon4 from '../assets/images/about/leadership.svg'
+import icon4b from '../assets/images/about/icon4b.png'
 import plant from '../assets/images/about/plant.jpg'
 import typing from '../assets/images/about/typing.jpg'
 import book from '../assets/images/about/book.jpg'
 import building2 from '../assets/images/about/Building2.jpg'
 import trophy from '../assets/images/about/trophy.png'
-import fund from '../assets/images/about/fund.png'
-import mutualfund from '../assets/images/about/mutualfund.png'
-import pantomapcap from '../assets/images/about/pantomathcap.png'
+import fund from '../assets/images/about/fund.svg'
+import fundhov from '../assets/images/about/fundhov.svg'
+import mutualfund from '../assets/images/about/mutualfund.svg'
+import mutualfundhov from '../assets/images/about/mutualfundhov.svg'
+import pantomapcap from '../assets/images/about/pantomathcap.svg'
+import pantocaphov from '../assets/images/about/pantocaphov.svg'
 import bulb from '../assets/images/about/glowingbulb.png'
 import mission from '../assets/images/about/mission.png'
 import pantalogo from '../assets/images/about/pantalogo.png'
@@ -50,7 +58,7 @@ const About = () => {
 
     return (
         <>
-            <section className="innerbanner">
+            <section className="aboutinnerbanner">
                 <div className="cust-container">
                     <div className="banniner-title">
                         <h1>About Us</h1>
@@ -102,7 +110,8 @@ const About = () => {
                             <div className="col-md-4 newAboutbox">
                                 <div className="three-col-item lightpink-bg newAboutboxdes">
                                     <div className="threecol-itm-img">
-                                        <img src={icon2} alt="" />
+                                        <img src={icon2} className='defapng' alt="" />
+                                        <img src={icon2b} className='hovepng' alt="" />
                                     </div>
                                     <div className="threecol-desc">
                                         <h4>Our Business</h4>
@@ -113,7 +122,8 @@ const About = () => {
                             <div className="col-md-4 newAboutbox">
                                 <div className="three-col-item lightpink-bg newAboutboxdes">
                                     <div className="threecol-itm-img">
-                                        <img src={icon3} alt="" />
+                                        <img src={icon3} className='defapng' alt="" />
+                                        <img src={icon3b} className='hovepng' alt="" />
                                     </div>
                                     <div className="threecol-desc">
                                         <h4>Group Ecosystem</h4>
@@ -124,7 +134,8 @@ const About = () => {
                             <div className="col-md-4 newAboutbox">
                                 <div className="three-col-item lightpink-bg newAboutboxdes">
                                     <div className="threecol-itm-img">
-                                        <img src={icon4} alt="" />
+                                        <img src={icon4} className='defapng' alt="" />
+                                        <img src={icon4b} className='hovepng' alt="" />
                                     </div>
                                     <div className="threecol-desc">
                                         <h4>Leadership & Values</h4>
@@ -233,7 +244,7 @@ const About = () => {
                                 </p>
 
                                 <a href="#" className="text-white fw-medium text-decoration-none">
-                                    View CSR Policy →
+                                    View CSR Policy {<img src={iconwht}/>}
                                 </a>
                             </div>
                         </div>
@@ -304,8 +315,8 @@ const About = () => {
 
                     {/* ---------- TAB 2 CONTENT ---------- */}
                     {activeTab === 2 && (
-                        <div className="cust-container">
-                            <div className="tab1-desc tab2-desc commcon-head">
+                        <div className="tab2-layout">
+                            <div className="tab1-desc tab2-desc commcon-head integracapdesc">
                                 <h3 className="pinktitle">Integrated Capital. Enduring Value.</h3>
                                 <div className="containthreepara">
 
@@ -340,13 +351,15 @@ const About = () => {
                                 <div className="col-md-4 newAboutbox">
                                     <div className="three-col-item lightpink-bg newAboutboxdes">
                                         <div className="threecol-itm-img">
-                                            <img src={pantomapcap} alt="" />
+                                            <img src={pantomapcap} className='defapng' alt="" />
+                                            <img src={pantocaphov} className='hovepng' alt="" />
                                         </div>
                                         <div className="threecol-desc">
                                             <h4>Our Business</h4>
                                             <p>A diversified financial powerhouse—offering integrated solutions across the capital markets and wealth value chain with regulatory licenses spanning SEBI, BSE, NSE, and IRDA.</p>
                                             <p className='my-diagonal-arr'>
-                                                <a href="/">Learn more <img src={diagnalarw} alt="" /></a>
+                                                <a className='defapng' href="/">Learn more <img className='defapng' src={diagnalarw} alt="" /></a>
+                                                <a className='hovepng' href="/">Learn more <img className='hovepng' src={whitedigarr} alt="" /></a>
                                             </p>
                                         </div>
                                     </div>
@@ -354,13 +367,15 @@ const About = () => {
                                 <div className="col-md-4 newAboutbox">
                                     <div className="three-col-item lightpink-bg newAboutboxdes">
                                         <div className="threecol-itm-img">
-                                            <img src={fund} alt="" />
+                                            <img src={fund} className='defapng' alt="" />
+                                            <img src={fundhov} className='hovepng' alt="" />
                                         </div>
                                         <div className="threecol-desc">
                                             <h4>Pantomath Capital</h4>
                                             <p>India’s leading mid-market Investment Bank specializing in IPOs, M&A, PE advisory, and strategic transactions with strong regulatory credibility.</p>
                                             <p className='my-diagonal-arr'>
-                                                <a href="/">Learn more <img src={diagnalarw} alt="" /></a>
+                                                <a className='defapng' href="/">Learn more <img className='defapng' src={diagnalarw} alt="" /></a>
+                                                <a className='hovepng' href="/">Learn more <img className='hovepng' src={whitedigarr} alt="" /></a>
                                             </p>
 
                                         </div>
@@ -369,13 +384,15 @@ const About = () => {
                                 <div className="col-md-4 newAboutbox">
                                     <div className="three-col-item lightpink-bg newAboutboxdes">
                                         <div className="threecol-itm-img">
-                                            <img src={mutualfund} alt="" />
+                                            <img src={mutualfund} className='defapng' alt="" />
+                                            <img src={mutualfundhov} className='hovepng' alt="" />
                                         </div>
                                         <div className="threecol-desc">
                                             <h4>Leadership & Values</h4>
                                             <p>Led by pioneers with global exposure and deep domestic roots, we believe in growth with governance—driven by ethics, excellence, and inclusive innovation.</p>
                                             <p className='my-diagonal-arr'>
-                                                <a href="/">Learn more <img src={diagnalarw} alt="" /></a>
+                                               <a className='defapng' href="/">Learn more <img className='defapng' src={diagnalarw} alt="" /></a>
+                                                <a className='hovepng' href="/">Learn more <img className='hovepng' src={whitedigarr} alt="" /></a>
                                             </p>
                                         </div>
                                     </div>

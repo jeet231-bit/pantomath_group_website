@@ -1,0 +1,182 @@
+
+.myleaderinnerbanner {
+    position: relative;
+    background-image: url('../images/about/leadersbanner.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.leaders-containers {
+    margin: 100px;
+
+}
+
+.leaders-card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: minmax(180px, 380px);
+    grid-auto-columns: minmax(240px, 480px);
+    gap: 50px;
+}
+
+.leaderscard {
+    border-radius: 20px;
+    background-position: 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}
+
+.leaderscard1 {
+    background-image: url('../images/about/mahaveer.png');
+}
+
+.leaderscard2 {
+    background-image: url('../images/about/madhu.png');
+}
+
+.leaderscard3 {
+    background-image: url('../images/about/ambareesh.png');
+    background-position: 40%;
+
+}
+
+.leader-desc {
+    background-color: white;
+    border: 2px solid #8B307C;
+    margin: 0px 20px 20px 20px;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.leadnameandlinkedin {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.leadnameandlinkedin>h3,
+p {
+    margin: 0;
+}
+
+.leadnameandlinkedin>h3 {
+    font-size: 20px;
+    color: #8B307C;
+    line-height: 27px;
+}
+
+.leadnameandlinkedin>h3 img {
+    margin-left: 8px;
+}
+
+.leadnameandlinkedin>p {
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 23px;
+}
+
+@media (max-width: 992px) {
+    .leaders-containers {
+        margin: 80px 36px;
+    }
+
+    .leaders-card-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: minmax(180px, 380px);
+        grid-auto-columns: minmax(240px, 480px);
+        row-gap: 26px;
+        column-gap: 24px;
+    }
+
+    .leadnameandlinkedin>h3 {
+        font-size: 18px;
+        color: #8B307C;
+        line-height: 24px;
+    }
+
+    .leadnameandlinkedin>h3 img {
+        margin-left: 5px;
+        height: 20px;
+        width: 20px;
+    }
+
+    .leadnameandlinkedin>p {
+        font-weight: 300;
+        font-size: 14px;
+        line-height: 21px;
+    }
+
+    .leader-linkedin>img.linkedin-icon {
+        height: 20px;
+        width: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .leaders-containers {
+        margin: 60px 16px;
+    }
+
+    .leaders-card-container {
+        row-gap: 16px;
+        column-gap: 9px;
+
+    }
+
+    .leadnameandlinkedin>h3 {
+        font-size: 14px;
+        color: #8B307C;
+        line-height: 19px;
+    }
+
+    .leadnameandlinkedin>h3 img {
+        margin-left: 7px;
+        height: 14px;
+        width: 14px;
+    }
+
+    .leadnameandlinkedin>p {
+        font-weight: 300;
+        font-size: 12px;
+        line-height: 15px;
+    }
+
+    .leader-linkedin>img.linkedin-icon {
+        height: 14px;
+        width: 14px;
+    }
+
+    .leader-desc {
+        margin: 0px 8px 8px 8px;
+    }
+}
+
+@media (max-width: 400px) {
+    .leaders-containers {
+        margin: 40px 5px;
+    }
+
+    .leaders-card-container {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        row-gap: 16px;
+        column-gap: 9px;
+    }
+}
+
+
+@media (min-width: 1600px) {
+    .leaderscard {
+        background-position-y: 10%;
+    }
+
+    .leaders-card-container {
+        grid-auto-rows: minmax(280px, 480px);
+    }
+}
