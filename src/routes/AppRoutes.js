@@ -8,6 +8,10 @@ import BusinessVerticals from "../pages/BusinessVerticals";
 import Gallery from "../pages/Gallery";
 
 import About from "../pages/About";
+import Leadership from "../pages/Leadership";
+import InvestmentBanking from "../pages/InvestmentBanking";
+import ConsumerTrade from "../pages/ConsumerTrade";
+import Termofuse from "../pages/Termofuse";
 
 const AppRoutes = () => {
     return (
@@ -20,6 +24,10 @@ const AppRoutes = () => {
                 <Route path="/businessVerticals" element={<BusinessVerticals />} />
                 <Route path="/gallery" element={<Gallery />} />
                 <Route path="/about" element={<About />} />
+                <Route path='/leadership' element = {<Leadership/>} />
+                <Route path='/investment-banking' element = {<InvestmentBanking/>} />
+                <Route path='/consumerTrade' element = {<ConsumerTrade/>} />
+                <Route path='/terms' element = {<Termofuse/>} />
             </Routes>
         </>
     );
