@@ -2,7 +2,7 @@ import React from "react";
 import arowIcn from "../assets/images/aboutus/anchorarw.png";
 import insi1 from "../assets/images/insight/insi1.webp";
 import { Grid } from "@mui/material";
-import rightimg from "../assets/images/industries/rightimg.png";
+import indimg from "../assets/images/industries/industriesimg.png"
 
 const Industries = () => {
   const industries = [
@@ -72,47 +72,23 @@ const Industries = () => {
         </div>
       </section>
 
-      {/* <section className="whowearesec lightpink-bg">
-                <div className="cust-container">
-                    <div className="whoweare-inner">
-                        <div className="commcon-head">
-                            <p>At Pantomath, we operate at the intersection of industry expertise and financial innovation, serving a broad spectrum of sectors including manufacturing, logistics, healthcare, fintech, consumer, and technology.</p>
-                            <p>Our deep understanding of sector-specific dynamics enables us to craft customized financial solutions—ranging from capital raising and M&A advisory to private equity engagement and digital transformation support. Whether navigating regulatory frameworks, scaling operations, or unlocking strategic investments, we align our approach with each industry's unique growth trajectory, challenges, and value drivers—empowering businesses to accelerate progress with confidence.</p>
-                        </div>
-                    </div>
-                </div>
-            </section> */}
 
       {/* Second Section*/}
-      <section className="insight-section">
-        <div className="insight-container">
-          {/* LEFT CONTENT */}
-          <div className="insight-content">
-            <p>
-              At Pantomath, we operate at the intersection of industry expertise
-              and financial innovation, serving a broad spectrum of sectors
-              including manufacturing, logistics, healthcare, fintech, consumer,
-              and technology.
-            </p>
-
-            <p>
-              Our deep understanding of sector-specific dynamics enables us to
-              craft customized financial solutions—ranging from capital raising
-              and M&A advisory to private equity engagement and digital
-              transformation support. Whether navigating regulatory frameworks,
-              scaling operations, or unlocking strategic investments, we align
-              our approach with each industry's unique growth trajectory,
-              challenges, and value drivers—empowering businesses to accelerate
-              progress with confidence.
-            </p>
-          </div>
-
-          {/* RIGHT IMAGE */}
-          <div className="insight-image-wrapper">
-            <img src={rightimg} alt="Industry" />
-          </div>
-        </div>
-      </section>
+      <section>
+              <div className="slide-content-wrapper invbankbac">
+                <div className="left-col">
+                  <div className="left-col-inner mainconta">
+                    <h1 className='headingcontent'>Industry-Focused <br/>Financial Solutions</h1>
+                    <p>
+                      At Pantomath, we combine industry expertise with financial innovation<br/> across manufacturing, logistics, healthcare, fintech, consumer, and<br/> technology. Our sector-driven approach delivers tailored solutions—<br/>from capital raising and M&A advisory to private equity and digital<br/> transformation—helping businesses navigate regulation, scale <br/>efficiently, and unlock strategic growth with confidence.
+                    </p>
+                  </div>
+                </div>
+                <div className="right-col newAbout mygraph">
+                  <img src={indimg} alt="slide visual" />
+                </div>
+              </div>
+            </section>
 
 
        {/* Our Industries Coverage Section*/}

@@ -274,97 +274,91 @@ ul {
 /* HERO SECTION */
 /* SECTION */
 /* SECTION */
+
+
+
 .impact-section {
-  padding: 90px 0;
-  background-repeat: no-repeat;
-  background-size: 700px auto;
-  background-position: left top;
-  background-color: #ffffff;
+  padding: 0px 20px;
+  background: #ffffff;
+  padding-top: 100px;
 }
 
-/* CONTAINER */
 .impact-container {
-  max-width: 90%;
+  width: 100%;
+  padding: 0 100px;
   margin: auto;
   display: grid;
-  grid-template-columns: 1fr 1.4fr;
-  gap: 60px;
-  align-items: center;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px 60px;
 }
 
-/* LEFT TEXT */
-.impact-left h2 {
-  font-size: 64px;
-  font-weight: 300;
-  line-height: 1.1;
-  margin: 0;
-  color: #111;
+/* CARD */
+.impact-card {
+  position: relative;
+  padding: 10px 20px 0px 20px;
+  border-radius: 0px;
+  transition: background-color 0.25s ease;
 }
 
-.impact-left h2 span {
-  color: #8c2c7f;
-  font-weight: 400;
+.impact-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 143px;
+  width: 3px;
+  background: #9c2b7f;
+  border-radius: 4px;
 }
 
-/* RIGHT LIST */
-.impact-right {
-  display: flex;
-  flex-direction: column;
+/* MICRO INTERACTION */
+.impact-card:hover {
+  background: #f6eef4; /* light pink/purple */
 }
 
-.impact-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 18px 0;
-  border-bottom: 1px solid #e8b3d9;
+
+/* ICON */
+.impact-icon {
+  font-size: 28px;
+  margin-bottom: 8px;
+  transition: transform 0.3s ease;
 }
 
-.impact-row:last-child {
-  border-bottom: none;
-}
 
-.impact-label {
-  font-size: 14px;
-  color: #333;
-}
-
+/* VALUE */
 .impact-value {
-  font-size: 26px;
-  color: #8c2c7f;
-  font-weight: 500;
+  font-size: 32px;
+  font-weight: 400;
+  color: #9c2b7f;
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* LABEL */
+.impact-label {
+  font-size: 15px;
+  color: #111;
+  line-height: 1.4;
 }
 
 /* RESPONSIVE */
 @media (max-width: 900px) {
   .impact-container {
-    grid-template-columns: 1fr;
-  }
-
-  .impact-section {
-    background-size: 450px auto;
-    background-position: center top;
-  }
-
-  .impact-left h2 {
-    text-align: center;
-    font-size: 48px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
   }
 }
 
 @media (max-width: 480px) {
-  .impact-section {
-    background-size: 320px auto;
-  }
-
-  .impact-left h2 {
-    font-size: 38px;
+  .impact-container {
+    grid-template-columns: 1fr;
   }
 
   .impact-value {
-    font-size: 22px;
+    font-size: 28px;
   }
 }
+
 
 .impact-title {
   font-size: 64px;
@@ -390,104 +384,85 @@ ul {
 }
 
 
-
 .group-section {
   background: #ffffff;
-  padding: 80px 0;
+  padding: 100px 0;
 }
 
-/* CONTAINER */
 .group-container {
-  max-width: 1200px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 120px;
 }
 
-/* TITLE */
 .group-title {
   font-size: 40px;
   font-weight: 400;
-  margin-bottom: 48px;
+  margin-bottom: 50px;
   color: #111;
-  line-height: 1.2;
 }
 
-/* CARDS WRAPPER */
+/* Cards wrapper */
 .group-cards {
   display: flex;
   flex-direction: column;
-  gap: 48px;
-  width: 100%;
+  gap: 60px;
 }
 
-/* CARD */
+/* MAIN CARD */
 .group-card {
-  background: #f7eff4;
-  border-radius: 40px;
-  padding: 40px;
+  position: relative;
+  background: #8e2b74; /* light pink */
+  padding: 30px 140px;
   display: flex;
   align-items: center;
-  gap: 48px;
+  gap: 80px;
+  z-index: 1;
+  border-radius: 16px;
+}
+
+/* PURPLE BACKGROUND STRIP */
+.group-card::before {
+  content: "";
+  position: absolute;
+  left: 18px;
+  bottom: 20px;
+  width: 100%;
+  height: 100%;
+  background: #f7eff4; /* purple */
+  border-radius: 20px;
+  z-index: -1;
 }
 
 /* LOGO */
-.card-logo {
-  flex-shrink: 0;
-  width: 280px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
 .card-logo img {
-  max-width: 100%;
+  width: 100%;
+  object-fit: cover;
   height: auto;
 }
 
 /* CONTENT */
-.card-content {
-  flex: 1;
-}
-
 .card-content h3 {
-  margin: 0 0 16px;
-  font-size: 36px;
-  font-weight: 500;
-  color: #8c2c7f;
+  font-size: 40px;
+  margin-bottom: 14px;
+  color: #8e2b74;
 }
 
 .card-content ul {
   padding-left: 18px;
-  margin: 0 0 18px;
+  margin-bottom: 12px;
 }
 
-.card-content ul li {
+.card-content li {
   font-size: 15px;
   color: #333;
-  line-height: 1.6;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .card-content a {
-  font-size: 15px;
-  color: #8c2c7f;
+  color: #8e2b74;
+  font-size: 14px;
+  font-weight: 500;
   text-decoration: none;
-  font-weight: 500;
-}
-
-.card-content a:hover {
-  text-decoration: underline;
-}
-
-.pantalogoimg.final{
-  width: 40%;
-  padding-left: 0px;
-  padding-top: 0px;
-}
-
-.linkcolor{
-  color: #8B307C;
-  font-weight: 500;
 }
 
 /* ========================= */
@@ -692,14 +667,11 @@ ul {
 
 
 .investment-outlook {
-  padding: 80px 0;
   background: #ffffff;
 }
 
 .io-container {
-  max-width: 1200px;
   margin: 0 auto;
-  padding: 0 20px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 60px;
@@ -711,7 +683,6 @@ ul {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 4px;
 }
 
 /* CONTENT */
@@ -808,9 +779,8 @@ ul {
 }
 
 .financial-container {
-  max-width: 1200px;
   margin: auto;
-  padding: 0 20px;
+  padding: 0 100px;
 }
 
 .financial-title {
@@ -821,7 +791,6 @@ ul {
 }
 
 .financial-subtitle {
-  max-width: 700px;
   font-size: 16px;
   color: #555;
   margin-bottom: 50px;
@@ -838,7 +807,7 @@ ul {
   position: relative;
   border-radius: 22px;
   overflow: hidden;
-  height: 380px;
+  height: 450px;
   cursor: pointer;
 }
 
@@ -1160,17 +1129,14 @@ ul {
 }
 /* ======== Start Our Financial Services Platform Section  ================*/
 .finance-section {
-  padding: 80px 0;
   background: #ffffff;
 }
 
 .finance-container {
-  max-width: 1200px;
   margin: auto;
-  padding: 0 24px;
   display: flex;
   align-items: center;
-  gap: 70px;
+  gap: 80px;
 }
 
 /* LEFT IMAGE AREA */
@@ -1187,7 +1153,7 @@ ul {
 }
 
 .image-main img {
-  width: 100%;
+  width: 95%;
   height: 100%;
   object-fit: cover;
 }
@@ -1210,10 +1176,11 @@ ul {
 /* RIGHT CONTENT */
 .finance-content {
   flex: 1;
+
 }
 
 .finance-subtitle {
-  font-size: 14px;
+  font-size: 18px;
   color: #a24a87;
   letter-spacing: 0.4px;
   display: block;
@@ -1801,6 +1768,7 @@ section.csr-wrapper.cust-container.\.cust-containering {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    padding: 58px;
 }
 
 /* CUSTOM PAGINATION */
@@ -2212,7 +2180,7 @@ section.csr-wrapper.cust-container.\.cust-containering {
 }
 
 .cust-container {
-    max-width: 1440px;
+    /* max-width: 1440px; */
     padding: 0 100px;
     margin: 0 auto;
 }
@@ -3213,6 +3181,9 @@ p.textpink {
 
 /* ========Business Verticals page =============*/
 
+.explore-img{
+  border-radius: 16px 0px 0px 16px;
+}
 .explore-our-sec,
 .structuring-growth-sec {
     padding: 50px 0 100px 0;
@@ -3220,6 +3191,7 @@ p.textpink {
 
 .side-space {
     margin-inline: 100px 40px;
+    margin-top: 106px;
 }
 
 .right-side-space {
@@ -3756,3 +3728,14 @@ textarea:focus {
 }
 
 
+/* ========Start Carrer page ================*/
+.innerbannercarrers {
+    position: relative;
+    background-image: url('../images/Carrers/Carrersbanner.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.headingcontent{
+  margin-bottom: 20px;
+}

@@ -1,4 +1,5 @@
 import React from "react";
+import { useEffect} from "react";
 import { useState, useRef } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay, EffectFade, Navigation } from "swiper/modules";
@@ -27,9 +28,54 @@ import insight1 from "../assets/images/home/insight1.png";
 import insight2 from "../assets/images/home/insight2.png";
 import insight3 from "../assets/images/home/insight3.png";
 import HomePageBanner from "../components/HomePageBanner";
-import arrow from "../assets/images/home/arrow.png";
+import logo1 from "../assets/images/home/logo1.png";
+import logo2 from "../assets/images/home/logo2.png";
+import logo3 from "../assets/images/home/logo3.png";
+import logo4 from "../assets/images/home/logo4.png";
+import logo5 from "../assets/images/home/logo5.png";
+import logo6 from "../assets/images/home/logo6.png";
+
+
 
 const Homepage = () => {
+
+  const stats = [
+  { value: 114, suffix: "", label: "City Presence", icon: logo1 },
+  { value: 5000, suffix: "+", label: "Corporate Connects", icon: logo2 },
+  { value: 150, suffix: "+", label: "ECM Transactions Executed", icon: logo3 },
+  { value: 225, suffix: "", label: "Franchise Offices", icon: logo4},
+  { value: 400, suffix: "+", label: "Team Members", icon: logo5 },
+  { value: 10, suffix: "K Cr+", label: "Client Assets", icon: logo6 },
+];
+
+const Counter = ({ value, suffix }) => {
+  const [count, setCount] = useState(0);
+
+  useEffect(() => {
+    let start = 0;
+    const duration = 1200;
+    const increment = value / (duration / 16);
+
+    const timer = setInterval(() => {
+      start += increment;
+      if (start >= value) {
+        setCount(value);
+        clearInterval(timer);
+      } else {
+        setCount(Math.floor(start));
+      }
+    }, 16);
+
+    return () => clearInterval(timer);
+  }, [value]);
+
+  return (
+    <span className="impact-value">
+      {count}
+      {suffix}
+    </span>
+  );
+};
   const insights = [
     {
       date: "20th May 2025",
@@ -118,56 +164,56 @@ const Homepage = () => {
     { label: "Corporate Connects", value: "5,000+" },
     { label: "Client Assets", value: "10,000 Cr+" },
   ];
-  // const companies = [
-  //   {
-  //     logo: Frame1,
-  //     title: "Pantomath Capital",
-  //     desc: [
-  //       "India’s largest independent investment bank for emerging enterprises.",
-  //       "Executed IPO, ECM transactions across sectors.",
-  //       "Strong deal pipeline with global and domestic investors.",
-  //       "Specialises in IPOs, M&A, QIP, Private Equity transactions.",
-  //       "Strong research and compliance-driven process infrastructure.",
-  //     ],
-  //     link: "Read More Our Investment Banking Vertical →",
-  //   },
-  //   {
-  //     logo: Frame2,
-  //     title: "The Wealth Company AIF",
-  //     desc: [
-  //       "SEBI-registered Category I AIF.",
-  //       "Curates sector-specific and thematic private investments.",
-  //       "Successfully managing 10,000 Cr+ AUM through 4 seperate funds",
-  //       "Focus on mid-market growth capital by hand-picking value-creation opportunities.",
-  //       "Driven by fundamental research, governance and exit visibility.",
-  //     ],
-  //     link: "Read More about Wealth Company →",
-  //   },
-  //   {
-  //     logo: Frame3,
-  //     title: "The Wealth Company MF",
-  //     desc: [
-  //       "Incorporated to drive retail & HNI participation in public markets.",
-  //       "SEBI application for mutual fund AMC Approved",
-  //       "Launching Multiple MF schemes in 2025 for retail MF Investors",
-  //       "AI-enabled portfolio construction & risk management.",
-  //       "Plans to introduce India’s first thematic, rules-based MF schemes with active management",
-  //     ],
-  //     link: "Read More about TWC AMC →",
-  //   },
-  //   {
-  //     logo: Frame4,
-  //     title: "ACMIL",
-  //     desc: [
-  //       "SEBI-registered stockbroker & DP with 40+ years of legacy.",
-  //       "Retail and institutional brokerage services.",
-  //       "Led by Asit C. Mehta and Deena Mehta, visionary industry stalwarts",
-  //       "Digital-first experience across equities, derivatives, commodities.",
-  //       "Subsidiary of Pantomath Group.",
-  //     ],
-  //     link: "Read More about our Broking Vertical →",
-  //   },
-  // ];
+  const companies = [
+    {
+      logo: Frame1,
+      title: "Pantomath Capital",
+      desc: [
+        "India’s largest independent investment bank for emerging enterprises.",
+        "Executed IPO, ECM transactions across sectors.",
+        "Strong deal pipeline with global and domestic investors.",
+        "Specialises in IPOs, M&A, QIP, Private Equity transactions.",
+        "Strong research and compliance-driven process infrastructure.",
+      ],
+      link: "Read More Our Investment Banking Vertical →",
+    },
+    {
+      logo: Frame2,
+      title: "The Wealth Company AIF",
+      desc: [
+        "SEBI-registered Category I AIF.",
+        "Curates sector-specific and thematic private investments.",
+        "Successfully managing 10,000 Cr+ AUM through 4 seperate funds",
+        "Focus on mid-market growth capital by hand-picking value-creation opportunities.",
+        "Driven by fundamental research, governance and exit visibility.",
+      ],
+      link: "Read More about Wealth Company →",
+    },
+    {
+      logo: Frame3,
+      title: "The Wealth Company MF",
+      desc: [
+        "Incorporated to drive retail & HNI participation in public markets.",
+        "SEBI application for mutual fund AMC Approved",
+        "Launching Multiple MF schemes in 2025 for retail MF Investors",
+        "AI-enabled portfolio construction & risk management.",
+        "Plans to introduce India’s first thematic, rules-based MF schemes with active management",
+      ],
+      link: "Read More about TWC AMC →",
+    },
+    {
+      logo: Frame4,
+      title: "ACMIL",
+      desc: [
+        "SEBI-registered stockbroker & DP with 40+ years of legacy.",
+        "Retail and institutional brokerage services.",
+        "Led by Asit C. Mehta and Deena Mehta, visionary industry stalwarts",
+        "Digital-first experience across equities, derivatives, commodities.",
+        "Subsidiary of Pantomath Group.",
+      ],
+      link: "Read More about our Broking Vertical →",
+    },
+  ];
 
   const swiperRef = useRef(null);
   const [activeIndex, setActiveIndex] = useState(0);
@@ -210,19 +256,33 @@ const Homepage = () => {
       {/* banner  section new */}
       <HomePageBanner />
 
+      <section className="impact-section">
+      <div className="impact-container">
+        {stats.map((item, index) => (
+          <div className="impact-card" key={index}>
+            
+            <img className="impact-icon" src={item.icon}/>
+            <Counter value={item.value} suffix={item.suffix} />
+
+            <p className="impact-label">{item.label}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
       {/* Impact section  section new */}
-      <section
+      {/* <section
         className="impact-section"
         style={{ backgroundImage: `url(${background})` }}
       >
         <div className="impact-container">
-          {/* LEFT */}
+         
           <h2 className="impact-title">
             <span className="impact-outline">Impact</span>
             <span className="impact-filled">numbers</span>
           </h2>
 
-          {/* RIGHT */}
+       
           <div className="impact-right">
             {impactData.map((item, index) => (
               <div className="impact-row" key={index}>
@@ -232,9 +292,9 @@ const Homepage = () => {
             ))}
           </div>
         </div>
-      </section>
-      {/* Powering Growth  section new */}
-      {/* <section className="group-section">
+      </section> */}
+      
+      <section className="group-section">
         <div className="group-container">
           <h2 className="group-title">
             Powering Growth for Businesses and Investors
@@ -261,9 +321,9 @@ const Homepage = () => {
             ))}
           </div>
         </div>
-      </section> */}
+      </section>
 
-      <section>
+      {/* <section>
         <div className="group-container">
           <h2 className="group-title">
             Powering Growth for Businesses and Investors
@@ -275,7 +335,7 @@ const Homepage = () => {
               <div className="vision-icon">
                 <img src={Frame1} alt="" className="pantalogoimg final" />
               </div>
-              <div className="vision-content pantalogovisioncontent">
+              <div className="vision-content pantalogovisioncontent final">
                 <h3>Pantomath Capital</h3>
                 <ul>
                   <li>
@@ -411,7 +471,7 @@ const Homepage = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Services We Provide section new */}
       <section className="service-slider-sec">

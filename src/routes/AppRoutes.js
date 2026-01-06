@@ -6,7 +6,7 @@ import Industries from "../pages/industries";
 import ContactUs from "../pages/ContactUs";
 import BusinessVerticals from "../pages/BusinessVerticals";
 import Gallery from "../pages/Gallery";
-
+import Carrers from "../pages/Carrers";
 import About from "../pages/About";
 import Leadership from "../pages/Leadership";
 import InvestmentBanking from "../pages/InvestmentBanking";
@@ -21,6 +21,7 @@ const AppRoutes = () => {
                 <Route path="/contactus" element={<ContactUs />} />
                 <Route path="/industry" element={<Industries />} />
                 <Route path="/insight" element={<Insights />} />
+                <Route path="/carrers" element={<Carrers />} />
                 <Route path="/businessVerticals" element={<BusinessVerticals />} />
                 <Route path="/gallery" element={<Gallery />} />
                 <Route path="/about" element={<About />} />
