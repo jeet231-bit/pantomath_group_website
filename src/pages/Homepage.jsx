@@ -41,7 +41,7 @@ const Homepage = () => {
 
   const stats = [
   { value: 114, suffix: "", label: "City Presence", icon: logo1 },
-  { value: 5000, suffix: "+", label: "Corporate Connects", icon: logo2 },
+  { value: 5, suffix: "K+", label: "Corporate Connects", icon: logo2 },
   { value: 150, suffix: "+", label: "ECM Transactions Executed", icon: logo3 },
   { value: 225, suffix: "", label: "Franchise Offices", icon: logo4},
   { value: 400, suffix: "+", label: "Team Members", icon: logo5 },
@@ -141,7 +141,7 @@ const Counter = ({ value, suffix }) => {
   const services = [
     {
       title: "Investment Banking & Advisory",
-      desc: "",
+      desc: "Managing SEBI-registered AIFs and MF Schemes that identify high-potential businesses and provide capital for long-term value creation.",
       image: cap1,
     },
     {
@@ -151,19 +151,11 @@ const Counter = ({ value, suffix }) => {
     },
     {
       title: "Stock Broking Services",
-      desc: "",
+      desc: "Managing SEBI-registered AIFs and MF Schemes that identify high-potential businesses and provide capital for long-term value creation.",
       image: cap3,
     },
   ];
 
-  const impactData = [
-    { label: "City Presence", value: "114" },
-    { label: "Franchise Offices", value: "225" },
-    { label: "Team Members", value: "400+" },
-    { label: "ECM Transactions Executed", value: "150+" },
-    { label: "Corporate Connects", value: "5,000+" },
-    { label: "Client Assets", value: "10,000 Cr+" },
-  ];
   const companies = [
     {
       logo: Frame1,
@@ -598,6 +590,8 @@ const Counter = ({ value, suffix }) => {
           </div>
         </div>
       </section>
+
+
       {/* Capital. Advisory. section new */}
       <section className="financial-section">
         <div className="financial-container">
@@ -623,6 +617,8 @@ const Counter = ({ value, suffix }) => {
           </div>
         </div>
       </section>
+
+      {/* Pantomath Capital section */}
       <section className="panomath-capital">
         <div class="panomath-capital-inner lightpink-bg">
           <div class="panomath-capital-left">
