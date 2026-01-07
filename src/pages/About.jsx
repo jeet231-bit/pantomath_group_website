@@ -71,7 +71,7 @@ const About = () => {
             </section>
 
 
-            <div class="slide-content-wrapper">
+            <div class="slide-content-wrapper aboutslidecontwrap">
 
                 <div class="right-col newAbout">
                     <img
@@ -103,10 +103,10 @@ const About = () => {
 
 
 
-            <section className="threecol-sec">
-                <div className="cust-container">
+            <section className="threecol-sec myaboutthreecolsec">
+                <div className="cust-container threecolcustcont">
                     <div className="three-col-inner">
-                        <div className="row">
+                        <div className="row myaboutthreecolinnercardcontainer">
                             <div className="col-md-4 newAboutbox">
                                 <div className="three-col-item lightpink-bg newAboutboxdes">
                                     <div className="threecol-itm-img">
@@ -218,7 +218,7 @@ const About = () => {
 
 
 
-            <section className="csr-wrapper cust-container .cust-containering">
+            <section className="csr-wrapper cust-container cust-containering">
                 <div className="csr-container mx-auto">
 
                     <div className="csr-layout">
@@ -244,7 +244,7 @@ const About = () => {
                                 </p>
 
                                 <a href="#" className="text-white fw-medium text-decoration-none">
-                                    View CSR Policy {<img src={iconwht}/>}
+                                    View CSR Policy {<img src={iconwht} />}
                                 </a>
                             </div>
                         </div>
@@ -284,10 +284,10 @@ const About = () => {
             <section className="about-tab-wrapper lightpink-bg">
                 {/* ---------- TABS HEADER ---------- */}
                 <div className="about-tabs-header customizinghead">
-                    <div className={`about-tab-item ${activeTab === 1 ? "active" : ""}`}
+                    <div className={`about-tab-item myaboutspecialtab ${activeTab === 1 ? "active" : ""}`}
                         onClick={() => setActiveTab(1)}>Driving Purpose. Building Bharat.</div>
 
-                    <div className={`about-tab-item ${activeTab === 2 ? "active" : ""}`}
+                    <div className={`about-tab-item myaboutspecialtab ${activeTab === 2 ? "active" : ""}`}
                         onClick={() => setActiveTab(2)}>Integrated Capital. Enduring Value.</div>
                 </div>
 
@@ -296,7 +296,7 @@ const About = () => {
 
                     {/* ---------- TAB 1 CONTENT ---------- */}
                     {activeTab === 1 && (
-                        <div className="tab1-layout">
+                        <div className="tab1-layout myspecialaboutablayout">
                             <div className="tab1-desc commcon-head drivingpurpose">
                                 <h3 className="pinktitle buildheaddr">Driving Purpose. Building Bharat.</h3>
                                 <p>We are dedicated to driving India’s economic transformation by unlocking the potential of Bharat—underserved regions, emerging businesses, and grassroots enterprises. Through inclusive innovation, capital access, and advisory excellence, Pantomath Group aims to bridge the urban-rural divide, empower entrepreneurs, and build sustainable value chains across the nation. <br />
@@ -304,7 +304,7 @@ const About = () => {
                                 </p>
                             </div>
 
-                            <div className="tab1-image">
+                            <div className="tab1-image drivingpurpimg">
                                 <img
                                     src={building2}
                                     alt="Building"
@@ -315,7 +315,7 @@ const About = () => {
 
                     {/* ---------- TAB 2 CONTENT ---------- */}
                     {activeTab === 2 && (
-                        <div className="tab2-layout">
+                        <div className="tab2-layout myspecialaboutablayout">
                             <div className="tab1-desc tab2-desc commcon-head integracapdesc">
                                 <h3 className="pinktitle">Integrated Capital. Enduring Value.</h3>
                                 <div className="containthreepara">
@@ -328,7 +328,7 @@ const About = () => {
                                 </div>
 
                             </div>
-                            <div className="tab2-img">
+                            <div className="tab2-img integrcapimg">
                                 <img src={trophy} alt="" />
                             </div>
                         </div>
@@ -338,8 +338,8 @@ const About = () => {
             </section>
 
 
-            <section className="integrated-sec ">
-                <div className="cust-container">
+            <section className="integrated-sec myaboutintegsec ">
+                <div className="cust-container cust-containering">
                     <div className="integrated-inner">
                         <div class="commcon-head common48-head">
                             <h3>Integrated Financial Solutions Powered by Specialized Verticals</h3>
@@ -347,28 +347,12 @@ const About = () => {
                         </div>
 
                         <div className="three-col-inner">
-                            <div className="row">
+                            <div className="row myaboutthreecolinnercardcontainer">
                                 <div className="col-md-4 newAboutbox">
-                                    <div className="three-col-item lightpink-bg newAboutboxdes">
+                                    <div className="three-col-item lightpink-bg newAboutboxdes two">
                                         <div className="threecol-itm-img">
                                             <img src={pantomapcap} className='defapng' alt="" />
                                             <img src={pantocaphov} className='hovepng' alt="" />
-                                        </div>
-                                        <div className="threecol-desc">
-                                            <h4>Our Business</h4>
-                                            <p>A diversified financial powerhouse—offering integrated solutions across the capital markets and wealth value chain with regulatory licenses spanning SEBI, BSE, NSE, and IRDA.</p>
-                                            <p className='my-diagonal-arr'>
-                                                <a className='defapng' href="/">Learn more <img className='defapng' src={diagnalarw} alt="" /></a>
-                                                <a className='hovepng' href="/">Learn more <img className='hovepng' src={whitedigarr} alt="" /></a>
-                                            </p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-md-4 newAboutbox">
-                                    <div className="three-col-item lightpink-bg newAboutboxdes">
-                                        <div className="threecol-itm-img">
-                                            <img src={fund} className='defapng' alt="" />
-                                            <img src={fundhov} className='hovepng' alt="" />
                                         </div>
                                         <div className="threecol-desc">
                                             <h4>Pantomath Capital</h4>
@@ -377,21 +361,37 @@ const About = () => {
                                                 <a className='defapng' href="/">Learn more <img className='defapng' src={diagnalarw} alt="" /></a>
                                                 <a className='hovepng' href="/">Learn more <img className='hovepng' src={whitedigarr} alt="" /></a>
                                             </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div className="col-md-4 newAboutbox">
+                                    <div className="three-col-item lightpink-bg newAboutboxdes two">
+                                        <div className="threecol-itm-img">
+                                            <img src={fund} className='defapng' alt="" />
+                                            <img src={fundhov} className='hovepng' alt="" />
+                                        </div>
+                                        <div className="threecol-desc">
+                                            <h4>Bharat Value Fund & IIOP</h4>
+                                            <p>Alternate Investment Fund (AIF Cat II) empowering entrepreneurs and investors through curated private investment opportunities.</p>
+                                            <p className='my-diagonal-arr'>
+                                                <a className='defapng' href="/">Learn more <img className='defapng' src={diagnalarw} alt="" /></a>
+                                                <a className='hovepng' href="/">Learn more <img className='hovepng' src={whitedigarr} alt="" /></a>
+                                            </p>
 
                                         </div>
                                     </div>
                                 </div>
                                 <div className="col-md-4 newAboutbox">
-                                    <div className="three-col-item lightpink-bg newAboutboxdes">
+                                    <div className="three-col-item lightpink-bg newAboutboxdes two">
                                         <div className="threecol-itm-img">
                                             <img src={mutualfund} className='defapng' alt="" />
                                             <img src={mutualfundhov} className='hovepng' alt="" />
                                         </div>
                                         <div className="threecol-desc">
-                                            <h4>Leadership & Values</h4>
-                                            <p>Led by pioneers with global exposure and deep domestic roots, we believe in growth with governance—driven by ethics, excellence, and inclusive innovation.</p>
+                                            <h4>TWC Mutual Fund</h4>
+                                            <p>Reimagining mutual funds with a focus on Bharat—offering sectoral strategies, value-driven portfolios, and simplified investor access.</p>
                                             <p className='my-diagonal-arr'>
-                                               <a className='defapng' href="/">Learn more <img className='defapng' src={diagnalarw} alt="" /></a>
+                                                <a className='defapng' href="/">Learn more <img className='defapng' src={diagnalarw} alt="" /></a>
                                                 <a className='hovepng' href="/">Learn more <img className='hovepng' src={whitedigarr} alt="" /></a>
                                             </p>
                                         </div>
@@ -403,56 +403,6 @@ const About = () => {
                 </div>
             </section>
 
-            <section className="testimonials-sec">
-                <div className="cust-container">
-
-                    <div className="testimonials-header commcon-head common48-head">
-                        <h3>Testimonials</h3>
-                        <a className="view-all-comon-head-btn" href="/">View All <img src={arowIcn} alt="" /></a>
-                    </div>
-
-                    <div className="testimonials-grid">
-                        {testimonials.map((t, i) => (
-                            <div className="testimonial-card" key={i}>
-                                <div className="thumb-wrapper">
-                                    <img src={t.img} alt={t.name} className="testimonial-img" />
-
-                                    {/* Play Button */}
-                                    <button
-                                        className="play-btn"
-                                        onClick={() => setActiveVideo(t.video)}
-                                    >
-                                        <img src={whiteplybtn} alt="" />
-                                    </button>
-                                </div>
-
-                                <div className="testimonial-info lightpink-bg">
-                                    <h4>{t.name}</h4>
-                                    <p>{t.role}</p>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
-                </div>
-            </section>
-
-            {/* ---- Video Popup ---- */}
-            {activeVideo && (
-                <div className="textimonial-vdo-popup video-popup" onClick={() => setActiveVideo(null)}>
-                    <div className="testimonial-video-box" onClick={(e) => e.stopPropagation()}>
-                        <button className="close-btn" onClick={() => setActiveVideo(null)}>
-                            ✕
-                        </button>
-                        <video src={activeVideo} controls autoPlay />
-                        {/* <iframe
-                            src={`${activeVideo}?autoplay=1`}
-                            allow="autoplay; encrypted-media"
-                            allowFullScreen
-                            title="Testimonial Video"
-                        /> */}
-                    </div>
-                </div>
-            )}
         </>
     )
 }

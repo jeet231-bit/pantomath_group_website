@@ -75,7 +75,7 @@
 }
 
 .left-col .left-col-inner {
-    padding: 100px;
+    padding: 0px 100px 0px 0px;
 
     /* height: 100vh; */
 }
@@ -868,7 +868,7 @@
 }
 
 
-section.csr-wrapper.cust-container.\.cust-containering {
+section.csr-wrapper.cust-container.cust-containering {
     padding-bottom: 120px;
 }
 
@@ -1058,6 +1058,7 @@ section.csr-wrapper.cust-container.\.cust-containering {
     margin-top: 40px;
     display: flex;
     gap: 60px;
+    padding: 0 70px 0 100px;
 }
 
 .tab2-img>img {
@@ -1136,43 +1137,118 @@ p.my-diagonal-arr>a {
 
 @media (max-width: 768px) {
 
-    .customizinghead {
-
-        width: 80%;
-
-    }
-
     .about-tab-item {
         max-width: 100% !important;
     }
 }
 
-@media (max-width: 650px) {
-    .drivingpurpose {
+@media only screen and (max-width: 992px) {
+    .slide-content-wrapper.aboutslidecontwrap {
         flex-direction: column;
-        gap: 20px !important;
-        padding: 50px !important;
-        padding-top: 0px !important;
+        align-items: start;
     }
 
-    .buildheaddr {
-        margin: 10px !important;
+    .left-col {
+        height: auto;
+        padding: 40px 25px;
     }
 
-    .customizinghead {
+    .threecol-sec.myaboutthreecolsec {
+        margin: 60px 0px;
+    }
+
+    .threecol-sec.myaboutthreecolsec>.cust-container.threecolcustcont {
+        padding: 0px 25px;
+    }
+
+    .csr-wrapper.cust-container.cust-containering {
+        padding: 0px 25px 60px 25px;
+    }
+
+    .left-col>.left-col-inner.aboutleftcolinner {
+        padding: 0px;
+    }
+
+    .about-tabs-header.customizinghead {
+        margin: 0px 25px;
+        padding-top: 40px;
+    }
+
+    .tab1-desc.commcon-head.drivingpurpose {
+        padding: 0px 25px;
+    }
+
+    .tab1-image.drivingpurpimg {
+        width: 100% !important;
+        padding: 0px 25px;
+    }
+
+    .tab1-desc.tab2-desc.commcon-head.integracapdesc {
+        padding: 0px 25px;
+    }
+
+    .tab2-img.integrcapimg {
+        padding-bottom: 20px;
+    }
+
+    .integrated-sec.myaboutintegsec {
+        padding-top: 0px;
+        margin-top: 60px;
+
+    }
+
+    section.csr-wrapper.cust-container.cust-containering {
+        padding-bottom: 60px;
+    }
+}
+
+@media (max-width: 650px) {
+    .tab1-desc.commcon-head.drivingpurpose {
+        flex-direction: column;
+        gap: 20px
+    }
+
+    h3.pinktitle.buildheaddr {
+        margin-bottom: 20px;
+    }
+
+    .about-tabs-header.customizinghead {
         /* flex-direction: column; */
-        width: 100%;
+        /* width: 100%;
         align-items: start;
         padding: 0;
         max-width: 400px;
         margin-left: 60px !important;
         margin-right: 30px !important;
-        gap: 32px !important;
+        gap: 32px !important; */
+
+        display: flex;
+        gap: 12px;
+        overflow-x: auto;
+        white-space: nowrap;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+
     }
 
-    .aboutleftcolinner {
-        padding: 50px !important;
+    .about-tabs-header.customizinghead::-webkit-scrollbar {
+        display: none;
     }
+
+    .about-tab-item.myaboutspecialtab {
+        width: 100%;
+        border-radius: 16px;
+    }
+
+    .about-tab-wrapper.lightpink-bg {
+        padding-top: 0px;
+    }
+
+    .tab1-layout.myspecialaboutablayout,
+    .tab2-layout.myspecialaboutablayout {
+        margin-top: 40px;
+    }
+
 
     .about-tab-item {
         max-width: 60% !important;
@@ -1180,57 +1256,119 @@ p.my-diagonal-arr>a {
 }
 
 @media (max-width: 476px) {
+    .slide-content-wrapper.aboutslidecontwrap .left-col {
+        padding: 40px 16px;
+    }
+
+    .threecol-sec.myaboutthreecolsec>.cust-container.threecolcustcont {
+        padding: 0px 16px;
+    }
+
+    div.vision-wrapper {
+        margin: 60px 16px;
+    }
+
+    section.csr-wrapper.cust-container.cust-containering {
+        padding: 0px 16px 60px 16px;
+    }
+
+    .about-tabs-header.customizinghead {
+        margin: 0px 16px;
+        padding-top: 40px;
+    }
+
+    .tab1-desc.commcon-head.drivingpurpose {
+        padding: 0px 16px;
+    }
+
+    .tab1-image.drivingpurpimg {
+        padding: 0px 16px;
+    }
+
+    .tab1-desc.tab2-desc.commcon-head.integracapdesc {
+        padding: 0px 16px;
+    }
+
+    .cust-container.cust-containering {
+        padding: 0px 16px;
+    }
+
+    .slide-content-wrapper.aboutslidecontwrap {
+        gap: 40px;
+    }
+
+    .threecol-sec.myaboutthreecolsec {
+        margin: 20px 0px;
+    }
+
+    .three-col-item.lightpink-bg.newAboutboxdes {
+        margin: 0px;
+        padding: 24px 8px;
+    }
+
+    .row.myaboutthreecolinnercardcontainer {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: 20px;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .row.myaboutthreecolinnercardcontainer::-webkit-scrollbar {
+        display: none;
+    }
+
+    .three-col-item.lightpink-bg.newAboutboxdes {
+        background-color: #8B307C;
+    }
+
+    .threecol-itm-img>.defapng {
+        display: none;
+    }
+
+    .threecol-itm-img>.hovepng {
+        display: inline-block;
+    }
+
+    .three-col-item.lightpink-bg.newAboutboxdes .threecol-desc h4,
+    .three-col-item.lightpink-bg.newAboutboxdes .threecol-desc p {
+        color: white;
+    }
+
+    .vision-card {
+        padding: 14px;
+    }
+
     .drivingpurpose {
         flex-direction: column;
         gap: 20px !important;
-        padding: 50px !important;
-        padding-top: 0px !important;
+
     }
 
-    .buildheaddr {
-        margin: 10px !important;
+    .three-col-item.lightpink-bg.newAboutboxdes.two {
+        background-color: #F4EDF1;
     }
 
-    .customizinghead {
-        flex-direction: column;
-        width: 100%;
-        align-items: start;
-        padding: 0;
-        max-width: 400px;
-        margin-left: 30px !important;
-        margin-right: 30px !important;
-        gap: 32px !important;
+    .three-col-item.lightpink-bg.newAboutboxdes.two>.threecol-desc>h4,
+    .three-col-item.lightpink-bg.newAboutboxdes.two>.threecol-desc>p {
+        color: black;
     }
 
-    .aboutleftcolinner {
-        padding: 50px !important;
+    .three-col-item.lightpink-bg.newAboutboxdes.two:hover a {
+        color: #8e2a7b !important;
     }
+
 
     .about-tab-item {
         max-width: 100% !important;
-        position: relative;
-        left: 30px;
-        width: 80% !important;
     }
 
-    .about-tabs-header {
-        margin: 0 0 !important;
-    }
 }
 
 @media(max-width: 800px) {
     .tab2-desc {
         flex-direction: column;
         gap: 20px;
-    }
-}
-
-@media(max-width: 650px) {
-    .integracapdesc {
-        flex-direction: column;
-        gap: 20px !important;
-        padding: 50px !important;
-        padding-top: 0px !important;
     }
 }
 
@@ -1250,6 +1388,11 @@ p.my-diagonal-arr>a {
     background-color: #F4EDF1;
     margin-top: 100px;
     padding-right: 100px;
+    padding-left: 100px;
+}
+
+.right-col.newAbout.mygraph.invebankmygrph {
+    padding: 60px 0px;
 }
 
 .keyhigh {
@@ -1337,7 +1480,6 @@ p.my-diagonal-arr>a {
 }
 
 .capital-card-left {
-    height: 236px;
     min-width: 262px;
 }
 
@@ -1378,6 +1520,25 @@ p.my-diagonal-arr>a {
     text-decoration: underline;
 }
 
+.capital-card2.myinvebankequilogo,
+.capital-card.ivestbankcapitaladvisory {
+    position: relative;
+    overflow: visible;
+}
+
+.capital-card2.myinvebankequilogo::before,
+.capital-card.ivestbankcapitaladvisory::before {
+    content: "";
+    position: absolute;
+    left: -18px;
+    bottom: -18px;
+    width: 100%;
+    height: 100%;
+    background-color: #8E2A8A;
+    border-radius: 24px;
+    z-index: -1;
+}
+
 
 @media (min-width: 640px) {
     .cardsgpr {
@@ -1388,8 +1549,9 @@ p.my-diagonal-arr>a {
 @media (max-width: 1055px) {
 
     /* Parent flex ko column bana do */
-    .parntdiv {
+    .myinvbankmultiplecardsparentdiv {
         flex-direction: column !important;
+        padding: 0px 100px;
     }
 
     /* LEFT PART */
@@ -1423,71 +1585,39 @@ p.my-diagonal-arr>a {
 
     /* Heading margin mobile friendly */
     .keyhigh {
-        margin: 60px 20px 30px 20px;
+        margin: 60px 100px 30px 100px;
     }
 }
-
-@media (max-width: 768px) {
-
-    .cardsgpr {
-        grid-template-columns: 1fr !important;
-        gap: 16px;
-    }
-
-    .highlight-card {
-        padding: 18px;
-    }
-
-    .highlight-title {
-        font-size: 15px;
-    }
-
-    .cardsgpr {
-        margin-right: 30px !important;
-    }
-}
-
-@media (max-width: 480px) {
-
-    .keyhigh {
-        margin: 40px 15px 25px 15px;
-        font-size: 20px;
-    }
-
-    .highlight-card {
-        padding: 16px;
-        border-radius: 14px;
-    }
-
-    .highlight-title {
-        font-size: 14px;
-        line-height: 18px;
-    }
-
-    .highlight-desc {
-        font-size: 11px;
-    }
-
-    .cardsgpr {
-        width: 87%;
-    }
-}
-
 
 
 @media (max-width: 992px) {
 
-    /* Parent flex ko column bana do */
+    .slide-content-wrapper.invbankbac.investbankmaincontaa {
+        padding: 0px;
+    }
+
+    .right-col.newAbout.mygraph.invebankmygrph {
+        padding-right: 25px;
+    }
+
+    .keyhigh {
+        margin: 60px 25px 30px 25px;
+    }
+
+    .myinvbankmultiplecardsparentdiv {
+        padding: 0px 20px;
+    }
+
     .mainconta {
         padding: 10px !important;
     }
 
     .capital-card {
-        margin: 50px 50px 100px 50px;
+        margin: 50px 25px 100px 25px;
     }
 
     .capital-card2 {
-        margin: 50px 50px 100px 50px;
+        margin: 50px 25px 100px 25px;
     }
 }
 
@@ -1513,16 +1643,80 @@ p.my-diagonal-arr>a {
     }
 }
 
-@media only screen and (max-width: 992px) {
-    .slide-content-wrapper {
+@media (max-width: 768px) {
+    .cardsgpr {
+        grid-template-columns: 1fr !important;
+        gap: 16px;
+    }
+
+    .highlight-card {
+        padding: 18px;
+    }
+
+    .highlight-title {
+        font-size: 15px;
+    }
+
+    .cardsgpr {
+        margin-right: 30px !important;
+    }
+
+    .slide-content-wrapper.invbankbac.investbankmaincontaa {
         flex-direction: column;
     }
 
-    .left-col {
-        height: auto;
-        padding: 40px 20px;
+    .right-col.newAbout.mygraph.invebankmygrph {
+        padding: 0px 25px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .keyhigh {
+        margin: 60px 16px 40px 16px;
+        font-size: 30px;
     }
 
+    .capital-card-right>h3 {
+        font-size: 24px;
+
+    }
+
+    .myinvbankmultiplecardsparentdiv {
+        padding: 0px 16px;
+    }
+
+    .highlight-card {
+        padding: 16px;
+        border-radius: 14px;
+    }
+
+    .highlight-title {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .highlight-desc {
+        font-size: 11px;
+    }
+
+    .cardsgpr {
+        width: 100%;
+        margin: 0px;
+    }
+
+    .slide-content-wrapper.invbankbac.investbankmaincontaa {
+        margin-top: 60px;
+    }
+
+    .slide-content-wrapper.invbankbac.investbankmaincontaa>.left-col.invbankleftcol {
+        padding: 0px 16px;
+    }
+
+    .right-col.newAbout.mygraph.invebankmygrph {
+        padding: 0px 16px;
+        margin-top: 40px;
+    }
 }
 
 /* investbank end  here*/
@@ -1540,12 +1734,12 @@ p.my-diagonal-arr>a {
 
 img.myemptycart {
     border-radius: 16px !important;
-    margin-bottom: 50px;
 }
 
 .consutrad {
     background-color: #F4EDF1;
-    padding-right: 100px;
+    padding: 50px 100px;
+
 }
 
 /* Our Experience Includes: */
@@ -1573,7 +1767,7 @@ img.myemptycart {
 
 .constradourexpcardcont {
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-between;
     width: 100%;
     gap: 20px;
 }
@@ -1633,18 +1827,18 @@ img.myemptycart {
     }
 }
 
-@media (max-width: 1150px) {
-    .left-col-inner.mainconta {
-        padding: 50px !important;
-    }
-
-    .consutrad {
-        padding-left: 50px;
-        padding-right: 100px;
+@media (max-width: 1055px) {
+    .myconsumerTradmultiplecardparentdiv {
+        flex-direction: column !important;
+        padding: 0px 100px;
     }
 }
 
+
+/* doubt  */
+
 @media (max-width: 992px) {
+
     .mygraph {
         margin-top: 50px;
         padding-left: 50px;
@@ -1663,6 +1857,42 @@ img.myemptycart {
     .constradourexpcards {
         width: 100%;
     }
+
+    .slide-content-wrapper.consutrad.consutradcont {
+        padding: 50px 25px;
+    }
+
+    .slide-content-wrapper.consutrad.consutradcont>.left-col {
+        padding: 0px;
+    }
+
+    .constradourexp {
+        margin: 60px 25px;
+    }
+
+    .myconsumerTradmultiplecardparentdiv {
+        padding: 0px 25px;
+    }
+
+    .consumertradefourcardscollection {
+        margin: 0px;
+        width: 100%;
+    }
+
+    .consumertradevisionwrapper {
+        margin: 60px 25px;
+    }
+}
+
+@media (max-width:768px) {
+    .slide-content-wrapper.consutrad.consutradcont {
+        flex-direction: column;
+    }
+
+    .myconsumdertrademygraph {
+        padding: 0px;
+    }
+
 }
 
 @media (max-width: 600px) {
@@ -1690,6 +1920,58 @@ img.myemptycart {
     .constradourexpcardcont {
         grid-template-columns: repeat(1, 1fr);
     }
+}
+
+@media (max-width: 480px) {
+    .slide-content-wrapper.consutrad.consutradcont {
+        padding: 60px 16px;
+    }
+
+    .constradourexp {
+        margin: 60px 16px;
+    }
+
+    .myconsumerTradmultiplecardparentdiv {
+        padding: 0px 16px;
+    }
+
+    .constradourexpcardcont {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: 20px;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .constradourexpcardcont {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+
+    .constradourexpcardcont::-webkit-scrollbar {
+        display: none;
+    }
+
+    .constradourexpcards {
+        background-color: #8B307C;
+        min-width: 410px;
+        max-width: 410px;
+        flex-shrink: 0;
+        color: white;
+    }
+    .constradourexpcards>.defapng{
+        display: none;
+    }
+    .constradourexpcards>.hovepng{
+        display: inline-block;
+    }
+
 }
 
 /* industries ends here  */

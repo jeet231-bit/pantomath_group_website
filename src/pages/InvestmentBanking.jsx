@@ -35,11 +35,11 @@ const InvestmentBanking = () => {
                 </div>
             </section>
 
-            <div className="slide-content-wrapper invbankbac">
+            <div className="slide-content-wrapper invbankbac investbankmaincontaa">
 
 
-                <div className="left-col">
-                    <div className="left-col-inner mainconta">
+                <div className="left-col invbankleftcol">
+                    <div className="left-col-inner mainconta maincontainvbank">
                         <h1>Structuring Growth, Scaling Capital</h1>
 
                         <p>
@@ -52,7 +52,7 @@ const InvestmentBanking = () => {
                         </div>
                     </div>
                 </div>
-                <div className="right-col newAbout mygraph">
+                <div className="right-col newAbout mygraph invebankmygrph">
                     <img
                         src={graph}
                         alt="slide visual"
@@ -63,7 +63,7 @@ const InvestmentBanking = () => {
             <section className="max-w-7xl mx-auto px-6 py-16">
                 <h2 className="text-2xl font-semibold keyhigh">Key Highlights</h2>
 
-                <div className="!grid !grid-cols-1 lg:!grid-cols-2 gap-12 parntdiv">
+                <div className="!grid !grid-cols-1 lg:!grid-cols-2 gap-12 parntdiv myinvbankmultiplecardsparentdiv">
                     {/* LEFT – IMAGE COLLAGE */}
                     <div className="w-full grid grid-cols-2 gap-4 leftpartV">
                         <div className="row-span-2 rounded-2xl overflow-hidden leftimgcont">
@@ -166,7 +166,7 @@ const InvestmentBanking = () => {
             <section className="max-w-7xl mx-auto px-6 py-16">
                 <h2 className="text-2xl font-semibold keyhigh">Powering Growth for Businesses and Investors</h2>
 
-                <div className="capital-card">
+                <div className="capital-card ivestbankcapitaladvisory">
 
                     {/* LEFT LOGO SECTION */}
                     <div className="capital-card-left">
@@ -197,8 +197,7 @@ const InvestmentBanking = () => {
                     </div>
 
                 </div>
-                <div className="capital-card2">
-
+                <div className="capital-card2 myinvebankequilogo">
                     {/* LEFT LOGO SECTION */}
                     <div className="capital-card-left">
                         <img
@@ -221,6 +220,7 @@ const InvestmentBanking = () => {
                     </div>
 
                 </div>
+                
             </section>
 
 

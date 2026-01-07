@@ -42,7 +42,7 @@ const ConsumerTrade = () => {
                 </div>
             </section>
 
-            <div className="slide-content-wrapper consutrad">
+            <div className="slide-content-wrapper consutrad consutradcont">
 
 
                 <div className="left-col">
@@ -59,7 +59,7 @@ const ConsumerTrade = () => {
                         </div>
                     </div>
                 </div>
-                <div className="right-col newAbout mygraph">
+                <div className="right-col newAbout mygraph myconsumdertrademygraph">
                     <img
                         className='myemptycart'
                         src={emptycart}
@@ -105,7 +105,7 @@ const ConsumerTrade = () => {
             <section className="max-w-7xl mx-auto px-6 py-16">
                 <h2 className="text-2xl font-semibold keyhigh">Key Highlights</h2>
 
-                <div className="!grid !grid-cols-1 lg:!grid-cols-2 gap-12 parntdiv">
+                <div className="!grid !grid-cols-1 lg:!grid-cols-2 gap-12 parntdiv myconsumerTradmultiplecardparentdiv">
                     {/* LEFT – IMAGE COLLAGE */}
                     <div className="w-full grid grid-cols-2 gap-4 leftpartV">
                         <div className="row-span-2 rounded-2xl overflow-hidden leftimgcont">
@@ -118,7 +118,7 @@ const ConsumerTrade = () => {
 
                     </div>
                     {/* RIGHT – HIGHLIGHTS CARDS */}
-                    <div className="w-full grid grid-cols-1 sm:grid-cols-2 gap-6 cardsgpr">
+                    <div className="w-full grid grid-cols-1 sm:grid-cols-2 gap-6 cardsgpr consumertradefourcardscollection">
 
                         {/* Card 1 */}
                         <div className="highlight-card">
@@ -204,7 +204,7 @@ const ConsumerTrade = () => {
                 </div>
             </section>
 
-            <div className="vision-wrapper">
+            <div className="vision-wrapper consumertradevisionwrapper">
                 <div className="vision-shadow"></div>
 
                 <div className="vision-card">
