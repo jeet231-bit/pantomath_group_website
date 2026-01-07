@@ -3071,18 +3071,22 @@ section.contact-form {
 
 /* Grid Layout */
 .contact-container {
-    width: 90%;
-    max-width: 1200px;
+    width: 100%;
+    /* max-width: 1200px; */
     margin: auto;
     display: grid;
     gap: 40px;
     grid-template-columns: 1fr 1fr;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 930px) {
     .contact-container {
         grid-template-columns: 1fr;
     }
+    .cust-container {
+    padding-left: 10px;
+    padding-right: 10px;
+}
 }
 
 /* LEFT SIDE */
@@ -3175,7 +3179,7 @@ p.textpink {
 }
 
 .desccontent {
-    font-size: 7px;
+    font-size: 16px;
     color: #000;
 }
 
@@ -3461,6 +3465,17 @@ p.textpink {
     width: 48%;
 }
 
+/* Tablet: Stack to 100% */
+@media (max-width: 1230px) {
+    .form-row.two-col {
+        flex-direction: column;
+    }
+
+    .form-group.half {
+        width: 100%;
+    }
+}
+
 /* MOBILE: Stack to 100% */
 @media (max-width: 768px) {
     .form-row.two-col {
@@ -3484,7 +3499,7 @@ textarea {
     width: 100%;
     padding: 12px 40px 12px 12px;
     border: 1px solid #ccc;
-    border-radius: 4px;
+    border-radius: 16px;
     outline: none;
     font-size: 14px;
     transition: 0.3s;
@@ -3546,8 +3561,8 @@ textarea:focus {
 
 /* Submit Button */
 .submit-btn {
-    width: 40%;
-    background: #3E7676;
+    width: 100%;
+    background: #8B307C;
     color: white;
     padding: 14px;
     font-size: 16px;
@@ -3569,7 +3584,8 @@ textarea:focus {
 .map-wrapper {
     margin-top: 40px;
     width: 100%;
-    height: 370px;
+    height: 458px;
+    padding: 0px 40px;
 }
 
 .map {
@@ -3729,6 +3745,7 @@ textarea:focus {
 
 
 /* ========Start Carrer page ================*/
+/* ========bannercarrers Section ================*/
 .innerbannercarrers {
     position: relative;
     background-image: url('../images/Carrers/Carrersbanner.png');
@@ -3736,6 +3753,246 @@ textarea:focus {
     background-position: center;
     background-repeat: no-repeat;
 }
+
+/* ========Join Our Team Section ================*/
 .headingcontent{
   margin-bottom: 20px;
+}
+
+/* ========Our Workplace & Facilities Section ================*/
+.workplace-section {
+  padding: 100px 0 100px 0;
+  background: #ffffff;
+}
+
+.workplace-title {
+  font-size: 32px;
+  line-height: 40px;
+  color: #111;
+  margin-bottom: 32px;
+}
+
+.workplace-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.workplace-card {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  min-height: 444px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  transform: translateY(40px);
+  opacity: 0;
+  animation: workplaceFadeUp 0.8s ease forwards;
+}
+
+.workplace-card:hover {
+  transform: translateY(0) scale(1.01);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+.workplace-card-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 18px 20px;
+  color: #ffffff;
+}
+
+.workplace-card-overlay h3 {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.workplace-card-overlay p {
+  font-size: 13px;
+  line-height: 1.4;
+  opacity: 0.95;
+}
+
+/* Card specific images */
+.workplace-card-1 {
+  background-image: url("../images/Carrers/campus.png");
+}
+
+.workplace-card-2 {
+  background-image: url("../images/Carrers/library.png");
+}
+
+.workplace-card-3 {
+  background-image: url("../images/Carrers/canteen.png");
+}
+
+.workplace-card-4 {
+  background-image: url("../images/Carrers/townhall.png");
+}
+
+.workplace-card-5 {
+  background-image: url("../images/Carrers/guest.png");
+}
+
+.workplace-card-6 {
+  background-image: url("../images/Carrers/solar.png");
+}
+
+/* Staggered animation delays */
+.workplace-card-1 { animation-delay: 0s; }
+.workplace-card-2 { animation-delay: 0.1s; }
+.workplace-card-3 { animation-delay: 0.2s; }
+.workplace-card-4 { animation-delay: 0.3s; }
+.workplace-card-5 { animation-delay: 0.4s; }
+.workplace-card-6 { animation-delay: 0.5s; }
+
+@keyframes workplaceFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 992px) {
+  .workplace-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .workplace-section {
+    padding: 60px 0 70px 0;
+  }
+
+  .workplace-title {
+    font-size: 24px;
+    line-height: 30px;
+  }
+
+  .workplace-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========Our Values Section ================*/
+.values-section {
+  background: #ffffff;
+}
+
+.values-title {
+  font-size: 32px;
+  line-height: 40px;
+  color: #111;
+  margin-bottom: 32px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.value-card {
+  background: #f7edf7;
+  border-radius: 18px;
+  padding: 70px 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.04);
+  transition: background-color 0.3s ease, color 0.3s ease,
+    transform 0.3s ease, box-shadow 0.3s ease;
+  height: 350px;
+}
+
+/* .value-card-primary {
+  background: #8b307c;
+  color: #ffffff;
+} */
+
+.value-card-primary p {
+  color: #f7dff2;
+}
+
+.value-icon {
+  width: 0px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: #8b307c;
+  transition: background-color 0.3s ease, color 0.3s ease, filter 0.3s ease;
+  padding-left: 50px;
+}
+
+.value-icon img {
+  width: 80px;
+  height: 80px;
+}
+
+.value-card h3 {
+  /* font-size: 20px; */
+  font-weight: 500;
+  margin: 0;
+  font-family: 'Amplitude';
+}
+
+.value-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 19px;
+  color: #4b5963;
+  font-family: 'Amplitude';
+}
+
+/* Hover animation: color + slight lift */
+.value-card:hover {
+  background: #8b307c;
+  color: #ffffff;
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+.value-card:hover .value-icon {
+  background: transparent;
+  color: #ffffff;
+}
+
+.value-card:hover .value-icon img {
+  filter: brightness(0) saturate(100%) invert(100%);
+}
+
+.value-card:hover p {
+  color: #f7dff2;
+}
+
+@media (max-width: 992px) {
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .values-section {
+    padding: 60px 0 70px 0;
+  }
+
+  .values-title {
+    font-size: 24px;
+    line-height: 30px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
 }

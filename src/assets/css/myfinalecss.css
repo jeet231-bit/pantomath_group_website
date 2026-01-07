@@ -65,6 +65,7 @@
     height: 100%;
     object-fit: cover;
     padding: 58px;
+    padding-bottom: 40px;
 }
 
 .left-col {
@@ -132,7 +133,6 @@
     color: #ffffff;
 }
 
-<<<<<<< HEAD
 .newAboutboxdes:hover .defapng {
     display: none;
 }
@@ -151,8 +151,6 @@
 
 
 
-=======
->>>>>>> fixHead
 .three-col-item:hover h4 {
     font-weight: 400;
     font-size: 20px;
@@ -795,7 +793,7 @@
 
 .vision-wrapper {
     position: relative;
-    /* margin: 80px 120px; */
+    margin: 100px 120px;
     margin-bottom: 150px;
 }
 
@@ -826,7 +824,7 @@
 /* Text */
 .vision-content h3 {
     font-size: 40px;
-    font-weight: 700;
+    font-weight: 400;
     line-height: 48px;
     color: #8E2A8A;
     margin-bottom: 12px;
@@ -838,6 +836,7 @@
     color: #333333;
     max-width: 1180px;
     font-weight: 300;
+    font-family: 'Amplitude';
 }
 
 /* Right icon */
@@ -987,6 +986,10 @@ section.csr-wrapper.cust-container.\.cust-containering {
         padding-left: 25px;
         padding-right: 25px;
     }
+    .cust-container {
+    padding-left: 10px;
+    padding-right: 10px;
+}
 }
 
 
@@ -1479,6 +1482,7 @@ p.my-diagonal-arr>a {
 
 
 
+
 @media (max-width: 992px) {
 
     /* Parent flex ko column bana do */
@@ -1639,7 +1643,7 @@ img.myemptycart {
 
 @media (max-width: 1150px) {
     .left-col-inner.mainconta {
-        padding: 50px !important;
+        padding: 40px !important;
     }
 
     .consutrad {
@@ -1650,7 +1654,7 @@ img.myemptycart {
 
 @media (max-width: 992px) {
     .mygraph {
-        margin-top: 50px;
+        margin-top: 0px;
         padding-left: 50px;
     }
 

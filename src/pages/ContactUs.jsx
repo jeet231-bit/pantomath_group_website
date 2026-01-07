@@ -6,7 +6,7 @@ import {
   FiUser,
   FiThumbsUp,
 } from "react-icons/fi";
-import rightimage from "../assets/images/Contactus/rightimage.png";
+import imgcontact from "../assets/images/Contactus/imgcontact.png";
 
 const ContactUs = () => {
   const [form, setForm] = useState({
@@ -42,7 +42,7 @@ const ContactUs = () => {
     {
       icon: <FiPhoneCall />,
       title: "Call Us Anytime",
-      desc: "02269146700",
+      desc: "9876543210",
     },
     {
       icon: <FiMail />,
@@ -79,7 +79,8 @@ const ContactUs = () => {
             </p>
             <p>
               <span>
-                6 Maker Chamber Nariman Point Mumbai,<br/> Maharashtra 400021
+                6 Maker Chamber Nariman Point Mumbai,
+                <br /> Maharashtra 400021
               </span>
             </p>
           </div>
@@ -106,22 +107,22 @@ const ContactUs = () => {
         </div>
       </section>
 
-      <section className="insight-section">
-        <div className="insight-container">
-          {/* LEFT CONTENT */}
-          <div className="insight-content">
-            <h2 className="textcolor">End-to-End Execution<br/> Professional Teams</h2>
-
-            <p>
-              We're here to support your investment, advisory, technology, and
-              partnership needs. Reach out to us for inquiries, collaborations
-              or to join our network.
-            </p>
+      <section>
+        <div className="slide-content-wrapper invbankbac">
+          <div className="left-col">
+            <div className="left-col-inner mainconta">
+              <h1 className="headingcontent">
+                End-to-End Execution <br /> Professional Teams
+              </h1>
+              <p>
+                We're here to support your investment, advisory, technology, and <br />
+                partnership needs. <br /> Reach out to us for inquiries, collaborations
+                or to join our network.
+              </p>
+            </div>
           </div>
-
-          {/* RIGHT IMAGE */}
-          <div className="insight-image-wrapper">
-            <img src={rightimage} alt="Industry" />
+          <div className="right-col newAbout mygraph">
+            <img src={imgcontact} alt="slide visual" />
           </div>
         </div>
       </section>
