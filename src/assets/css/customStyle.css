@@ -9,24 +9,40 @@
 }
 
 /* ================= LOGO SWAP ================= */
-.header .logo-hover {
+.header.absolute .logo-default {
+    display: block;
+}
+
+.header.absolute .logo-hover {
     display: none;
 }
 
-.header:hover .logo-default {
+.header.fixed .logo-default {
+    display: none;
+}
+
+.header.fixed .logo-hover {
+    display: block;
+}
+
+/* .header .logo-hover {
+    display: none;
+} */
+
+/* .header:hover .logo-default {
     display: none;
 }
 
 .header:hover .logo-hover {
     display: block;
-}
+} */
 
 /* ================= NAVBAR (Scoped) ================= */
 .header .navbar {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 24px 80px;
+    padding: 18px 0;
     background: transparent;
 }
 
@@ -88,10 +104,7 @@
     position: absolute;
     top: 100%;
     left: 0;
-    min-width: 260px;
-    background: rgba(0, 0, 0, 0.85);
-    backdrop-filter: blur(6px);
-    padding: 20px;
+    background: transparent;
     opacity: 0;
     visibility: hidden;
     transform: translateY(10px);
@@ -101,25 +114,52 @@
 }
 
 .header .dropdown-inner {
-    display: flex;
+    /* display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 14px; */
+    background: #fff;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    box-shadow: 0 2px 8px #00000026;
+    margin-top: 28px;
+    padding: 12px;
 }
 
 .header .dropdown-inner a {
     font-family: "Amplitude";
-    font-size: 14px;
+    font-size: 16px;
+    font-weight: 400;
     color: #ffffff;
     text-decoration: none;
 }
 
 .header .dropdownfstchld {
     display: flex;
-    justify-content: space-between;
+    justify-content: unset;
     align-items: center;
+    color: #8B307C !important;
+    font-size: 16px !important;
+}
+
+.header .dropdownfstchld:hover {
+    color: #fff !important;
+}
+
+.header .dropdownfstchld>img {
+    margin-left: 10px;
+}
+
+.dropdown .dropdownfstchld:hover img {
+    filter: brightness(1000);
+    opacity: 1;
 }
 
 /* ================= MOBILE ================= */
+
+.header.fixed .hamburger {
+    color: #000;
+}
+
 .header .hamburger {
     display: none;
     font-size: 26px;
@@ -128,30 +168,7 @@
 }
 
 /* ================= MOBILE MENU ================= */
-.header .mobile-menu {
-    position: fixed;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.95);
-    padding: 100px 24px 24px;
-    overflow-y: auto;
-    z-index: 999;
-}
 
-.header .mobile-item-outer {
-    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
-}
-
-.header .mobile-item {
-    font-family: "Amplitude";
-    font-size: 16px;
-    color: #ffffff;
-    padding: 16px 0;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    cursor: pointer;
-    text-decoration: none;
-}
 
 .header .mobile-arrow img {
     width: 14px;
@@ -162,24 +179,6 @@
     transform: rotate(180deg);
 }
 
-.header .mobile-submenu {
-    display: none;
-    flex-direction: column;
-    padding-left: 12px;
-    padding-bottom: 12px;
-}
-
-.header .mobile-submenu.show {
-    display: flex;
-}
-
-.header .mobile-submenu a {
-    font-family: "Amplitude";
-    font-size: 14px;
-    color: #ffffff;
-    padding: 10px 0;
-    text-decoration: none;
-}
 
 .headerBtn {
     background: #8B307C !important;
@@ -201,15 +200,11 @@
     }
 
     .header .navbar {
-        padding: 20px 24px;
+        padding: 20px 0;
     }
 }
 
 /* ================= HEADER HOVER STATE ================= */
-.header:hover {
-    background: #ffffff;
-}
-
 .header,
 .header .navbar,
 .header .nav-item,
@@ -217,59 +212,126 @@
     transition: background 0.25s ease, color 0.25s ease;
 }
 
-/* Text turns dark on header hover */
-.header:hover .nav-item,
-.header:hover .nav-item a {
-    color: #000000;
+/* At top */
+.header {
+    transition: transform 0.35s ease, opacity 0.35s ease;
 }
 
-.header:hover .arrow img {
+.header.absolute {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    background: transparent;
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* On scroll */
+.header.fixed {
+    position: fixed;
+    background: #fff;
+    top: 0;
+    left: 0;
+    box-shadow: 1px 2px 6px 1px #80808038;
+    /* transform: translateY(0);
+    opacity: 1; */
+    animation: slideDown 0.35s ease forwards;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}
+
+/* Text turns dark on header hover */
+/* .header:hover .arrow img {
+    filter: invert(1);
+} */
+
+.header.fixed .arrow img {
     filter: invert(1);
 }
 
-/* ================= TRUE FULL-WIDTH DROPDOWN ================= */
-.header .dropdown {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    width: 100%;
-    background: #ffffff;
-    padding: 20px 15px;
-    border-top: 1px solid #e5e5e5;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
-
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(10px);
-    transition: all 0.25s ease;
-    pointer-events: none;
-    z-index: 200;
+.header.fixed .nav-item {
+    color: #000;
 }
+
+.header .nav-item.headerBtn {
+    color: #fff;
+}
+
+/* ================= TRUE FULL-WIDTH DROPDOWN ================= */
+
 
 /* Center dropdown content */
-.header .dropdown-inner {
-    max-width: 1440px;
-    margin: 0 auto;
-}
+
 
 .header .dropdown-inner a {
-    color: #000000;
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    color: #4B5963;
+    font-size: 14px;
+    line-height: 15px;
+    padding: 12px;
+    transition: .3s;
+    font-weight: 400;
 }
 
 .header .dropdown-inner a:hover {
-    color: #8B307C;
+    background: var(--head-hover-bgclr);
+    color: #fff;
+    transition: .3s;
 }
 
-.header .has-sub:hover>.dropdown {
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
-    pointer-events: auto;
-}
 
-@media (max-width: 1024px) {
-    .header:hover {
-        background: transparent;
+@media only screen and (max-width:1024px) {
+    .header.open {
+        background: #fff;
     }
+
+    .header.open .hamburger {
+        color: #000;
+    }
+
+    .header.open .logo-default {
+        display: none;
+    }
+
+    .header.open .logo-hover {
+        display: block;
+    }
+
+    .mobile-item-outer .mobile-item {
+        color: #8B307C;
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    .header .dropdownfstchld.mobdropdownfirst {
+        justify-content: unset;
+        font-size: 16px;
+        font-weight: 400;
+        color: #4B5963;
+    }
+
+    .header .dropdownfstchld.mobdropdownfirst>img {
+        margin-left: 10px;
+    }
+
+    .mobile-submenu a {
+        color: #4B5963 !important;
+    }
+
+    /* .header:not(.mobile-menu) {
+        background-color: #fff;
+    } */
+
 }

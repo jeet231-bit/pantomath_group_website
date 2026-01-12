@@ -718,13 +718,6 @@
 /* Wrapper */
 /* Wrapper */
 
-
-/* Custom container padding (like upper container) */
-.cust-container {
-    padding-left: 100px;
-    padding-right: 100px;
-}
-
 /* Main container */
 .csr-container {
     max-width: 1240px;

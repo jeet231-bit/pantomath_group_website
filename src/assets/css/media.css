@@ -1,0 +1,305 @@
+@media only screen and (max-width:1200px) {
+    .cust-container {
+        padding: 0 16px;
+    }
+
+    .hero-content,
+    .hero-tabs-nav {
+        padding: 0 16px;
+    }
+
+
+    .hero-content h1 {
+        font-size: 55px;
+    }
+
+    .hero-content h1 br {
+        display: none;
+    }
+
+    .service-slider-sec .ibf-head {
+        padding: 0 40px 0 16px;
+    }
+}
+
+@media only screen and (max-width:992px) {
+    .impact-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .service-slider-sec .ibf-head {
+        padding: 40px 16px;
+    }
+
+    .ibf-grid .ibf-left {
+        background: none;
+    }
+
+    .service-slider-sec .ibf-grid {
+        grid-template-columns: 100%;
+        background: url(/src/assets/images/home/raysbg.webp) no-repeat;
+        background-position: top left;
+        background-size: 100%;
+    }
+
+    .service-slider-sec .ibf-right {
+        padding: 20px 0 20px 16px;
+    }
+
+    .service-slider-sec .custom-pagination.desktop-visible {
+        display: none;
+    }
+
+    .service-slider-sec .custom-pagination.mobile-visible {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        margin: 20px 0 50px 0;
+    }
+
+    .common-sec-title {
+        font-size: 38px;
+        line-height: 46px;
+    }
+
+    .io-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+        gap: 40px;
+    }
+
+    .io-container .io-image {
+        padding-right: 16px;
+    }
+
+    .io-content {
+        padding: 0 16px;
+    }
+
+
+}
+
+@media only screen and (max-width:768px) {
+    .insights-wrapper .image-wrap {
+        height: 160px;
+    }
+
+    .topgap100 {
+        margin-top: 60px;
+    }
+
+    .financial-cards {
+        gap: 20px;
+    }
+
+    .financial-card {
+        height: 300px;
+    }
+
+    .financial-card:hover {
+        height: 340px;
+    }
+
+    .financial-card .card-overlay {
+        padding: 15px;
+    }
+
+    .financial-title {
+        font-size: 28px;
+    }
+
+    .financial-subtitle {
+        font-size: 15px;
+    }
+
+    .homepagepowering-modal.show .modal .modal-content {
+        flex-wrap: wrap;
+        gap: 25px;
+        justify-content: start;
+    }
+
+    .homepagepowering-modal.show .modal {
+        width: 90vw;
+        padding: 20px 16px;
+    }
+
+    .homepagepowering-modal-right .modal-link {
+        margin-bottom: 10px;
+    }
+
+    .homepagepowering-modal-left {
+        width: 50%;
+    }
+
+    .homepagepowering-modal-right {
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width:676px) {
+    .eyebrow {
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+        line-height: 48px;
+        margin: 16px 0 30px 0;
+    }
+
+    .hero-link {
+        font-size: 14px;
+    }
+
+    .comon-cta .arowbtnicn>img {
+        width: 22px;
+        height: 22px;
+    }
+
+    .hero-tabs-nav {
+        padding: 0 16px;
+    }
+
+    .hero-tabs-nav .tab-btn {
+        font-size: 12px;
+        padding: 16px 0;
+    }
+
+    .impact-card {
+        background: #F4EDF1;
+        padding: 10px 15px;
+    }
+
+    .impact-container {
+        gap: 16px;
+    }
+
+    .impact-icon {
+        width: 22px;
+        top: -5px;
+    }
+
+    .impact-value {
+        font-size: 32px;
+        line-height: 38px;
+        margin-left: 15px;
+    }
+
+    .impact-label {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .common-sec-title,
+    .commcon-head h3 {
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    .ibf-card-image {
+        height: 170px;
+    }
+
+    .ibf-card-desc {
+        padding: 16px;
+    }
+
+    .ibf-card-image .ibfcard-icn {
+        width: 60px;
+        bottom: -25px;
+        height: 60px;
+    }
+
+    .ibf-swiper .card-title {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .service-slider-sec .ibf-right {
+        /* background-size: cover;
+        background-position: right -105px top; */
+        background-size: cover;
+        background-position: right top;
+        border-top-left-radius: 30px;
+        border-bottom-left-radius: 30px;
+        margin-left: 10px;
+        overflow: hidden;
+    }
+
+    .investment-card {
+        padding: 16px;
+    }
+
+    .investment-section .investment-section-inner {
+        gap: 20px;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+    }
+
+    .investment-card h3 {
+        font-size: 14px;
+        line-height: 20px;
+        margin-bottom: 0;
+    }
+
+    .homepagepowering-modal .common-sec-title {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .homepagepowering-modal-right ul li {
+        font-size: 14px;
+    }
+
+    .ibf-head>p.pinktitle {
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    .financial-cards {
+        gap: 20px;
+        display: flex;
+        flex-wrap: nowrap;
+        overflow: hidden;
+        overflow-x: scroll;
+    }
+
+    .financial-card {
+        height: 300px;
+        min-width: 75%;
+    }
+
+    .card-overlay h3 {
+        font-size: 16px;
+    }
+
+    .io-tag {
+        font-size: 16px;
+    }
+
+    .insights-wrapper .insight-card .title {
+        font-size: 16px;
+    }
+
+    .insights-wrapper .insight-card .description {
+        font-size: 12px;
+    }
+
+    .insights-wrapper .swiper-fraction span {
+        font-size: 14px;
+    }
+}
+
+@media only screen and (max-width:375px) {
+    .impact-container {
+        gap: 10px;
+    }
+
+    .impact-value {
+        font-size: 20px;
+        line-height: 30px;
+        margin-left: 10px;
+    }
+}

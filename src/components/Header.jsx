@@ -1,56 +1,135 @@
-import React, { useState } from "react";
-import Headlogo from "../assets/images/pantomath-headLogo.svg";
-import HeadlogoDark from "../assets/images/darkLogo.svg";
-import bottomangle from "../assets/images/arrow-downWh.svg";
-import DiagArrowicn from "../assets/images/arrow-downMb.svg";
-import greyarrowicn from "../assets/images/arrow-downMb.svg";
+import React, { useState, useEffect } from "react";
+import Headlogo from "../assets/images/pantowhitelogo.svg";
+import HeadlogoDark from "../assets/images/pantodarklogo.svg";
+import bottomangle from "../assets/images/bottomanglewhite.svg";
+import bottomangleclk from "../assets/images/bottomangle-grey.svg";
+import DiagArrowicn from "../assets/images/diagonalarw.svg";
+import greyarrowicn from "../assets/images/diagonalarw.svg";
 
 
 const Header = () => {
     const [mobileOpen, setMobileOpen] = useState(false);
     const [openMenu, setOpenMenu] = useState(null);
+    const [isFixed, setIsFixed] = useState(false);
+
+    useEffect(() => {
+        const handleScroll = () => {
+            if (window.scrollY > 0) {
+                setIsFixed(true);
+            } else {
+                setIsFixed(false);
+            }
+        };
+
+        window.addEventListener("scroll", handleScroll);
+        return () => window.removeEventListener("scroll", handleScroll);
+    }, []);
 
     const toggleSubMenu = (name) => {
         setOpenMenu(openMenu === name ? null : name);
     };
 
     return (
-        <header className="header">
-            <div className="navbar">
+        <header className={`header ${isFixed ? "fixed" : "absolute"} ${mobileOpen ? "open" : ""}`} >
+            <div className="cust-container">
+                <div className="navbar">
 
-                {/* LOGO */}
-                {/* <div className="head-logo">
+                    {/* LOGO */}
+                    {/* <div className="head-logo">
                     <a href="/">
                         <img src={Headlogo} alt="Logo" />
                     </a>
                 </div> */}
-                <div className="head-logo">
-                    <a href="/">
-                        <img src={Headlogo} alt="Logo" className="logo-default" />
-                        <img src={HeadlogoDark} alt="Logo Dark" className="logo-hover" />
-                    </a>
+                    <div className="head-logo">
+                        <a href="/">
+                            <img src={Headlogo} alt="Logo" className="logo-default" />
+                            <img src={HeadlogoDark} alt="Logo Dark" className="logo-hover" />
+                        </a>
+                    </div>
+
+                    {/* ---------------- DESKTOP MENU ---------------- */}
+                    <nav className="nav-links desktop-only">
+
+                        {/* ABOUT US */}
+                        <div className="nav-item has-sub">
+                            About Us <span className="arrow"><img src={bottomangle} alt="" /></span>
+                            <div className="dropdown">
+                                <div className="dropdown-inner">
+                                    <a href="/about">Who We Are</a>
+                                    <a href="/leadership">Leadership</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* BUSINESS VERTICALS */}
+                        <div className="nav-item has-sub">
+                            Business Verticals <span className="arrow"><img src={bottomangle} alt="" /></span>
+                            <div className="dropdown">
+                                <div className="dropdown-inner">
+                                    <a href="/businessVerticals" className="dropdownfstchld">Business Verticals <img src={DiagArrowicn} alt="" /></a>
+                                    <a href="/investment-banking">Investment Banking</a>
+                                    <a href="/asset-management">Asset Management</a>
+                                    <a href="/stock-broking">Stock Broking</a>
+                                    <a href="/institutional-equities">Institutional Equities</a>
+                                    <a href="/fintech-ai">Fintech & AI</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* INDUSTRIES */}
+                        <div className="nav-item has-sub">
+                            Industries <span className="arrow"><img src={bottomangle} alt="" /></span>
+                            <div className="dropdown">
+                                <div className="dropdown-inner">
+                                    <a href="/industry" className="dropdownfstchld">Industries <img src={DiagArrowicn} alt="" /></a>
+                                    <a href="/consumerTrade">Consumer & Trade</a>
+                                    <a href="/industrial-manufacturing">Industrial & Manufacturing</a>
+                                    <a href="/energy-material">Energy & Material</a>
+                                    <a href="/healthcare">Healthcare</a>
+                                    <a href="/digital-technology">Digital & Technology</a>
+                                    <a href="/business-services">Business Services</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a className="nav-item" href="/insight">Insights</a>
+                        <a className="nav-item headerBtn" href="/contactus">Contact Us</a>
+                    </nav>
+
+                    {/* ---------------- MOBILE TOGGLE ---------------- */}
+                    <div className="hamburger" onClick={() => setMobileOpen(!mobileOpen)}>
+                        {mobileOpen ? "✕" : "☰"}
+                    </div>
                 </div>
 
-                {/* ---------------- DESKTOP MENU ---------------- */}
-                <nav className="nav-links desktop-only">
+                {/* ---------------- MOBILE MENU ---------------- */}
+                {mobileOpen && (
+                    <div className="mobile-menu">
 
-                    {/* ABOUT US */}
-                    <div className="nav-item has-sub">
-                        About Us <span className="arrow"><img src={bottomangle} alt="" /></span>
-                        <div className="dropdown">
-                            <div className="dropdown-inner">
-                                <a href="/about">Who We Are</a>
+                        {/* ABOUT US */}
+                        <div className="mobile-item-outer">
+                            <div className="mobile-item" onClick={() => toggleSubMenu("about")}>
+                                About Us
+                                <span className={`mobile-arrow ${openMenu === "about" ? "rotate" : ""}`}>
+                                    <img src={bottomangleclk} alt="" />
+                                </span>
+                            </div>
+                            <div className={`mobile-submenu ${openMenu === "about" ? "show" : ""}`}>
+                                <a href="/who-we-are">Who We Are</a>
                                 <a href="/leadership">Leadership</a>
                             </div>
                         </div>
-                    </div>
 
-                    {/* BUSINESS VERTICALS */}
-                    <div className="nav-item has-sub">
-                        Business Verticals <span className="arrow"><img src={bottomangle} alt="" /></span>
-                        <div className="dropdown">
-                            <div className="dropdown-inner">
-                                <a href="/businessVerticals" className="dropdownfstchld">Business Verticals <img src={DiagArrowicn} alt="" /></a>
+                        {/* BUSINESS VERTICALS */}
+                        <div className="mobile-item-outer">
+                            <div className="mobile-item" onClick={() => toggleSubMenu("verticals")}>
+                                Business Verticals
+                                <span className={`mobile-arrow ${openMenu === "verticals" ? "rotate" : ""}`}>
+                                    <img src={bottomangleclk} alt="" />
+                                </span>
+                            </div>
+                            <div className={`mobile-submenu ${openMenu === "verticals" ? "show" : ""}`}>
+                                <a href="/" className="dropdownfstchld mobdropdownfirst">Business Verticals <img src={greyarrowicn} alt="" /></a>
                                 <a href="/investment-banking">Investment Banking</a>
                                 <a href="/asset-management">Asset Management</a>
                                 <a href="/stock-broking">Stock Broking</a>
@@ -58,15 +137,17 @@ const Header = () => {
                                 <a href="/fintech-ai">Fintech & AI</a>
                             </div>
                         </div>
-                    </div>
-
-                    {/* INDUSTRIES */}
-                    <div className="nav-item has-sub">
-                        Industries <span className="arrow"><img src={bottomangle} alt="" /></span>
-                        <div className="dropdown">
-                            <div className="dropdown-inner">
-                                <a href="/industry" className="dropdownfstchld">Industries <img src={DiagArrowicn} alt="" /></a>
-                                <a href="/consumerTrade">Consumer & Trade</a>
+                        {/* INDUSTRIES */}
+                        <div className="mobile-item-outer">
+                            <div className="mobile-item" onClick={() => toggleSubMenu("industries")}>
+                                Industries
+                                <span className={`mobile-arrow ${openMenu === "industries" ? "rotate" : ""}`}>
+                                    <img src={bottomangleclk} alt="" />
+                                </span>
+                            </div>
+                            <div className={`mobile-submenu ${openMenu === "industries" ? "show" : ""}`}>
+                                <a href="/" className="dropdownfstchld mobdropdownfirst">Industries <img src={greyarrowicn} alt="" /></a>
+                                <a href="/consumer-trade">Consumer & Trade</a>
                                 <a href="/industrial-manufacturing">Industrial & Manufacturing</a>
                                 <a href="/energy-material">Energy & Material</a>
                                 <a href="/healthcare">Healthcare</a>
@@ -74,82 +155,17 @@ const Header = () => {
                                 <a href="/business-services">Business Services</a>
                             </div>
                         </div>
+
+                        <div className="mobile-item-outer">
+                            <a className="mobile-item" href="/insights">Insights</a>
+                        </div>
+                        <div className="mobile-item-outer">
+                            <a className="mobile-item" href="/contact">Contact Us</a>
+                        </div>
+
                     </div>
-
-                    <a className="nav-item" href="/insight">Insights</a>
-                    <a className="nav-item headerBtn" href="/contactus">Contact Us</a>
-                </nav>
-
-                {/* ---------------- MOBILE TOGGLE ---------------- */}
-                <div className="hamburger" onClick={() => setMobileOpen(!mobileOpen)}>
-                    {mobileOpen ? "✕" : "☰"}
-                </div>
+                )}
             </div>
-
-            {/* ---------------- MOBILE MENU ---------------- */}
-            {mobileOpen && (
-                <div className="mobile-menu">
-
-                    {/* ABOUT US */}
-                    <div className="mobile-item-outer">
-                        <div className="mobile-item" onClick={() => toggleSubMenu("about")}>
-                            About Us
-                            <span className={`mobile-arrow ${openMenu === "about" ? "rotate" : ""}`}>
-                                <img src={bottomangle} alt="" />
-                            </span>
-                        </div>
-                        <div className={`mobile-submenu ${openMenu === "about" ? "show" : ""}`}>
-                            <a href="/who-we-are">Who We Are</a>
-                            <a href="/leadership">Leadership</a>
-                        </div>
-                    </div>
-
-                    {/* BUSINESS VERTICALS */}
-                    <div className="mobile-item-outer">
-                        <div className="mobile-item" onClick={() => toggleSubMenu("verticals")}>
-                            Business Verticals
-                            <span className={`mobile-arrow ${openMenu === "verticals" ? "rotate" : ""}`}>
-                                <img src={bottomangle} alt="" />
-                            </span>
-                        </div>
-                        <div className={`mobile-submenu ${openMenu === "verticals" ? "show" : ""}`}>
-                            <a href="/" className="dropdownfstchld mobdropdownfirst">Business Verticals <img src={greyarrowicn} alt="" /></a>
-                            <a href="/investment-banking">Investment Banking</a>
-                            <a href="/asset-management">Asset Management</a>
-                            <a href="/stock-broking">Stock Broking</a>
-                            <a href="/institutional-equities">Institutional Equities</a>
-                            <a href="/fintech-ai">Fintech & AI</a>
-                        </div>
-                    </div>
-                    {/* INDUSTRIES */}
-                    <div className="mobile-item-outer">
-                        <div className="mobile-item" onClick={() => toggleSubMenu("industries")}>
-                            Industries
-                            <span className={`mobile-arrow ${openMenu === "industries" ? "rotate" : ""}`}>
-                                <img src={bottomangle} alt="" />
-                            </span>
-                        </div>
-                        <div className={`mobile-submenu ${openMenu === "industries" ? "show" : ""}`}>
-                            <a href="/" className="dropdownfstchld mobdropdownfirst">Industries <img src={greyarrowicn} alt="" /></a>
-                            <a href="/consumer-trade">Consumer & Trade</a>
-                            <a href="/industrial-manufacturing">Industrial & Manufacturing</a>
-                            <a href="/energy-material">Energy & Material</a>
-                            <a href="/healthcare">Healthcare</a>
-                            <a href="/digital-technology">Digital & Technology</a>
-                            <a href="/business-services">Business Services</a>
-                        </div>
-                    </div>
-
-                    <div className="mobile-item-outer">
-                        <a className="mobile-item" href="/insights">Insights</a>
-                    </div>
-                    <div className="mobile-item-outer">
-                        <a className="mobile-item" href="/contact">Contact Us</a>
-                    </div>
-
-                </div>
-            )}
-
         </header>
     );
 };

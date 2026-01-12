@@ -1,3 +1,144 @@
+/* Home page banner section */
+.homr-hero-banner {
+  position: relative;
+  height: 115vh;
+  overflow: hidden;
+  color: #fff;
+  font-family: "Amplitude", sans-serif;
+}
+
+/* Slides */
+.hero-slide {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  /* transform: scale(1.06); */
+  transition:
+    opacity 0.8s ease,
+    transform 1s ease;
+  will-change: opacity, transform;
+  display: flex;
+  align-items: center;
+}
+
+.hero-slide.active {
+  opacity: 1;
+  /* transform: scale(1); */
+  z-index: 1;
+}
+
+
+.hero-slide::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg,
+      rgba(0, 0, 0, 0.7) 25%,
+      rgba(0, 0, 0, 0.15) 70%);
+}
+
+
+/* Content */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 80px;
+
+  /* opacity: 0; */
+  transform: translateY(30px);
+  transition:
+    /* opacity 0.6s ease 0.25s, */
+    transform 0.6s ease 0.25s;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.hero-slide.active .hero-content {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+.eyebrow {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.hero-content h1 {
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 1.2;
+  margin: 20px 0 40px 0;
+  white-space: pre-line;
+}
+
+.hero-link {
+  font-size: 16px;
+  color: #fff;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Tabs */
+.hero-tabs-nav {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  display: flex;
+  gap: 40px;
+  z-index: 3;
+  padding: 0 80px;
+  width: 100%;
+  max-width: 1440px;
+  transform: translate(-50%, 0%);
+}
+
+.hero-tabs-nav .tab-btn {
+  width: 50%;
+  background: none;
+  border: none;
+  color: #bbb;
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+  padding: 20px 0;
+  position: relative;
+}
+
+.hero-tabs-nav .tab-btn::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0%;
+  height: 2px;
+  background: #D99BCF;
+  transition: width 0.4s ease;
+}
+
+.hero-tabs-nav .tab-btn.active::after {
+  width: 100%;
+}
+
+
+.hero-tabs-nav .tab-btn.active {
+  color: #fff;
+}
+
+.hero-tabs-nav .tab-btn.active::after {
+  width: 100%;
+}
+
+/* End Home page banner section */
 .homepage-banner {
   position: relative;
   width: 100%;
@@ -140,18 +281,6 @@
   gap: 36px;
 }
 
-.nav-item {
-  position: relative;
-  font-family: "Amplitude";
-  font-size: 16px;
-  line-height: 23px;
-  color: #ffffff;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-
 .nav-item a {
   color: #ffffff;
   text-decoration: none;
@@ -175,8 +304,7 @@
   left: 0;
   min-width: 260px;
   background: rgba(0, 0, 0, 0.85);
-  backdrop-filter: blur(6px);
-  padding: 20px;
+  padding: 0;
   opacity: 0;
   visibility: hidden;
   transform: translateY(10px);
@@ -186,7 +314,7 @@
 .dropdown-inner {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 5pxs;
 }
 
 .dropdown-inner a {
@@ -212,24 +340,25 @@
 
 /* ================= MOBILE MENU ================= */
 .mobile-menu {
-  position: fixed;
-  top: 0;
-  right: 0;
-  width: 100%;
-  height: 100vh;
-  background: rgba(0, 0, 0, 0.95);
-  padding: 100px 24px 24px;
+  background: #fff;
+  /* padding: 20px; */
   overflow-y: auto;
+  display: flex;
+  flex-direction: column;
 }
 
 .mobile-item-outer {
-  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  border-bottom: 1px solid #8B307C;
+}
+
+.mobile-item-outer:last-child {
+  border-bottom: none;
 }
 
 .mobile-item {
   font-family: "Amplitude";
   font-size: 16px;
-  color: #ffffff;
+  color: #000;
   padding: 16px 0;
   display: flex;
   justify-content: space-between;
@@ -250,7 +379,7 @@
 .mobile-submenu {
   display: none;
   flex-direction: column;
-  padding-left: 12px;
+  padding-left: 0;
   padding-bottom: 12px;
 }
 
@@ -261,9 +390,14 @@
 .mobile-submenu a {
   font-family: "Amplitude";
   font-size: 14px;
-  color: #ffffff;
+  color: #000;
   padding: 10px 0;
   text-decoration: none;
+  border-bottom: 1px solid #4B59631A;
+}
+
+.mobile-submenu a:last-child {
+  border-bottom: none;
 }
 
 /* ================= RESPONSIVE ================= */
@@ -427,3 +561,213 @@
     padding: 24px 0;
   }
 }
+
+
+
+/* Powering Growth for Businesses section */
+/* SECTION */
+.investment-section .investment-section-inner {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+/* CARD */
+.investment-card {
+  background: #F4EDF1;
+  border-radius: 16px;
+  padding: 30px 20px 40px 20px;
+  text-align: center;
+  transition: background 0.3s ease;
+  height: 100%;
+}
+
+.investment-card .card-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  position: relative;
+}
+
+/* .investment-card .card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  flex-grow: 1;
+  justify-content: center;
+} */
+
+.investment-card:hover {
+  background: #8B307C;
+}
+
+.card-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.card-inner .logo {
+  height: 55px;
+  transition: opacity 0.3s ease;
+  width: 100%;
+}
+
+.card-inner .logo.hover {
+  position: absolute;
+  opacity: 0;
+}
+
+.investment-card:hover .logo.default {
+  opacity: 0;
+}
+
+.investment-card:hover .logo.hover {
+  opacity: 1;
+}
+
+.investment-card h3 {
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 400;
+  color: #8B307C;
+  margin-bottom: 18px;
+}
+
+.investment-card button {
+  text-decoration: underline;
+}
+
+.investment-card button {
+  background: none;
+  border: none;
+  color: #8B307C;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 18px;
+  margin-top: auto;
+}
+
+.investment-card:hover h3,
+.investment-card:hover button {
+  color: #fff;
+}
+
+/* MODAL */
+.homepagepowering-modal {
+  position: fixed;
+  inset: 0;
+  background: rgb(0 0 0 / 34%) !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  opacity: 1 !important;
+}
+
+.homepagepowering-modal.show .modal {
+  display: block;
+  position: relative;
+  height: 90vh;
+  background: #F4EDF1 !important;
+  border-radius: 16px;
+  padding: 20px 40px;
+  max-width: 800px;
+  width: 100%;
+  position: relative;
+  animation: fadeUp 0.3s ease;
+}
+
+.homepagepowering-modal.show .modal .modal-content {
+  background: transparent !important;
+  border: none;
+  border-radius: 0;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  gap: 40px;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.homepagepowering-modal .close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 999;
+}
+
+.modal-content {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.modal-content h2 {
+  color: #8B307C;
+  margin-bottom: 20px;
+}
+
+.homepagepowering-modal-left {
+  width: 40%;
+}
+
+.homepagepowering-modal-left img {
+  max-width: 100%;
+  text-align: center;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.homepagepowering-modal-right {
+  width: 60%;
+}
+
+.homepagepowering-modal-right ul {
+  padding-left: 18px;
+  margin-bottom: 20px;
+}
+
+.homepagepowering-modal-right ul li {
+  font-size: 16px;
+  font-weight: 300;
+  color: #000;
+}
+
+.homepagepowering-modal-right .modal-link {
+  display: inline-block;
+  color: #8B307C;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+}
+
+.homepagepowering-modal-right .modal-link:hover {
+  color: #8B307C;
+}
+
+.homepagepowering-modal-right .modal-link>img {
+  width: 14px;
+  margin-left: 10px;
+}
+
+/* End Powering Growth for Businesses section */
