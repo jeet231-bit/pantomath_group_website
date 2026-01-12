@@ -120,27 +120,27 @@ const BusinessVerticals = () => {
 
             <p>
               Pantomath offers an integrated suite of specialized verticals that
-              deliver end-<br/>to-end financial solutions—from capital markets to
-              investment management <br/>and fintech innovation.
+              deliver end-<br />to-end financial solutions—from capital markets to
+              investment management <br />and fintech innovation.
             </p>
 
             <p>
               Pantomath operates through a diversified set of business
-              verticals, each <br/>designed to deliver focused and high-impact
-              solutions across the financial<br/> spectrum. Our core verticals
-              include investment banking, asset management, <br/>institutional and
-              retail broking, financial research, and technology-driven<br/>
-              platforms. These verticals are strategically structured to provide end-to-end <br/>capabilities that cater to businesses, investors, and stakeholders across<br/> various stages of the financial lifecycle.
+              verticals, each <br />designed to deliver focused and high-impact
+              solutions across the financial<br /> spectrum. Our core verticals
+              include investment banking, asset management, <br />institutional and
+              retail broking, financial research, and technology-driven<br />
+              platforms. These verticals are strategically structured to provide end-to-end <br />capabilities that cater to businesses, investors, and stakeholders across<br /> various stages of the financial lifecycle.
 
             </p>
 
             <p>
               Our multi-vertical structure enables us to create synergies across
-              service lines,<br/> facilitating seamless collaboration and
-              cross-functional insight. Whether it is <br/>capital raising, portfolio
-              advisory, market intelligence, or digital investment <br/>solutions,
-              each vertical is aligned with our broader objective of delivering<br/>
-              sustainable value to clients. This integrated model allows Pantomath to<br/> function as a comprehensive financial partner, capable of addressing complex <br/>needs with precision, innovation, and efficiency—ultimately contributing to a<br/> more robust and inclusive financial ecosystem.
+              service lines,<br /> facilitating seamless collaboration and
+              cross-functional insight. Whether it is <br />capital raising, portfolio
+              advisory, market intelligence, or digital investment <br />solutions,
+              each vertical is aligned with our broader objective of delivering<br />
+              sustainable value to clients. This integrated model allows Pantomath to<br /> function as a comprehensive financial partner, capable of addressing complex <br />needs with precision, innovation, and efficiency—ultimately contributing to a<br /> more robust and inclusive financial ecosystem.
             </p>
           </div>
         </div>
@@ -200,55 +200,50 @@ const BusinessVerticals = () => {
       </section>
 
 
-       {/* Market-Leading Founders Section*/}
-        <section className="csr-wrapper cust-container .cust-containering">
-                <div className="csr-container mx-auto">
+      {/* Market-Leading Founders Section*/}
+      <section className="mlf csr-wrapper cust-container cust-containering">
+        <div className="csr-layout">
+          {/* Left Text Card */}
+          <div className="csr-card">
+            <div className="csr-card-inner">
+              <h2 className="text-white mt-3">
+                Market-Leading Founders
+              </h2>
 
-                    <div className="csr-layout">
+              <p className="mt-4 small text-white">
+                Leadership rooted in capital markets expertise and disciplined, long-term thinking.
+                <br /><br />
+                Pantomath is led by a leadership team that blends regulatory foresight, institutional rigor, and entrepreneurial depth. Co-founder Mahavir Lunawat is a widely respected capital markets leader, serving as Chairman of the Association of Investment Bankers of India (AIBI) and contributing to national policy committees under SEBI, IFSCA, and leading stock exchanges. Co-founder Madhu Lunawat, Founder of The Wealth Company, brings strong financial and strategic leadership from her experience at Infosys, ASREC, and as CFO of Edelweiss ARC.
+              </p>
+            </div>
+          </div>
+          {/* Images */}
+          <div className="csr-images">
 
-                        {/* Left Text Card */}
-                        <div className="csr-card">
-                            <div className="csr-card-inner">
-                                <h2 className="text-white mt-3">
-                                    Market-Leading Founders
-                                </h2>
+            <img
+              src={imgCenter}
+              alt="Plant"
+              className="plant-img"
+            />
 
-                                <p className="mt-4 small text-white">
-                                    Leadership rooted in capital markets expertise and disciplined, long-term thinking.
-                                    <br /><br />
-                                    Pantomath is led by a leadership team that blends regulatory foresight, institutional rigor, and entrepreneurial depth. Co-founder Mahavir Lunawat is a widely respected capital markets leader, serving as Chairman of the Association of Investment Bankers of India (AIBI) and contributing to national policy committees under SEBI, IFSCA, and leading stock exchanges. Co-founder Madhu Lunawat, Founder of The Wealth Company, brings strong financial and strategic leadership from her experience at Infosys, ASREC, and as CFO of Edelweiss ARC.
-                                </p>
-                            </div>
-                        </div>
+            <div className="right-images">
+              <img
+                src={imgTop}
+                alt="Healthcare"
+                className="health-img"
+              />
 
-                        {/* Images */}
-                        <div className="csr-images">
+              <img
+                src={imgBottom}
+                alt="Book"
+                className="book-img"
+              />
+            </div>
 
-                            <img
-                                src={imgCenter}
-                                alt="Plant"
-                                className="plant-img"
-                            />
+          </div>
 
-                            <div className="right-images">
-                                <img
-                                    src={imgTop}
-                                    alt="Healthcare"
-                                    className="health-img"
-                                />
-
-                                <img
-                                    src={imgBottom}
-                                    alt="Book"
-                                    className="book-img"
-                                />
-                            </div>
-
-                        </div>
-
-                    </div>
-                </div>
-            </section>
+        </div>
+      </section>
 
       <section className="services-wrapper">
         {/* LEFT IMAGE */}

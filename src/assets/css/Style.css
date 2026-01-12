@@ -9,7 +9,6 @@
 
 :root {
     --font-amplitude: "Amplitude", sans-serif;
-
     --fs-48: 48px;
     --lh-55: 55px;
     --fs-40: 40px;
@@ -36,6 +35,7 @@
 
 body {
     overflow-x: hidden;
+    font-family: var(--font-amplitude) !important;
 }
 
 .cust-container {
