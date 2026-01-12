@@ -1,4 +1,3 @@
-
 .myleaderinnerbanner {
     position: relative;
     background-image: url('../images/about/leadersbanner.png');
@@ -9,7 +8,9 @@
 
 .leaders-containers {
     margin: 100px;
-
+    margin-inline: auto;
+    display: flex;
+    justify-content: center;
 }
 
 .leaders-card-container {
@@ -22,16 +23,17 @@
 
 .leaderscard {
     border-radius: 20px;
-    background-position: 50%;
+    position: relative;
+    /* background-position: 50%;
     background-repeat: no-repeat;
     background-size: cover;
     width: 100%;
     display: flex;
     flex-direction: column;
-    justify-content: end;
+    justify-content: end; */
 }
 
-.leaderscard1 {
+/* .leaderscard1 {
     background-image: url('../images/about/mahaveer.png');
 }
 
@@ -43,14 +45,19 @@
     background-image: url('../images/about/ambareesh.png');
     background-position: 40%;
 
-}
+} */
 
 .leader-desc {
     background-color: white;
     border: 2px solid #8B307C;
-    margin: 0px 20px 20px 20px;
+    /* margin: 0px 20px 20px 20px; */
     border-radius: 12px;
     padding: 16px;
+    position: absolute;
+    bottom: 4%;
+    right: 5%;
+    z-index: 2;
+    width: calc(100% - 40px);
 }
 
 .leadnameandlinkedin {
@@ -172,11 +179,55 @@ p {
 
 
 @media (min-width: 1600px) {
-    .leaderscard {
+    /* .leaderscard {
         background-position-y: 10%;
-    }
+    } */
 
     .leaders-card-container {
         grid-auto-rows: minmax(280px, 480px);
     }
+}
+
+/* latest css */
+.leaderscard .leader-image {
+    border-radius: 20px;
+}
+
+.leader-modal-container {
+    display: flex;
+    gap: 20px;
+
+}
+
+.leader-modal-container .leader-modal-image {
+    border-radius: 8px;
+    max-width: 200px;
+    height: auto;
+}
+
+.leader-modal-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: flex-start;
+
+}
+
+.leader-modal-header .leader-modal-title h2 {
+    color: #8B307C;
+    font-family: var(--font-amplitude);
+    margin-bottom: 0;
+}
+
+.leader-modal-header span {
+    font-size: 18px;
+    font-family: var(--font-amplitude);
+    color: #000;
+}
+.leader-modal-content p{
+    margin-top: 16px;
+    font-weight: light;
+    font-size: 16px;
+    line-height: 24px;
+    font-family: var(--font-amplitude);
 }
