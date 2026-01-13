@@ -412,3 +412,132 @@ body {
 }
 
 /* End Inner pages sections */
+
+/* =============Investment bankings===================== */
+.innerbannercontactus.innerbaninvest-banking {
+    background-image: url('../images/investbank/invesbankbaner.webp');
+}
+
+.key-highlight-sec-inves-bankng .highlight-sec {
+    display: flex;
+    gap: 80px;
+    margin-top: 48px;
+    width: 100%;
+}
+
+.key-highlight-sec-inves-bankng .highlight-sec .leftimgcont {
+    /* height: 100%; */
+    height: auto;
+    width: 45%;
+}
+
+.key-highlight-sec-inves-bankng .highlight-sec .leftimgcont img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+.key-highlight-sec-inves-bankng .highlight-sec .cardsgpr {
+    display: grid;
+    width: 55%;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card {
+    background-color: var(--light-pink-bg);
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card img {
+    width: 55px;
+}
+
+.key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card .highlight-title {
+    font-weight: 400;
+    color: #000000;
+    font-size: 18px;
+    line-height: 20px;
+    margin: 10px 0 0 0;
+}
+
+.key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card .highlight-desc {
+    color: #000000;
+    font-size: 14px;
+    margin-top: 10px;
+    line-height: 18px;
+    margin-bottom: 0;
+    font-weight: 300;
+}
+
+.our-platform-sec-inv-bank .capital-cards-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 48px;
+}
+
+.our-platform-sec-inv-bank .capital-cards-container .capital-card {
+    background-color: #F6EEF2;
+    border-radius: 16px;
+    padding: 24px;
+    flex: 1;
+    transition: .3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.our-platform-sec-inv-bank .capital-cards-container .capital-card:hover {
+    background-color: var(--head-hover-bgclr);
+    transition: .3s;
+}
+.capital-card .capital-card-img{
+    width: 150px;
+}
+.capital-card .capital-card-img img {
+    width: 100%;
+}
+
+/* .capital-cards-container .capital-card:hover .capital-card-img img {
+    filter: brightness(0) invert(1);
+} */
+
+.capital-card:hover .capital-card-desc h3,
+.capital-card:hover .capital-card-desc p,
+.capital-cards-container .capital-card:hover .capital-link {
+    color: #fff;
+}
+
+.capital-card-desc h3 {
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--head-hover-bgclr);
+    margin: 20px 0;
+}
+
+.capital-card-desc p {
+    font-weight: 300;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.capital-cards-container .capital-card .capital-link {
+    font-size: 14px;
+    color: #8E2A8A;
+    text-decoration: none;
+    font-weight: 500;
+    margin-top: auto;
+}
+
+.capital-cards-container .capital-card .capital-link:hover {
+    text-decoration: underline;
+}
+
+
+/* =============End Investment bankings================= */

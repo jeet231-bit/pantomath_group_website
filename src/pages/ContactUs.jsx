@@ -66,9 +66,9 @@ const ContactUs = () => {
           <div className="slide-content-wrapper">
             <div className="left-col">
               <div className="left-col-inner">
-                <h1 className="common-sec-title">
+                <h2 className="common-sec-title">
                   End-to-End Execution<br /> Professional Teams
-                </h1>
+                </h2>
                 <p className="comon-desc">We're here to support your investment, advisory, technology, and partnership needs.<br />
                   Reach out to us for inquiries, collaborations or to join our network.</p>
               </div>

@@ -20,6 +20,16 @@
     .service-slider-sec .ibf-head {
         padding: 0 40px 0 16px;
     }
+
+    .key-highlight-sec-inves-bankng .highlight-sec {
+        flex-wrap: wrap;
+        gap: 30px !important;
+    }
+
+    .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card {
+        max-width: 100%;
+        width: 100%;
+    }
 }
 
 @media only screen and (max-width:992px) {
@@ -235,11 +245,17 @@
     .footer-column.footer-column-logo {
         margin-top: 40px;
     }
-    .social-icons{
+
+    .social-icons {
         margin: 40px 0;
     }
-    .footer-copy{
+
+    .footer-copy {
         margin: 0;
+    }
+
+    .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card {
+        padding: 18px;
     }
 
 }
@@ -422,6 +438,11 @@
     .comon-desc {
         font-size: 15px;
         line-height: 24px;
+    }
+
+    .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card {
+        padding: 16px;
+        border-radius: 14px;
     }
 }
 

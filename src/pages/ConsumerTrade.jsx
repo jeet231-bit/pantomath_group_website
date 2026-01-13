@@ -8,7 +8,7 @@ import svg1 from '../assets/images/industries/settingwithdollar.svg'
 import svg2 from '../assets/images/industries/svg2.svg'
 import svg3 from '../assets/images/industries/svg3.svg'
 import svg4 from '../assets/images/industries/svg4.svg'
-import buildding from '../assets/images/BusinessV/collagebuilding.png'
+// import buildding from '../assets/images/BusinessV/collagebuilding.png'
 import grow from '../assets/images/BusinessV/grow.png'
 import hand from '../assets/images/BusinessV/hand.png'
 import people from '../assets/images/BusinessV/people.png'
@@ -110,7 +110,7 @@ const ConsumerTrade = () => {
                     <div className="w-full grid grid-cols-2 gap-4 leftpartV">
                         <div className="row-span-2 rounded-2xl overflow-hidden leftimgcont">
                             <img
-                                src={buildding}
+                                // src={buildding}
                                 alt="Building"
                                 className="w-full h-full object-cover leftbuildimg "
                             />
