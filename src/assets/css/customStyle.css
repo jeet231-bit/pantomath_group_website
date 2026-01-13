@@ -17,11 +17,11 @@
     display: none;
 }
 
-.header.fixed .logo-default {
+.header.fixed .logo-default, .header.not-home .logo-default{
     display: none;
 }
 
-.header.fixed .logo-hover {
+.header.fixed .logo-hover, .header.not-home .logo-hover{
     display: block;
 }
 
@@ -156,7 +156,7 @@
 
 /* ================= MOBILE ================= */
 
-.header.fixed .hamburger {
+.header.fixed .hamburger, .header.not-home .hamburger{
     color: #000;
 }
 
@@ -229,7 +229,7 @@
 }
 
 /* On scroll */
-.header.fixed {
+.header.fixed, .header.not-home {
     position: fixed;
     background: #fff;
     top: 0;
@@ -255,11 +255,11 @@
     filter: invert(1);
 } */
 
-.header.fixed .arrow img {
+.header.fixed .arrow img, .header.not-home .arrow img{
     filter: invert(1);
 }
 
-.header.fixed .nav-item {
+.header.fixed .nav-item, .header.not-home .nav-item{
     color: #000;
 }
 

@@ -53,6 +53,7 @@ import "../assets/css/Homepage.css";
 
 
 const Homepage = () => {
+  const hasAnimatedRef = useRef(false);
 
   const stats = [
     { value: 114, suffix: "", label: "City Presence", icon: logo1 },
@@ -63,18 +64,23 @@ const Homepage = () => {
     { value: 10, suffix: "K Cr+", label: "Client Assets", icon: logo6 },
   ];
 
-  const Counter = ({ value, suffix }) => {
-    const [count, setCount] = useState(0);
+  const Counter = ({ value, suffix, hasAnimatedRefC }) => {
+    const [count, setCount] = useState(hasAnimatedRef.current ? value : 0);
+    
 
     useEffect(() => {
+      if (hasAnimatedRef.current) return;
+
       let start = 0;
       const duration = 1200;
       const increment = value / (duration / 16);
 
       const timer = setInterval(() => {
         start += increment;
+
         if (start >= value) {
           setCount(value);
+          hasAnimatedRef.current = true; // persist across remounts
           clearInterval(timer);
         } else {
           setCount(Math.floor(start));
@@ -82,7 +88,7 @@ const Homepage = () => {
       }, 16);
 
       return () => clearInterval(timer);
-    }, [value]);
+    }, [value, hasAnimatedRef]);
 
     return (
       <span className="impact-value">
@@ -91,6 +97,7 @@ const Homepage = () => {
       </span>
     );
   };
+
   const insights = [
     {
       date: "20th May 2025",
@@ -274,7 +281,8 @@ const Homepage = () => {
             {stats.map((item, index) => (
               <div className="impact-card" key={index}>
                 <img className="impact-icon" src={item.icon} />
-                <Counter value={item.value} suffix={item.suffix} />
+                <Counter key={item.id} value={item.value} suffix={item.suffix} 
+                hasAnimatedRefC={hasAnimatedRef}/>
                 <p className="impact-label">{item.label}</p>
               </div>
             ))}
