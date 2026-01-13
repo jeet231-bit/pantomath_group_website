@@ -44,6 +44,10 @@ body {
     margin: 0 auto;
 }
 
+.first-section {
+    margin-top: var(--header-height, 0px);
+}
+
 .comon-cta:hover {
     color: #fff;
 }
@@ -136,6 +140,10 @@ body {
 
 .bottomgap100 {
     margin-bottom: 100px;
+}
+
+.lightpinkbg {
+    background: var(--light-pink-bg);
 }
 
 .common-sec-title {
@@ -250,7 +258,8 @@ body {
     text-decoration: none;
     font-weight: 400;
 }
-.insights-wrapper .insight-card .learn-more>img{
+
+.insights-wrapper .insight-card .learn-more>img {
     width: 12px;
     margin-left: 5px !important;
     margin: 0;
@@ -271,11 +280,13 @@ body {
     width: 45px;
     min-width: 45px;
 }
-.insights-wrapper .swiper-fraction span{
+
+.insights-wrapper .swiper-fraction span {
     font-size: 20px;
     font-weight: 400;
     color: var(--head-hover-bgclr);
 }
+
 .swiper-progress {
     flex: 1;
     height: 3px;
@@ -314,7 +325,90 @@ body {
 .insights-wrapper .nav-buttons button:hover {
     background: #f3f3f3;
 }
-.insights-wrapper .nav-buttons button>img{
+
+.insights-wrapper .nav-buttons button>img {
     width: 100%;
 }
+
 /* ============Home page Key insight section =============*/
+
+/* Inner pages sections */
+.banniner-title {
+    padding: 150px 0 60px 0;
+}
+
+.left-col-inner .common-sec-title {
+    margin-bottom: 20px;
+}
+
+.contact-item .icon-wrapper span {
+    width: 66px;
+    height: 66px;
+    transition: .3s;
+    display: inline-flex;
+    background: #fff;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-item:hover .icon-wrapper span {
+    background: var(--head-hover-bgclr);
+    transition: .3s;
+}
+
+.contact-item .icon-wrapper span img {
+    width: 25px;
+}
+
+.contact-item:hover .icon-wrapper span img {
+    filter: brightness(10);
+}
+
+.contact-desc-items {
+    margin-left: 30px;
+}
+
+.contact-item:nth-child(2) {
+    margin: 10px 0;
+    border-top: 1px dashed var(--head-hover-bgclr);
+    border-bottom: 1px dashed var(--head-hover-bgclr);
+    padding: 30px 0;
+}
+
+.contact-desc-items h3 {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+}
+
+.contact-desc-items a {
+    text-decoration: none;
+}
+
+.contact-desc-items p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.form-section>p {
+    font-size: 16px;
+    font-weight: 300;
+    margin: 0 0 10px 0;
+}
+
+.form-section>h2 {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.contact-container .form-group>img {
+    position: absolute;
+    width: 22px;
+    right: 10px;
+    top: 14px;
+}
+
+/* End Inner pages sections */

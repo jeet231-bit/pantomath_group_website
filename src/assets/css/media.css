@@ -77,6 +77,42 @@
         padding: 0 16px;
     }
 
+    .slide-content-wrapper {
+        flex-wrap: wrap;
+    }
+
+    .slide-content-wrapper .left-col,
+    .slide-content-wrapper .right-col {
+        width: 100%;
+    }
+
+    .banniner-title {
+        padding: 98px 0 20px 0;
+    }
+
+    .banniner-title>h1 {
+        font-size: 40px;
+        line-height: 45px;
+    }
+
+    .slide-content-wrapper {
+        gap: 30px;
+        padding: 30px 0;
+    }
+
+    .contact-container .form-section {
+        padding: 24px 16px;
+    }
+
+    .form-section>p {
+        font-size: 14px;
+        margin: 0 0 5px 0;
+    }
+
+    .map-wrapper {
+        height: 340px;
+    }
+
 
 }
 
@@ -135,6 +171,77 @@
     .homepagepowering-modal-right {
         width: 100%;
     }
+
+    .footer-container {
+        gap: 0;
+    }
+
+    .footer-column h4 {
+        margin: 0;
+        padding: 16px;
+        font-size: 16px;
+    }
+
+
+    .footer-column.widthFootCol {
+        border-bottom: 1px solid var(--head-hover-bgclr);
+    }
+
+    .footer-column.widthFootCol.thefstchldfoot {
+        border-top: 1px solid var(--head-hover-bgclr);
+    }
+
+    .footer-column h4 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+    }
+
+    .footer-column ul {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+        padding: 0 20px;
+    }
+
+    .footer-column ul.open {
+        max-height: 500px;
+    }
+
+    .footer-column ul li {
+        border-bottom: 1px solid #4B59631A;
+        padding-bottom: 10px;
+        margin-bottom: 10px;
+    }
+
+    .footer-column ul li:last-child {
+        border-bottom: none;
+    }
+
+    .footer-column h4 .arrow,
+    .footer-col-mobile-logo {
+        display: block;
+    }
+
+    .foot-desktop-logo {
+        display: none;
+    }
+
+    .footer-column .arrow {
+        font-size: 20px;
+    }
+
+    .footer-column.footer-column-logo {
+        margin-top: 40px;
+    }
+    .social-icons{
+        margin: 40px 0;
+    }
+    .footer-copy{
+        margin: 0;
+    }
+
 }
 
 @media only screen and (max-width:676px) {
@@ -182,7 +289,7 @@
     }
 
     .impact-value {
-        font-size: 32px;
+        font-size: 30px;
         line-height: 38px;
         margin-left: 15px;
     }
@@ -289,6 +396,32 @@
 
     .insights-wrapper .swiper-fraction span {
         font-size: 14px;
+    }
+
+    .contact-desc-items p {
+        font-size: 15px;
+    }
+
+    .contact-item .icon-wrapper span {
+        width: 48px;
+        height: 48px;
+    }
+
+    .contact-item .icon-wrapper span img {
+        width: 20px;
+    }
+
+    .contact-container .left-section {
+        padding: 30px 15px;
+    }
+
+    .map-wrapper {
+        height: 200px;
+    }
+
+    .comon-desc {
+        font-size: 15px;
+        line-height: 24px;
     }
 }
 

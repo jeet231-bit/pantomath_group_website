@@ -1,4 +1,5 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
+import { useLocation } from "react-router-dom";
 import Headlogo from "../assets/images/pantowhitelogo.svg";
 import HeadlogoDark from "../assets/images/pantodarklogo.svg";
 import bottomangle from "../assets/images/bottomanglewhite.svg";
@@ -11,6 +12,36 @@ const Header = () => {
     const [mobileOpen, setMobileOpen] = useState(false);
     const [openMenu, setOpenMenu] = useState(null);
     const [isFixed, setIsFixed] = useState(false);
+
+    const headerRef = useRef(null);
+    const { pathname } = useLocation();
+    const isNotHome = pathname !== "/";
+
+
+    useEffect(() => {
+        if (!headerRef.current) return;
+
+        if (!isNotHome) {
+            document.documentElement.style.removeProperty("--header-height");
+            return;
+        }
+
+        const updateHeaderHeight = () => {
+            const height = headerRef.current.offsetHeight;
+            document.documentElement.style.setProperty(
+                "--header-height",
+                `${height}px`
+            );
+        };
+
+        updateHeaderHeight();
+        window.addEventListener("resize", updateHeaderHeight);
+
+        return () => {
+            window.removeEventListener("resize", updateHeaderHeight);
+            document.documentElement.style.removeProperty("--header-height");
+        };
+    }, [isNotHome]);
 
     useEffect(() => {
         const handleScroll = () => {
@@ -30,7 +61,7 @@ const Header = () => {
     };
 
     return (
-        <header className={`header ${isFixed ? "fixed" : "absolute"} ${mobileOpen ? "open" : ""}`} >
+        <header ref={headerRef} className={`header ${isFixed ? "fixed" : "absolute"} ${mobileOpen ? "open" : ""} ${isNotHome ? "not-home" : ""} `}>
             <div className="cust-container">
                 <div className="navbar">
 

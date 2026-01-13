@@ -433,11 +433,6 @@
 }
 
 /* ================= MENU COLUMNS ================= */
-.footer-column h4 {
-  font-size: 16px;
-  margin-bottom: 20px;
-  color: #000000;
-}
 
 .footer-column ul {
   list-style: none;
@@ -449,11 +444,6 @@
   margin-bottom: 12px;
 }
 
-.footer-column a {
-  font-size: 14px;
-  color: #000000;
-  text-decoration: none;
-}
 
 /* ================= LOGO + CONTACT COLUMN ================= */
 .footer-column-logo {
@@ -462,11 +452,14 @@
   gap: 24px;
 }
 
-.logo-section img {
-  width: 200px;
-}
 
 /* ================= CONTACT INFO ================= */
+p.contactinfo-row-head{
+  font-size: 18px;
+  line-height: 25px;
+  font-weight: 400;
+  padding-left: 30px;
+}
 .contact-info {
   display: flex;
   flex-direction: column;
@@ -502,7 +495,7 @@
 
 .email-subscription input {
   flex: 1;
-  padding: 12px;
+  padding: 8px 12px;
   border: 0px solid #cccccc;
   outline: none;
 }
@@ -529,15 +522,6 @@
   width: 22px;
 }
 
-/* ================= COPYRIGHT STRIP ================= */
-.footer-copy {
-  background: #8B307C;
-  color: #ffffff;
-  text-align: center;
-  padding: 16px 24px;
-  font-size: 13px;
-}
-
 /* ================= RESPONSIVE ================= */
 @media (max-width: 1024px) {
   .footer-container {
@@ -554,11 +538,7 @@
 @media (max-width: 768px) {
   .footer-container {
     grid-template-columns: 1fr;
-    padding: 48px 24px;
-  }
-
-  .social-icons {
-    padding: 24px 0;
+    padding: 48px 16px 0 16px;
   }
 }
 

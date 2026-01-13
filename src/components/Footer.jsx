@@ -1,22 +1,38 @@
-import React from "react";
+import React, { useState } from "react";
 import footlogo from "../assets/images/footerLogo.svg";
-import addicn from "../assets/images/icon-map.svg";
-import callicn from "../assets/images/icon-call.svg";
-import mailicn from "../assets/images/icon-email.svg";
+import addicn from "../assets/images/footlocicn.svg";
+import callicn from "../assets/images/footcallicn.svg";
+import mailicn from "../assets/images/footmailicn.svg";
 import linekdin from "../assets/images/panto-linkdin.svg";
 import youtube from "../assets/images/panto-youtube.svg";
 import twitter from "../assets/images/panto-twitter.svg";
 import insta from "../assets/images/panto-insta.svg";
+import brandclrbotmangle from "../assets/images/brandclr-botm-angle.svg";
+import brandclrtopangle from "../assets/images/brandclr-top-angle.svg";
 
 const Footer = () => {
+    const [openSection, setOpenSection] = useState(null);
+
+    const toggleSection = (section) => {
+        setOpenSection(openSection === section ? null : section);
+    };
+
     return (
         <footer className="footer">
             <div className="footer-container">
 
+                <div className="footer-col-mobile-logo">
+                    <div className="logo-section">
+                        <img src={footlogo} alt="Company Logo" />
+                    </div>
+                </div>
+
                 {/* COLUMN 1 */}
-                <div className="footer-column thefirst-foot-col widthFootCol">
-                    <h4>Company</h4>
-                    <ul>
+                <div className="footer-column widthFootCol thefstchldfoot">
+                    <h4 onClick={() => toggleSection("company")}>
+                        Company <span className="arrow">{openSection === "company" ? <img src={brandclrtopangle} /> : <img src={brandclrbotmangle} />}</span>
+                    </h4>
+                    <ul className={openSection === "company" ? "open" : ""}>
                         <li><a href="#">About Us</a></li>
                         <li><a href="#">Careers</a></li>
                         <li><a href="#">Newsroom</a></li>
@@ -26,8 +42,10 @@ const Footer = () => {
 
                 {/* COLUMN 2 */}
                 <div className="footer-column widthFootCol">
-                    <h4>Legal and Compliance</h4>
-                    <ul>
+                    <h4 onClick={() => toggleSection("legal")}>
+                        Legal and Compliance <span className="arrow">{openSection === "legal" ? <img src={brandclrtopangle} /> : <img src={brandclrbotmangle} />}</span>
+                    </h4>
+                    <ul className={openSection === "legal" ? "open" : ""}>
                         <li><a href="#">Terms of Use</a></li>
                         <li><a href="#">Privacy Policy</a></li>
                         <li><a href="#">Disclaimer</a></li>
@@ -36,8 +54,10 @@ const Footer = () => {
 
                 {/* COLUMN 3 */}
                 <div className="footer-column widthFootCol">
-                    <h4>Business Verticals</h4>
-                    <ul>
+                    <h4 onClick={() => toggleSection("business")}>
+                        Business Verticals <span className="arrow">{openSection === "business" ? <img src={brandclrtopangle} /> : <img src={brandclrbotmangle} />}</span>
+                    </h4>
+                    <ul className={openSection === "business" ? "open" : ""}>
                         <li><a href="#">Investment Banking</a></li>
                         <li><a href="#">Asset Management</a></li>
                         <li><a href="#">Stock Broking</a></li>
@@ -46,14 +66,14 @@ const Footer = () => {
                     </ul>
                 </div>
 
-                {/* COLUMN 4 FIRST ON MOBILE */}
+                {/* COLUMN 4 */}
                 <div className="footer-column footer-column-logo">
-                    <div className="logo-section">
+                    <div className="logo-section foot-desktop-logo">
                         <img src={footlogo} alt="Company Logo" />
                     </div>
 
-
                     <div className="contact-info">
+                        <p className="contactinfo-row-head brandcolor">Global Headquarters</p>
 
                         <div className="contact-row">
                             <img src={addicn} alt="" />
@@ -72,7 +92,6 @@ const Footer = () => {
                             <img src={mailicn} alt="" />
                             <a href="mailto:info@pantomathgroup.com">info@pantomathgroup.com</a>
                         </div>
-
                     </div>
 
                     <div className="email-subscription">
@@ -80,7 +99,6 @@ const Footer = () => {
                         <button>Subscribe</button>
                     </div>
                 </div>
-
             </div>
 
             <div className="social-icons">
