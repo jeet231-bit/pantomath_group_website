@@ -12,6 +12,7 @@ import Leadership from "../pages/Leadership";
 import InvestmentBanking from "../pages/InvestmentBanking";
 import ConsumerTrade from "../pages/ConsumerTrade";
 import Termofuse from "../pages/Termofuse";
+import Pantonews from "../pages/Pantonews";
 
 const AppRoutes = () => {
     return (
@@ -29,6 +30,7 @@ const AppRoutes = () => {
                 <Route path='/investment-banking' element = {<InvestmentBanking/>} />
                 <Route path='/consumerTrade' element = {<ConsumerTrade/>} />
                 <Route path='/terms' element = {<Termofuse/>} />
+                <Route path='/pantonews' element = {<Pantonews/>} />
             </Routes>
         </>
     );
