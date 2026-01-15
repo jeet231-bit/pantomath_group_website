@@ -1,64 +1,394 @@
-import React from "react";
-import arowIcn from "../assets/images/aboutus/anchorarw.png";
+import React, { useState } from "react";
 import insi1 from "../assets/images/insight/insi1.webp";
-import { Grid } from "@mui/material";
-import indimg from "../assets/images/industries/industriesimg.png"
+import firstsecimg from '../assets/images/industries/industlandfirs-sec-img.webp'
 
-const Industries = () => {
-  const industries = [
-    {
-      title: "Consumer & Trade",
-      desc: "FMCG, retail, D2C, and distribution strategy across Tier II–III and urban markets, with a focus on capital structuring and private equity.",
-      img: insi1, // replace with your actual image path
+import keyinsi1 from "../assets/images/investbank/investit1.webp";
+import keyinsi2 from "../assets/images/investbank/investit2.webp";
+import keyinsi3 from "../assets/images/investbank/investit3.webp";
+import keyinsi4 from "../assets/images/industries/keyinsi4.webp";
+import keyinsi5 from "../assets/images/industries/keyinsi5.webp";
+import keyinsi6 from "../assets/images/industries/keyinsi6.webp";
+import leftarrowpag from "../assets/images/industries/leftarrpagination.svg";
+import rightarrowpag from "../assets/images/industries/rightarrpagination.svg";
 
-      proflink: "#",
-      insiCat: "Fueling Consumer Growth",
-    },
-    {
-      title: "Industrial & Manufacturing",
-      desc: "Supporting engineering, electronics, and component manufacturers with IPOs, capex financing, and M&A in PLI-linked sectors.",
-      img: insi1,
+import branddigonalarw from "../assets/images/investbank/rightdarkarw.svg";
+const ITEMS_PER_PAGE = 6;
 
-      proflink: "#",
-      insiCat: "Scaling Core Industries",
-    },
-    {
-      title: "Energy & Materials",
-      desc: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
-      img: insi1,
+const data = [
+  {
+    image: keyinsi1,
+    date: "20 May 2023",
+    categ: "Powering Resource-Driven Growth",
+    title: "Consumer & Trade",
+    description: "FMCG, retail, D2C, and distribution strategy across Tier II–III and urban markets, with a focus on capital structuring and private equity.",
+  },
+  {
+    image: keyinsi2,
+    date: "22 May 2023",
+    categ: "Scaling Core Industries",
+    title: "Industrial & Manufacturing",
+    description: "Supporting engineering, electronics, and component manufacturers with IPOs, capex financing, and M&A in PLI-linked sectors.",
+  },
+  {
+    image: keyinsi3,
+    date: "26 May 2023",
+    categ: "Powering Resource-Driven Growth",
+    title: "Energy & Materials",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi4,
+    date: "20 May 2023",
+    categ: "Advancing Health & Access",
+    title: "Healthcare",
+    description: "FMCG, retail, D2C, and distribution strategy across Tier II–III and urban markets, with a focus on capital structuring and private equity.",
+  },
+  {
+    image: keyinsi5,
+    date: "22 May 2023",
+    categ: "Backing Digital Disruptors",
+    title: "Industrial & Manufacturing",
+    description: "Supporting engineering, electronics, and component manufacturers with IPOs, capex financing, and M&A in PLI-linked sectors.",
+  },
+  {
+    image: keyinsi6,
+    date: "26 May 2023",
+    categ: "Scaling Service-Led Models",
+    title: "Energy & Materials",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi1,
+    date: "20 May 2023",
+    categ: "Powering Resource-Driven Growth",
+    title: "Consumer & Trade",
+    description: "FMCG, retail, D2C, and distribution strategy across Tier II–III and urban markets, with a focus on capital structuring and private equity.",
+  },
+  {
+    image: keyinsi2,
+    date: "22 May 2023",
+    categ: "Scaling Core Industries",
+    title: "Industrial & Manufacturing",
+    description: "Supporting engineering, electronics, and component manufacturers with IPOs, capex financing, and M&A in PLI-linked sectors.",
+  },
+  {
+    image: keyinsi3,
+    date: "26 May 2023",
+    categ: "Powering Resource-Driven Growth",
+    title: "Energy & Materials",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi4,
+    date: "20 May 2023",
+    categ: "Advancing Health & Access",
+    title: "Healthcare",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi5,
+    date: "22 May 2023",
+    categ: "Backing Digital Disruptors",
+    title: "Industrial & Manufacturing",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi6,
+    date: "26 May 2023",
+    categ: "Scaling Service-Led Models",
+    title: "Energy & Materials",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi1,
+    date: "20 May 2023",
+    categ: "Powering Resource-Driven Growth",
+    title: "Consumer & Trade",
+    description: "FMCG, retail, D2C, and distribution strategy across Tier II–III and urban markets, with a focus on capital structuring and private equity.",
+  },
+  {
+    image: keyinsi2,
+    date: "22 May 2023",
+    categ: "Scaling Core Industries",
+    title: "Industrial & Manufacturing",
+    description: "Supporting engineering, electronics, and component manufacturers with IPOs, capex financing, and M&A in PLI-linked sectors.",
+  },
+  {
+    image: keyinsi3,
+    date: "26 May 2023",
+    categ: "Powering Resource-Driven Growth",
+    title: "Energy & Materials",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi4,
+    date: "20 May 2023",
+    categ: "Advancing Health & Access",
+    title: "Healthcare",
+    description: "FMCG, retail, D2C, and distribution strategy across Tier II–III and urban markets, with a focus on capital structuring and private equity.",
+  },
+  {
+    image: keyinsi5,
+    date: "22 May 2023",
+    categ: "Backing Digital Disruptors",
+    title: "Industrial & Manufacturing",
+    description: "Supporting engineering, electronics, and component manufacturers with IPOs, capex financing, and M&A in PLI-linked sectors.",
+  },
+  {
+    image: keyinsi6,
+    date: "26 May 2023",
+    categ: "Scaling Service-Led Models",
+    title: "Energy & Materials",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi1,
+    date: "20 May 2023",
+    categ: "Powering Resource-Driven Growth",
+    title: "Consumer & Trade",
+    description: "FMCG, retail, D2C, and distribution strategy across Tier II–III and urban markets, with a focus on capital structuring and private equity.",
+  },
+  {
+    image: keyinsi2,
+    date: "22 May 2023",
+    categ: "Scaling Core Industries",
+    title: "Industrial & Manufacturing",
+    description: "Supporting engineering, electronics, and component manufacturers with IPOs, capex financing, and M&A in PLI-linked sectors.",
+  },
+  {
+    image: keyinsi3,
+    date: "26 May 2023",
+    categ: "Powering Resource-Driven Growth",
+    title: "Energy & Materials",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi4,
+    date: "20 May 2023",
+    categ: "Advancing Health & Access",
+    title: "Healthcare",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi5,
+    date: "22 May 2023",
+    categ: "Backing Digital Disruptors",
+    title: "Industrial & Manufacturing",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi6,
+    date: "26 May 2023",
+    categ: "Scaling Service-Led Models",
+    title: "Energy & Materials",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi1,
+    date: "20 May 2023",
+    categ: "Powering Resource-Driven Growth",
+    title: "Consumer & Trade",
+    description: "FMCG, retail, D2C, and distribution strategy across Tier II–III and urban markets, with a focus on capital structuring and private equity.",
+  },
+  {
+    image: keyinsi2,
+    date: "22 May 2023",
+    categ: "Scaling Core Industries",
+    title: "Industrial & Manufacturing",
+    description: "Supporting engineering, electronics, and component manufacturers with IPOs, capex financing, and M&A in PLI-linked sectors.",
+  },
+  {
+    image: keyinsi3,
+    date: "26 May 2023",
+    categ: "Powering Resource-Driven Growth",
+    title: "Energy & Materials",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi4,
+    date: "20 May 2023",
+    categ: "Advancing Health & Access",
+    title: "Healthcare",
+    description: "FMCG, retail, D2C, and distribution strategy across Tier II–III and urban markets, with a focus on capital structuring and private equity.",
+  },
+  {
+    image: keyinsi5,
+    date: "22 May 2023",
+    categ: "Backing Digital Disruptors",
+    title: "Industrial & Manufacturing",
+    description: "Supporting engineering, electronics, and component manufacturers with IPOs, capex financing, and M&A in PLI-linked sectors.",
+  },
+  {
+    image: keyinsi6,
+    date: "26 May 2023",
+    categ: "Scaling Service-Led Models",
+    title: "Energy & Materials",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi1,
+    date: "20 May 2023",
+    categ: "Powering Resource-Driven Growth",
+    title: "Consumer & Trade",
+    description: "FMCG, retail, D2C, and distribution strategy across Tier II–III and urban markets, with a focus on capital structuring and private equity.",
+  },
+  {
+    image: keyinsi2,
+    date: "22 May 2023",
+    categ: "Scaling Core Industries",
+    title: "Industrial & Manufacturing",
+    description: "Supporting engineering, electronics, and component manufacturers with IPOs, capex financing, and M&A in PLI-linked sectors.",
+  },
+  {
+    image: keyinsi3,
+    date: "26 May 2023",
+    categ: "Powering Resource-Driven Growth",
+    title: "Energy & Materials",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi4,
+    date: "20 May 2023",
+    categ: "Advancing Health & Access",
+    title: "Healthcare",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi5,
+    date: "22 May 2023",
+    categ: "Backing Digital Disruptors",
+    title: "Industrial & Manufacturing",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi6,
+    date: "26 May 2023",
+    categ: "Scaling Service-Led Models",
+    title: "Energy & Materials",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi1,
+    date: "20 May 2023",
+    categ: "Powering Resource-Driven Growth",
+    title: "Consumer & Trade",
+    description: "FMCG, retail, D2C, and distribution strategy across Tier II–III and urban markets, with a focus on capital structuring and private equity.",
+  },
+  {
+    image: keyinsi2,
+    date: "22 May 2023",
+    categ: "Scaling Core Industries",
+    title: "Industrial & Manufacturing",
+    description: "Supporting engineering, electronics, and component manufacturers with IPOs, capex financing, and M&A in PLI-linked sectors.",
+  },
+  {
+    image: keyinsi3,
+    date: "26 May 2023",
+    categ: "Powering Resource-Driven Growth",
+    title: "Energy & Materials",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi4,
+    date: "20 May 2023",
+    categ: "Advancing Health & Access",
+    title: "Healthcare",
+    description: "FMCG, retail, D2C, and distribution strategy across Tier II–III and urban markets, with a focus on capital structuring and private equity.",
+  },
+  {
+    image: keyinsi5,
+    date: "22 May 2023",
+    categ: "Backing Digital Disruptors",
+    title: "Industrial & Manufacturing",
+    description: "Supporting engineering, electronics, and component manufacturers with IPOs, capex financing, and M&A in PLI-linked sectors.",
+  },
+  {
+    image: keyinsi6,
+    date: "26 May 2023",
+    categ: "Scaling Service-Led Models",
+    title: "Energy & Materials",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi1,
+    date: "20 May 2023",
+    categ: "Powering Resource-Driven Growth",
+    title: "Consumer & Trade",
+    description: "FMCG, retail, D2C, and distribution strategy across Tier II–III and urban markets, with a focus on capital structuring and private equity.",
+  },
+  {
+    image: keyinsi2,
+    date: "22 May 2023",
+    categ: "Scaling Core Industries",
+    title: "Industrial & Manufacturing",
+    description: "Supporting engineering, electronics, and component manufacturers with IPOs, capex financing, and M&A in PLI-linked sectors.",
+  },
+  {
+    image: keyinsi3,
+    date: "26 May 2023",
+    categ: "Powering Resource-Driven Growth",
+    title: "Energy & Materials",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi4,
+    date: "20 May 2023",
+    categ: "Advancing Health & Access",
+    title: "Healthcare",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi5,
+    date: "22 May 2023",
+    categ: "Backing Digital Disruptors",
+    title: "Industrial & Manufacturing",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
+  {
+    image: keyinsi6,
+    date: "26 May 2023",
+    categ: "Scaling Service-Led Models",
+    title: "Energy & Materials",
+    description: "Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+  },
 
-      proflink: "#",
-      insiCat: "Powering Resource-Driven Growth",
-    },
-    {
-      title: "Healthcare",
-      desc: "Diagnostics, pharma, and healthtech firms partner with us for IPOs, PE deals, equipment financing, and capital advisory.",
-      img: insi1,
+];
 
-      proflink: "#",
-      insiCat: "Advancing Health & Access",
-    },
-    {
-      title: "Digital & Technology",
-      desc: "Capital raising and growth strategy for SaaS, fintech, enterprise AI, and marketplace platforms from early to IPO stages.",
-      img: insi1,
+export default function Industries() {
 
-      proflink: "#",
-      insiCat: "Backing Digital Disruptors",
-    },
-    {
-      title: "Business Services",
-      desc: "IPO and M&A advisory for logistics, HR, education, outsourcing, and tech-enabled business service platforms.",
-      img: insi1,
+  const [currentPage, setCurrentPage] = useState(1);
 
-      proflink: "#",
-      insiCat: "Scaling Service-Led Models",
-    },
-  ];
+  const totalPages = Math.ceil(data.length / ITEMS_PER_PAGE);
+
+  const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
+  const currentItems = data.slice(
+    startIndex,
+    startIndex + ITEMS_PER_PAGE
+  );
+
+  const getPaginationNumbers = () => {
+    const pages = [];
+
+    if (totalPages <= 5) {
+      for (let i = 1; i <= totalPages; i++) pages.push(i);
+    } else {
+      pages.push(currentPage);
+
+      if (currentPage + 1 <= totalPages)
+        pages.push(currentPage + 1);
+
+      if (currentPage + 2 <= totalPages)
+        pages.push(currentPage + 2);
+
+      pages.push("...");
+      pages.push(totalPages);
+    }
+    return [...new Set(pages)];
+  };
 
   return (
     <>
-      <section className="innerbannerindustries">
+      <section className="innerbannercontactus innerbanindustrylandpage first-section">
         <div className="cust-container">
           <div className="banniner-title">
             <h1>Industries</h1>
@@ -74,72 +404,91 @@ const Industries = () => {
 
 
       {/* Second Section*/}
-      <section>
-              <div className="slide-content-wrapper invbankbac">
-                <div className="left-col">
-                  <div className="left-col-inner mainconta">
-                    <h1 className='headingcontent'>Industry-Focused <br/>Financial Solutions</h1>
-                    <p>
-                      At Pantomath, we combine industry expertise with financial innovation<br/> across manufacturing, logistics, healthcare, fintech, consumer, and<br/> technology. Our sector-driven approach delivers tailored solutions—<br/>from capital raising and M&A advisory to private equity and digital<br/> transformation—helping businesses navigate regulation, scale <br/>efficiently, and unlock strategic growth with confidence.
-                    </p>
-                  </div>
-                </div>
-                <div className="right-col newAbout mygraph">
-                  <img src={indimg} alt="slide visual" />
-                </div>
-              </div>
-            </section>
-
-
-       {/* Our Industries Coverage Section*/}
-      <section className="insight-sec">
+      <section className="innerpage-des-blk topgap100 lightpinkbg">
         <div className="cust-container">
-          <div class="commcon-head common48-head togapon-industrypage">
-            <h6 className="pinktitle industry-shorsec-thead">
-              Industry Agnostic Approach
-            </h6>
-            <h3>Our Industries Coverage</h3>
+          <div className="slide-content-wrapper">
+            <div className="left-col">
+              <div className="left-col-inner">
+                <h2 className="common-sec-title">
+                  Industry-Focused <br /> Financial Solutions
+                </h2>
+                <p className="comon-desc">At Pantomath, we combine industry expertise with financial innovation across manufacturing, logistics, healthcare, fintech, consumer, and technology. Our sector-driven approach delivers tailored solutions—from capital raising and M&A advisory to private equity and digital transformation—helping businesses navigate regulation, scale efficiently, and unlock strategic growth with confidence.</p>
+              </div>
+            </div>
+            <div className="right-col">
+              <img src={firstsecimg} alt="slide visual" />
+            </div>
           </div>
-          <Grid container spacing={3}>
-            {industries.map((person, i) => (
-              <Grid size={{ xs: 12, md: 6, lg: 4 }} className="insight-inner">
-                <a href={person.proflink}>
-                  <div className="insisght-item" key={i}>
-                    <div className="insi-item-img">
-                      <img
-                        src={person.img}
-                        alt={person.name}
-                        className="Insights"
-                      />
-                    </div>
-
-                    <div className="insi-info lightpink-bg">
-                      <div className="insi-catgry">
-                        <span>{person.insiCat}</span>
-                      </div>
-                      <div className="insi-desc">
-                        <h3>{person.title}</h3>
-                        <p>{person.desc}</p>
-                      </div>
-                      <div
-                        className="commcon-head"
-                        style={{ marginTop: "auto" }}
-                      >
-                        <a href="">
-                          Explore <img src={arowIcn} />
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </a>
-              </Grid>
-            ))}
-          </Grid>
         </div>
       </section>
-      
+
+      {/* Third section  */}
+
+      <section className="industry-cards-sec insights-wrapper topgap100 bottomgap100">
+        <div className="cust-container">
+          <span class="io-tag">Industry Agnostic Approach</span>
+          <h2 class="common-sec-title mt-2">Our Industries Coverage</h2>
+          <div className="industry-cards-sec-inner industrylandingpagethirdsec">
+            {currentItems.map((item, i) => (
+              <article
+                key={i}
+                className="insight-card investbank-insgihtcard myindustrylandpageinsight-card"
+              >
+                <div className="image-wrap">
+                  <img src={item.image} alt={item.title} />
+                  <span>{item.categ}</span>
+                </div>
+
+                <div className="card-content myindustrylandpagcardcontent">
+                  <h4 className="title">{item.title}</h4>
+                  <p className="description">{item.description}</p>
+
+                  <a href="#" className="learn-more">
+                    Learn More <img src={branddigonalarw} />
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <div className="pagination-wrapper">
+            <button
+              disabled={currentPage === 1}
+              onClick={() => setCurrentPage(currentPage - 1)}
+              className="page-arrow"
+            >
+              <img src={rightarrowpag} />
+            </button>
+
+            {getPaginationNumbers().map((page, index) =>
+              page === "..." ? (
+                <span key={index} className="dots">…</span>
+              ) : (
+                <button
+                  key={index}
+                  className={`page-number ${currentPage === page ? "active" : ""
+                    }`}
+                  onClick={() => setCurrentPage(page)}
+                >
+                  {page}
+                </button>
+              )
+            )}
+
+            <button
+              disabled={currentPage === totalPages}
+              onClick={() => setCurrentPage(currentPage + 1)}
+              className="page-arrow"
+            >
+              <img src={leftarrowpag} />
+            </button>
+          </div>
+
+        </div>
+      </section>
+
+
     </>
   );
 };
 
-export default Industries;

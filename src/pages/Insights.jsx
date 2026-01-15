@@ -1,73 +1,94 @@
-import { useState } from "react";
-import insight1 from "../assets/images/home/insight1.png";
-import insight2 from "../assets/images/home/insight2.png";
-import insight3 from "../assets/images/home/insight3.png";
 
-const Insights = () => {
-  const insights = [
-    {
-      date: "20th May 2025",
-      category: "Investment Banking",
-      title:
-        "Understanding the IPO Journey: A Complete Guide for Entrepreneurs",
-      image: insight1,
-    },
-    {
-      date: "20th May 2025",
-      category: "Investment Banking",
-      title: "AI and Technology Transformation in <br> Investment Banking",
-      image: insight2,
-    },
-    {
-      date: "20th May 2025",
-      category: "Investment Banking",
-      title:
-        "Valuation Methodologies in Investment Banking: From DCF to Comparable Analysis",
-      image: insight3,
-    },
-    {
-      date: "20th May 2025",
-      category: "Investment Banking",
-      title:
-        "Understanding the IPO Journey: A Complete Guide for Entrepreneurs",
-      image: insight1,
-    },
-    {
-      date: "20th May 2025",
-      category: "Investment Banking",
-      title: "AI and Technology Transformation in <br> Investment Banking",
-      image: insight2,
-    },
-    {
-      date: "20th May 2025",
-      category: "Investment Banking",
-      title:
-        "Valuation Methodologies in Investment Banking: From DCF to Comparable Analysis",
-      image: insight3,
-    },
-  ];
+import react, { useState } from "react";
+import { Swiper, SwiperSlide } from "swiper/react";
+import keyinsi1 from "../assets/images/home/keyinsi1.webp";
+import keyinsi2 from "../assets/images/home/keyinsi2.webp";
+import keyinsi3 from "../assets/images/home/keyinsi3.webp";
+import branddigonalarw from "../assets/images/home/branddigonalarw.svg";
+import leftarrowpag from "../assets/images/industries/leftarrpagination.svg";
+import rightarrowpag from "../assets/images/industries/rightarrpagination.svg";
+const data = [
+  {
+    image: keyinsi1,
+    date: "20 May 2023",
+    title: "Investment Banking",
+    description:
+      "Understanding the IPO Journey: A Complete Guide for Entrepreneurs",
+  },
+  {
+    image: keyinsi2,
+    date: "22 May 2023",
+    title: "Investment Banking",
+    description:
+      "AI and Technology Transformation in Investment Banking",
+  },
+  {
+    image: keyinsi3,
+    date: "26 May 2023",
+    title: "Investment Banking",
+    description:
+      "Valuation Methodologies in Investment Banking: From DCF to Comparable Analysis",
+  },
+  {
+    image: keyinsi1,
+    date: "20 May 2023",
+    title: "Investment Banking",
+    description:
+      "Understanding the IPO Journey: A Complete Guide for Entrepreneurs",
+  },
+  {
+    image: keyinsi2,
+    date: "22 May 2023",
+    title: "Investment Banking",
+    description:
+      "AI and Technology Transformation in Investment Banking",
+  },
+  {
+    image: keyinsi3,
+    date: "26 May 2023",
+    title: "Investment Banking",
+    description:
+      "Valuation Methodologies in Investment Banking: From DCF to Comparable Analysis",
+  },
+];
 
-  const visible = window.innerWidth <= 780 ? 1 : 3;
+export default function Insights() {
+  const ITEMS_PER_PAGE = 3;
+  const [currentPage, setCurrentPage] = useState(1);
 
-  const [current, setCurrent] = useState(0);
+  const totalPages = Math.ceil(data.length / ITEMS_PER_PAGE);
 
-  const maxVisualIndex = insights.length - visible;
-  const maxCounterIndex = insights.length - 1;
-  const next = () => {
-    if (current < maxCounterIndex) {
-      setCurrent(current + 1);
+  const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
+  const currentItems = data.slice(
+    startIndex,
+    startIndex + ITEMS_PER_PAGE
+  );
+
+  const getPaginationNumbers = () => {
+    const pages = [];
+
+    if (totalPages <= 5) {
+      for (let i = 1; i <= totalPages; i++) pages.push(i);
+    } else {
+      pages.push(currentPage);
+
+      if (currentPage + 1 <= totalPages)
+        pages.push(currentPage + 1);
+
+      if (currentPage + 2 <= totalPages)
+        pages.push(currentPage + 2);
+
+      pages.push("...");
+      pages.push(totalPages);
     }
+    return [...new Set(pages)];
   };
 
-  const prev = () => {
-    if (current > 0) {
-      setCurrent(current - 1);
-    }
-  };
 
   return (
     <>
-      <section className="innerbannerinsights">
+
+      <section className="innerbannercontactus innerbaninsightpage first-section">
         <div className="cust-container">
           <div className="banniner-title">
             <h1>Insights</h1>
@@ -81,125 +102,69 @@ const Insights = () => {
         </div>
       </section>
 
-      {/* Investment Banking Section*/}
-      {/* <section className="insight-sec">
-                <div className="cust-container">
-                    <div className="row">
-                        {insights.map((person, i) => (
-                            <div className="col-md-4">
-                                <a href={person.proflink}>
-                                    <div className="insisght-item" key={i}>
-                                        <div className="insi-item-img">
-                                            <img src={person.img} alt={person.name} className="Insights" />
-                                        </div>
 
-                                        <div className="insi-info lightpink-bg">
-                                            <div className="insi-catgry">
-                                                <span>{person.insiCat}</span>
-                                            </div>
-                                            <div className="insi-desc">
-                                                <h3>{person.title}</h3>
-                                                <p>{person.pubDate}</p>
-                                            </div>
-                                            <div className="commcon-head" style={{ marginTop: "auto" }}>
-                                                <a href="">Learn More <img src={arowIcn} /></a>
-                                            </div>
-
-                                        </div>
-                                    </div>
-                                </a>
-                            </div>
-                        ))}
-                        
-                    </div>
+      <section className="insights-wrapper topgap100 bottomgap100">
+        <div className="cust-container">
+          <div className="insgihtpagecardcontainer">
+            {currentItems.map((item, i) => (
+              <article className="insightpageinsight-card insight-card" key={i}>
+                <div className="insightpageimage-wrap image-wrap">
+                  <img src={item.image} alt={item.title} />
                 </div>
-            </section> */}
-      <section className="keyinsights">
-        {/* SLIDER */}
-        <div className="slider-container">
-          <div
-            className="slider-track"
-            style={{
-              transform: `translateX(-${
-                Math.min(current, maxVisualIndex) * (100 / visible)
-              }%)`,
-            }}
-          >
-            {insights.map((item, i) => (
-              <div className="insight-card img" key={i}>
-                <img src={item.image} alt={item.title} />
-                <span className="date">{item.date}</span>
-                <span className="category">{item.category}</span>
-                <h3>{item.title}</h3>
-                <a href="#">Learn More →</a>
-              </div>
+
+                <div className="insightpagecard-content card-content">
+                  <span className="date">{item.date}</span>
+                  <h4 className="title">{item.title}</h4>
+                  <p className="description">{item.description}</p>
+
+                  <a href="#" className="learn-more">
+                    Learn More <img src={branddigonalarw} />
+                  </a>
+                </div>
+              </article>
             ))}
           </div>
-        </div>
 
-        {/* FOOTER */}
-        <div className="slider-footer">
-          {/* COUNT */}
-          {/* <span className="count">
-            {String(current + 1).padStart(2, "0")}/
-            {String(insights.length).padStart(2, "0")}
-          </span> */}
+          {/* pagination  */}
 
-          {/* PAGINATION */}
-          <div className="pagination">
+          <div className="pagination-wrapper">
             <button
-              className="page-btn arrow"
-              onClick={prev}
-              disabled={current === 0}
+              disabled={currentPage === 1}
+              onClick={() => setCurrentPage(currentPage - 1)}
+              className="page-arrow"
             >
-              ‹
+              <img src={rightarrowpag} />
             </button>
 
-            {insights.map((_, index) => {
-              // show first, last, current & neighbors
-              if (
-                index === 0 ||
-                index === insights.length - 1 ||
-                Math.abs(index - current) <= 1
-              ) {
-                return (
-                  <button
-                    key={index}
-                    className={`page-btn ${current === index ? "active" : ""}`}
-                    onClick={() => setCurrent(index)}
-                  >
-                    {index + 1}
-                  </button>
-                );
-              }
-
-              // dots logic
-              if (
-                (index === current - 2 && current > 2) ||
-                (index === current + 2 && current < insights.length - 3)
-              ) {
-                return (
-                  <span key={index} className="dots">
-                    …
-                  </span>
-                );
-              }
-
-              return null;
-            })}
+            {getPaginationNumbers().map((page, index) =>
+              page === "..." ? (
+                <span key={index} className="dots">…</span>
+              ) : (
+                <button
+                  key={index}
+                  className={`page-number ${currentPage === page ? "active" : ""
+                    }`}
+                  onClick={() => setCurrentPage(page)}
+                >
+                  {page}
+                </button>
+              )
+            )}
 
             <button
-              className="page-btn arrow"
-              onClick={next}
-              disabled={current === insights.length - 1}
+              disabled={currentPage === totalPages}
+              onClick={() => setCurrentPage(currentPage + 1)}
+              className="page-arrow"
             >
-              ›
+              <img src={leftarrowpag} />
             </button>
           </div>
+
+
         </div>
-      </section>
+      </section >
+
     </>
   );
-};
+}
 
-export default Insights;

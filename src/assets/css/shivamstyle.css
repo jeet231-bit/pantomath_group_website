@@ -116,13 +116,15 @@
     margin: 10px 0;
     line-height: 26px;
 }
-.pantonews-card-content h3{
+
+.pantonews-card-content h3 {
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;
 }
+
 .press-card .press-release-card-title {
     display: -webkit-box;
     -webkit-line-clamp: 3;
@@ -290,4 +292,121 @@
         top: -100px;
     }
 
+}
+
+
+
+
+/* industry landing page  */
+
+.innerbannercontactus.innerbanindustrylandpage {
+    background-image: url('../images/industries/industrylandpagebanner.webp');
+}
+
+.industry-cards-sec-inner.industrylandingpagethirdsec {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 20px;
+    row-gap: 40px;
+    margin-top: 50px;
+}
+
+.pagination-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 40px;
+}
+
+.page-number,
+.page-arrow {
+    border: 1px solid #ddd;
+    background: #fff;
+    cursor: pointer;
+    border-radius: 6px;
+    width: 40px;
+    height: 40px;
+    padding: 4px;
+}
+
+.page-number.active {
+    background: #7a1e6a;
+    color: #fff;
+    border-color: #7a1e6a;
+}
+
+.page-arrow:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.dots {
+    padding: 8px 10px;
+    color: #999;
+}
+
+
+/* media query  */
+
+@media only screen and (max-width:768px) {
+    .industry-cards-sec-inner.industrylandingpagethirdsec {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 10px;
+        row-gap: 16px;
+        margin-top: 40px;
+    }
+
+    .industrylandingpagethirdsec .insight-card.investbank-insgihtcard.myindustrylandpageinsight-card {
+        background-color: #8B307C;
+    }
+
+    .card-content.myindustrylandpagcardcontent .title,
+    .card-content.myindustrylandpagcardcontent .description {
+        color: white;
+        font-size: 16px;
+    }
+
+}
+
+
+
+/* insight page  */
+
+.innerbannercontactus.innerbaninsightpage {
+    background-image: url('../images/insight/insightpagebanner.webp');
+}
+
+.insgihtpagecardcontainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 20px;
+}
+
+/* IMAGE WRAP */
+.insightpageimage-wrap {
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+/* IMAGE */
+.insightpageimage-wrap img {
+    transition: transform 0.4s ease, border-radius 0.4s ease;
+}
+
+/* 🔥 HOVER EFFECT */
+.insightpageinsight-card:hover img {
+    transform: scale(1.08);
+    border-radius: 20px;
+}
+
+/* CONTENT */
+.insightpagecard-content {
+    padding: 20px;
+}
+
+/* RESPONSIVE */
+@media only screen and (max-width:768px) {
+    .insgihtpagecardcontainer {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
