@@ -654,6 +654,27 @@
         margin: -10px 0 0 0;
         padding: 0 20px;
     }
+
+    .pantonews-grid .pantonews-card {
+        max-width: 100%;
+        max-height: 370px;
+    }
+
+    .pantonews-card-content h3,
+    .press-card .press-release-card-title {
+        font-size: 18px;
+        margin: 10px 0;
+        line-height: 22px;
+    }
+
+    .news-date-down,
+    .pantonews-card-content p {
+        font-size: 14px;
+    }
+
+    .news-hover-downldimg {
+        width: 14px;
+    }
 }
 
 @media only screen and (max-width:375px) {

@@ -65,9 +65,6 @@ const newsData = [
     }
 ]
 
-
-// for tabs 
-
 const pressReleases = [
     {
         id: 1,
@@ -266,7 +263,7 @@ const Pantonews = () => {
                                 <div className="press-card" key={item.id}>
                                     <span className="press-date">{item.date}</span>
                                     <p className='press-release-card-title'>{item.title}</p>
-                                    <p>Published by: {item.source}</p>
+                                    <p className='publishedby'>Published by: {item.source}</p>
                                     <a className='learn-more press-rel-learnmor' href="#">Read More
                                         <img src={readmor_def} className='press-rel-read-def' />
                                         <img src={readmor_hov} className='press-rel-read-hov' />

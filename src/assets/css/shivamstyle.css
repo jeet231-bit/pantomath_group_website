@@ -1,6 +1,5 @@
 /* pantonews section started here  */
 
-/* news banner  */
 .innerbannercontactus.innerbanpantonews {
     background-image: url('../images/newspaper/pantonewsbanner.webp');
 }
@@ -22,16 +21,21 @@
     appearance: none;
     -webkit-appearance: none;
     -moz-appearance: none;
-
     padding: 8px 16px;
     background-image: url("../images/newspaper/dropdownicon.svg");
     background-repeat: no-repeat;
     background-position: right 12px center;
-    background-size: 16px;
+    background-size: 22px;
     min-width: 170px;
     max-height: 40px;
     border-radius: 10px;
     border: 1px solid black;
+    font-size: 15px;
+    color: #4B5963;
+}
+
+.pantonews-newsfilter select option:first-child {
+    display: none;
 }
 
 /* cards css  */
@@ -74,7 +78,11 @@
 
 .pantonews-card-content:hover {
     background-color: #8B307C;
-    color: white;
+    color: #fff;
+}
+
+.pantonews-card-content:hover .news-date-down .news-date {
+    opacity: 1;
 }
 
 .news-hover-downldimg,
@@ -93,6 +101,13 @@
 .news-date-down {
     display: flex;
     justify-content: space-between;
+    font-size: 16px;
+}
+
+.news-date-down .news-date {
+    font-size: 14px;
+    margin-left: 8px;
+    opacity: 0.8;
 }
 
 .pantonews-card-content h3,
@@ -101,10 +116,30 @@
     margin: 10px 0;
     line-height: 26px;
 }
+.pantonews-card-content h3{
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.press-card .press-release-card-title {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.press-card .publishedby {
+    flex-grow: 1;
+    font-size: 15px;
+}
 
 .pantonews-card-content p {
     font-size: 16px;
     font-weight: 300;
+    margin: 0;
 }
 
 .press-release-readmore .news-date {
@@ -126,8 +161,8 @@
     margin-bottom: 50px;
 }
 
-.press-rel-learnmor{
-    margin-top: 20px;
+.press-rel-learnmor {
+    margin-top: auto;
 }
 
 .press-rel-learnmor:hover {
@@ -178,9 +213,11 @@
     background-color: #F4EDF1;
     padding: 20px;
     border-radius: 16px;
+    display: flex;
+    flex-direction: column;
 }
 
-.news-downldimg{
+.news-downldimg {
     cursor: pointer;
 }
 
