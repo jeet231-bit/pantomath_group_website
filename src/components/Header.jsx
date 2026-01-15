@@ -6,6 +6,8 @@ import bottomangle from "../assets/images/bottomanglewhite.svg";
 import bottomangleclk from "../assets/images/bottomangle-grey.svg";
 import DiagArrowicn from "../assets/images/diagonalarw.svg";
 import greyarrowicn from "../assets/images/diagonalarw.svg";
+import hamburger from "../assets/images/hamburgericn.svg";
+import hamburgerclose from "../assets/images/hamburgerclose.svg";
 
 
 const Header = () => {
@@ -97,7 +99,7 @@ const Header = () => {
                             Business Verticals <span className="arrow"><img src={bottomangle} alt="" /></span>
                             <div className="dropdown">
                                 <div className="dropdown-inner">
-                                    <a href="/businessVerticals" className="dropdownfstchld">Business Verticals <img src={DiagArrowicn} alt="" /></a>
+                                    <a href="/businessverticals" className="dropdownfstchld">Business Verticals <img src={DiagArrowicn} alt="" /></a>
                                     <a href="/investment-banking">Investment Banking</a>
                                     <a href="/asset-management">Asset Management</a>
                                     <a href="/stock-broking">Stock Broking</a>
@@ -129,7 +131,7 @@ const Header = () => {
 
                     {/* ---------------- MOBILE TOGGLE ---------------- */}
                     <div className="hamburger" onClick={() => setMobileOpen(!mobileOpen)}>
-                        {mobileOpen ? "✕" : "☰"}
+                        {mobileOpen ? <img src={hamburgerclose}/> : <img src={hamburger}/>}
                     </div>
                 </div>
 

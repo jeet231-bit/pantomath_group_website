@@ -1,17 +1,42 @@
 import React from 'react'
-import { useState } from 'react'
-import '../assets/css/leaders.css'
-import mahavir from '../assets/images/about/mahaveer.png'
-import madhu from '../assets/images/about/madhu.png'
-import ambreesh from '../assets/images/about/ambareesh.png'
-import diagnalarw from '../assets/images/about/diagnalarw.png'
-import linkdin from '../assets/images/about/linekdin.png'
+import { useState } from 'react';
+import diagnalarw from "../assets/images/home/brandclrdiagonalarw.svg";
+import linkdin from '../assets/images/leadership/linkedinicn.svg';
+import closeicn from '../assets/images/leadership/closeicn.svg';
+import mahavir from '../assets/images/leadership/mahavir.webp';
+import madhu from '../assets/images/leadership/madhu.webp';
+import ambreesh from '../assets/images/leadership/ambrish.webp';
 import { Grid, Modal, Box } from '@mui/material'
+import '../assets/css/leaders.css'
 
 
 const Leaders = () => {
 
   const leaders = [
+    {
+      id: 'mahavir',
+      name: 'Mahavir Lunawat',
+      title: 'Group Founder & Managing Director',
+      desc: 'Gorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis. Ut commodo efficitur neque. Ut diam quam, semper iaculis condimentum ac, vestibulum eu nisl.',
+      img: mahavir,
+      linkedin: '#'
+    },
+    {
+      id: 'madhu',
+      name: 'Madhu Lunawat',
+      title: 'Co-Founder & Executive Director',
+      desc: 'Gorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis. Ut commodo efficitur neque. Ut diam quam, semper iaculis condimentum ac, vestibulum eu nisl.',
+      img: madhu,
+      linkedin: '#'
+    },
+    {
+      id: 'ambareesh',
+      name: 'Ambareesh Baliga',
+      title: 'Independent Director',
+      desc: 'Gorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis. Ut commodo efficitur neque. Ut diam quam, semper iaculis condimentum ac, vestibulum eu nisl.',
+      img: ambreesh,
+      linkedin: '#'
+    },
     {
       id: 'mahavir',
       name: 'Mahavir Lunawat',
@@ -52,35 +77,40 @@ const Leaders = () => {
 
   return (
     <>
-      <section className="myleaderinnerbanner">
+
+      <section className="innerbannercontactus leadership-page-sec first-section">
         <div className="cust-container">
           <div className="banniner-title">
-            <h1>About Us</h1>
+            <h1>Leadership</h1>
             <ul className="breadcrumb">
-              <li className="breadcrumb-item"><a href="/">Home | </a></li>
-              <li className="breadcrumb-item">About Us |</li>
+              <li className="breadcrumb-item"><a href="/">Home</a></li>
+              <li className="breadcrumb-item"><a href="/about">About Us</a></li>
               <li className="breadcrumb-item">Leadership</li>
             </ul>
           </div>
         </div>
       </section>
-      <div className="leaders-containers">
-        <Grid container spacing={4}>
-          {leaders.map(person => (
-            <Grid
-              item
-              key={person.id}
-              xs={12}
-              sm={6}
-              md={4}
-            >
-              <div className="leaderscard" onClick={() => handleOpen(person)} style={{ cursor: 'pointer' }}>
-                <img
-                  src={person.img}
-                  alt={person.name}
-                  className="leader-image"
-                />
 
+      <section className="leaders-cardsec topgap100 bottomgap100">
+        <div className="cust-container">
+          {/* <Grid container spacing={1}> */}
+          <div className="leader-card-grid">
+            {leaders.map(person => (
+              // <Grid
+              //   item
+              //   key={person.id}
+              //   xs={12}
+              //   sm={6}
+              //   md={4}
+              // >
+              <div className="leaderscard" onClick={() => handleOpen(person)} style={{ cursor: 'pointer' }}>
+                <div className="leader-prof-image">
+                  <img
+                    src={person.img}
+                    alt={person.name}
+                    className="leader-image"
+                  />
+                </div>
                 <div className="leader-desc">
                   <div className="leadnameandlinkedin">
                     <h3>
@@ -103,12 +133,16 @@ const Leaders = () => {
                   <p>{person.title}</p>
                 </div>
               </div>
-            </Grid>
-          ))}
-        </Grid>
-      </div>
+              // </Grid>
+            ))}
+            {/* </Grid> */}
+          </div>
+        </div>
+      </section>
+
       <Modal open={open} onClose={handleClose}>
         <Box
+          className="leadership-modalbox"
           sx={{
             position: 'absolute',
             top: '50%',
@@ -122,14 +156,22 @@ const Leaders = () => {
             outline: 'none'
           }}
         >
+          <div className="leader-modal-closebtn">
+            <button className='leadermodalclose-btn' onClick={handleClose}>
+              <img src={closeicn} />
+            </button>
+          </div>
+
 
           {selectedLeader && (
             <div className='leader-modal-container'>
-              <img
-                src={selectedLeader.img}
-                alt={selectedLeader.name}
-                className='leader-modal-image'
-              />
+              <div className="leader-modal-per-imag">
+                <img
+                  src={selectedLeader.img}
+                  alt={selectedLeader.name}
+                  className='leader-modal-image'
+                />
+              </div>
               <div className='leader-modal-content'>
                 <div className='leader-modal-header'>
                   <div className='leader-modal-title'>

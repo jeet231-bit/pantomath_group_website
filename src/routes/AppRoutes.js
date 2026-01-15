@@ -22,7 +22,7 @@ const AppRoutes = () => {
                 <Route path="/industry" element={<Industries />} />
                 <Route path="/insight" element={<Insights />} />
                 <Route path="/carrers" element={<Carrers />} />
-                <Route path="/businessVerticals" element={<BusinessVerticals />} />
+                <Route path="/businessverticals" element={<BusinessVerticals />} />
                 <Route path="/gallery" element={<Gallery />} />
                 <Route path="/about" element={<About />} />
                 <Route path='/leadership' element = {<Leadership/>} />

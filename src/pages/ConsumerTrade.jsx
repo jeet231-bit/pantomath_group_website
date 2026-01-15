@@ -8,13 +8,13 @@ import svg1 from '../assets/images/industries/settingwithdollar.svg'
 import svg2 from '../assets/images/industries/svg2.svg'
 import svg3 from '../assets/images/industries/svg3.svg'
 import svg4 from '../assets/images/industries/svg4.svg'
-// import buildding from '../assets/images/BusinessV/collagebuilding.png'
-import grow from '../assets/images/BusinessV/grow.png'
-import hand from '../assets/images/BusinessV/hand.png'
-import people from '../assets/images/BusinessV/people.png'
-import handshake from '../assets/images/BusinessV/handshake.png'
-import cycle from '../assets/images/BusinessV/cycle.png'
-import puzzle from '../assets/images/BusinessV/puzzle.png'
+// import buildding from '../assets/images/businessv/collagebuilding.png'
+import grow from '../assets/images/businessv/grow.png'
+import hand from '../assets/images/businessv/hand.png'
+import people from '../assets/images/businessv/people.png'
+import handshake from '../assets/images/businessv/handshake.png'
+import cycle from '../assets/images/businessv/cycle.png'
+import puzzle from '../assets/images/businessv/puzzle.png'
 import contact from '../assets/images/industries/bxs_contact.svg'
 import myicon1 from '../assets/images/industries/myicon1.svg'
 import myicon1hov from '../assets/images/industries/myicon1hov.svg'
@@ -35,7 +35,7 @@ const ConsumerTrade = () => {
                         <h1>Consumer & Trade</h1>
                         <ul className="breadcrumb">
                             <li className="breadcrumb-item"><a href="/">Home</a></li>
-                            <li className="breadcrumb-item"><a href="/businessVerticals">Industries</a></li>
+                            <li className="breadcrumb-item"><a href="/businessverticals">Industries</a></li>
                             <li className="breadcrumb-item">Consumer & Trade</li>
                         </ul>
                     </div>

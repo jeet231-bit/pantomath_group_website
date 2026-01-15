@@ -409,70 +409,6 @@
     padding-right: 65px;
 }
 
-.leaders-container {
-    width: 60%;
-    display: flex;
-    gap: 20px;
-    background: #fff;
-    padding: 100px;
-}
-
-.leader-card {
-    display: flex;
-    flex-direction: column;
-    background: #fff;
-    border-radius: 0;
-    overflow: hidden;
-    text-align: left;
-    width: 380px;
-}
-
-.leader-photo {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-}
-
-.leader-info {
-    padding: 0;
-    display: flex;
-    padding-top: 20px;
-    justify-content: space-between;
-}
-
-.leader-info h3 {
-    margin: 0;
-    font-size: 20px;
-    line-height: 26px;
-    font-weight: 400;
-    color: var(--head-hover-bgclr);
-}
-
-.leader-info a {
-    color: var(--head-hover-bgclr);
-    display: inline-block;
-}
-
-.leader-desc h3>img {
-    width: 14px;
-    margin-left: 8px;
-    position: relative;
-    top: -2px;
-}
-
-.leader-info p {
-    font-size: 16px;
-    line-height: 20px;
-    margin: 5px 0;
-    color: #4C4F54;
-}
-
-.linkedin-icon {
-    width: 22px;
-    height: 22px;
-}
-
-/* texttimonial */
 /* --------------- Layout --------------- */
 .testimonials-sec {
     margin: 100px 0;
@@ -649,52 +585,6 @@
     height: 590px;
 }
 
-/* Layout wrapper */
-.csr-layout {
-    position: relative;
-    display: flex;
-}
-
-/* Left Card (Desktop) */
-.csr-card {
-    /* position: absolute;
-    width: 530px;
-    height: 447px;
-    background-color: #8e2a7b;
-    border-radius: 24px;
-    top: 73px;
-    left: 0;
-    z-index: 2; */
-    position: inherit;
-    background-color: transparent;
-}
-
-.csr-card-inner {
-    padding: 60px;
-    height: auto;
-    background-color: #8e2a7b;
-    border-radius: 24px;
-    position: absolute;
-    width: 650px;
-    top: 6%;
-}
-
-/* Images wrapper */
-.csr-images {
-    display: flex;
-    height: 590px;
-    margin-left: 0;
-    gap: 20px;
-}
-
-/* Plant image */
-.plant-img {
-    width: 550px;
-    height: 610px;
-    object-fit: cover;
-    border-radius: 20px;
-}
-
 /* Right column images */
 .right-images {
     display: flex;
@@ -792,163 +682,6 @@
     padding-top: 34px;
     padding-bottom: 64px;
 }
-
-.pantalogovisioncontent {
-    margin-left: 300px;
-}
-
-
-section.csr-wrapper.cust-container.cust-containering {
-    padding-bottom: 120px;
-}
-
-/* ========================= */
-/* 1424px ↓ (shrink images) */
-/* ========================= */
-
-@media (max-width: 1424px) {
-
-    /* .csr-images {
-        margin-left: 300px;
-    } */
-
-    .plant-img {
-        width: clamp(320px, 30vw, 420px);
-        height: 100%;
-    }
-
-    /* .health-img {
-        width: clamp(300px, 28vw, 389px);
-        height: auto;
-        aspect-ratio: 389 / 390;
-    } */
-
-    .book-img {
-        width: clamp(300px, 28vw, 389px);
-        /* height: auto; */
-        /* aspect-ratio: 389 / 184; */
-    }
-}
-
-/* ========================= */
-/* 1200px ↓ (new layout)     */
-/* ========================= */
-
-@media (max-width: 1200px) {
-
-    .csr-container {
-        height: auto;
-        padding-top: 40px;
-        padding-bottom: 40px;
-    }
-
-    /* Equal visual columns */
-    .csr-layout {
-        /* display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 32px;
-        align-items: start; */
-    }
-
-    /* Left column */
-    .csr-card {
-        position: static;
-        /* width: 100%; */
-        width: 330px;
-        height: auto;
-        margin-bottom: 20px;
-    }
-
-    .csr-card-inner {
-        width: 510px;
-        top: 9%;
-    }
-
-    /* Images wrapper */
-    /* .csr-images {
-        margin-left: 0;
-        height: auto;
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 20px;
-    } */
-
-    /* Plant image goes under card */
-    .plant-img {
-        width: 100%;
-        height: auto;
-        /* aspect-ratio: 4 / 5; */
-        border-radius: 0px;
-    }
-
-    /* Right column images */
-    /* .right-images {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 20px;
-    } */
-
-    .health-img,
-    .book-img {
-        width: 100%;
-        /* height: auto;
-        aspect-ratio: 16 / 10;
-        border-radius: 20px; */
-    }
-
-   
-}
-
-@media (max-width: 768px) {
-
-    .csr-layout {
-        /* grid-template-columns: 1fr;
-        gap: 32px; */
-        display: block;
-    }
-
-    .csr-card-inner {
-        padding: 7%;
-        width: 100%;
-        top: -20%;
-    }
-
-    .csr-images {
-        margin-inline: 4%;
-        gap: 10px;
-    }
-
-    .plant-img {
-        width: 55%;
-    }
-
-    .right-images {
-        gap: 10px;
-    }
-}
-
-@media (max-width: 992px) {
-    .cust-containering {
-        padding-left: 25px;
-        padding-right: 25px;
-    }
-
-    .cust-container {
-        padding-left: 10px;
-        padding-right: 10px;
-    }
-}
-
-
-
-
-
-
-
-
-
-
-
 
 
 .about-tab-item.active {
@@ -1077,10 +810,6 @@ p.my-diagonal-arr>a {
         flex-direction: column;
     }
 
-    .pantalogovisioncontent {
-        margin-top: 200px;
-        margin-left: 0;
-    }
 }
 
 @media (max-width: 420px) {
@@ -1109,10 +838,6 @@ p.my-diagonal-arr>a {
 
     .threecol-sec.myaboutthreecolsec>.cust-container.threecolcustcont {
         padding: 0px 25px;
-    }
-
-    .csr-wrapper.cust-container.cust-containering {
-        padding: 0px 25px 60px 25px;
     }
 
     .left-col>.left-col-inner.aboutleftcolinner {
@@ -1145,10 +870,6 @@ p.my-diagonal-arr>a {
         padding-top: 0px;
         margin-top: 60px;
 
-    }
-
-    section.csr-wrapper.cust-container.cust-containering {
-        padding-bottom: 60px;
     }
 }
 
@@ -1218,10 +939,6 @@ p.my-diagonal-arr>a {
         margin: 60px 16px;
     }
 
-    section.csr-wrapper.cust-container.cust-containering {
-        padding: 0px 16px 60px 16px;
-    }
-
     .about-tabs-header.customizinghead {
         margin: 0px 16px;
         padding-top: 40px;
@@ -1236,10 +953,6 @@ p.my-diagonal-arr>a {
     }
 
     .tab1-desc.tab2-desc.commcon-head.integracapdesc {
-        padding: 0px 16px;
-    }
-
-    .cust-container.cust-containering {
         padding: 0px 16px;
     }
 
@@ -1328,7 +1041,7 @@ p.my-diagonal-arr>a {
 
 .myinnerbanner {
     position: relative;
-    background-image: url('../images/BusinessV/banner.png');
+    background-image: url('../images/businessv/businesvertban.webp');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -1551,9 +1264,7 @@ img.myemptycart {
         width: 100%;
         height: auto;
     }
-    .capital-cards-container {
-        gap: 40px !important;
-    }
+   
 }
 
 
