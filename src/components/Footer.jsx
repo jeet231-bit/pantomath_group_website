@@ -102,10 +102,10 @@ const Footer = () => {
             </div>
 
             <div className="social-icons">
-                <a href="#"><img src={linekdin} alt="" /></a>
-                <a href="#"><img src={youtube} alt="" /></a>
-                <a href="#"><img src={twitter} alt="" /></a>
-                <a href="#"><img src={insta} alt="" /></a>
+                <a href="https://www.linkedin.com/in/pantomath-advisory-services-group-854750197/" target="_blank"><img src={linekdin} alt="" /></a>
+                <a href="https://www.youtube.com/channel/UCPDK_k_mnUQCqw9I9JxjkEg" target="_blank"><img src={youtube} alt="" /></a>
+                <a href="https://twitter.com/pantomath_group?lang=en" target="_blank"><img src={twitter} alt="" /></a>
+                <a href="https://www.instagram.com/pantomath_group/" target="_blank"><img src={insta} alt="" /></a>
             </div>
 
             <div className="footer-copy">

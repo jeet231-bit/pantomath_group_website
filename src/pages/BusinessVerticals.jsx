@@ -1,6 +1,12 @@
 import React from "react";
-import { useState } from "react";
-import exploreOur from "../assets/images/BusinessV/ExploreOurVerticals.png";
+import { useState, useRef } from "react";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Pagination, Autoplay, EffectFade, Navigation } from "swiper/modules";
+import "../assets/css/mystyle.css";
+import "swiper/css";
+import "swiper/css/pagination";
+import "swiper/css/effect-fade";
+
 import {
   Accordion,
   AccordionSummary,
@@ -8,21 +14,21 @@ import {
 
 } from "@mui/material";
 import { BiPlus, BiX } from "react-icons/bi";
-import servicesIcon from "../assets/images/BusinessV/services-icon.png";
-import mainImg from "../assets/images/BusinessV/mainImg.png";
-import imgCenter from "../assets/images/BusinessV/imgCenter.png";
-import imgTop from "../assets/images/BusinessV/imgTop.png";
-import imgBottom from "../assets/images/BusinessV/imgBottom.png";
-import { Swiper, SwiperSlide } from "swiper/react";
+import exploreOur from "../assets/images/businessv/expvertical.webp";
+import mainImg from "../assets/images/businessv/fsp.webp";
+import imgCenter from "../assets/images/businessv/mlfounder.webp";
+import arowIcn from "../assets/images/home/brandclrdiagonalarw.svg";
+import branclrarow from "../assets/images/home/branclrarow.svg";
+import swiiperleftarw from "../assets/images/home/swiiper-leftarw.svg";
+import swiperrightarw from "../assets/images/home/swiperrightarw.svg";
+import invimg1 from "../assets/images/home/invimg1.webp";
+import invimg2 from "../assets/images/home/invimg2.webp";
+import invimg3 from "../assets/images/home/invimg3.webp";
+import servsl1 from "../assets/images/home/ibfic1.svg";
+import servsl2 from "../assets/images/home/ibfic2.svg";
 
-// Import Swiper styles
-import "swiper/css";
-import "swiper/css/pagination";
 
-// import required modules
-import { Pagination, Navigation } from "swiper/modules";
-
-const BusinessVerticals = () => {
+const Businessverticals = () => {
   const [expandedIndex, setExpandedIndex] = useState(0);
 
   const toggle = (index) => {
@@ -57,36 +63,51 @@ const BusinessVerticals = () => {
     },
   ];
 
-  const servicesData = [
+
+  const swiperRef = useRef(null);
+  const [activeIndex, setActiveIndex] = useState(0);
+  const ServiceData = [
     {
-      icon: servicesIcon,
-      badge: "AI-Powered Investment Tech",
+      icon: servsl1,
+      cardimg: invimg1,
+      category: "AI Powered Investment Tech",
       title: "Fintech & AI",
-      desc: "Data-driven platforms like Leadzen, Analyst & Equigini blending intelligence, automation, and capital.",
+      desc: "Data-driven platforms like Leadzen, Analystt & Equigini blending intelligence, automation, and capital.",
     },
     {
-      icon: servicesIcon,
-      badge: "Capital Markets Advisory",
+      icon: servsl2,
+      cardimg: invimg2,
+      category: "Capital Markets Advisory",
       title: "Investment Banking",
       desc: "Structuring capital and scaling growth through IPOs, M&A, and private market expertise for mid-market leaders.",
     },
     {
-      icon: servicesIcon,
-      badge: "Alternative Asset Strategies",
+      icon: servsl1,
+      cardimg: invimg3,
+      category: "Alternative Asset Strategies",
       title: "Asset Management",
       desc: "Value-driven AIFs and thematic investment vehicles aligned with India’s long-term growth opportunities.",
     },
     {
-      icon: servicesIcon,
-      badge: "Retail & Franchise Broking",
+      icon: servsl2,
+      cardimg: invimg1,
+      category: "Retail & Fintech",
       title: "Stock Broking",
-      desc: "Seamless trading, franchise networks, and trusted full-stack infrastructure.",
+      desc: "Technology-driven broking with seamless infrastructure.",
+    },
+    {
+      icon: servsl2,
+      cardimg: invimg2,
+      category: "Alternative Asset Strategies",
+      title: "Asset Management",
+      desc: "Value-driven AIF & thematic investment vehicles aligned with long-term goals.",
     },
   ];
 
   return (
     <>
-      <section className="innerbannerbusiness">
+
+      <section className="innerbannercontactus businessvertical-page-sec first-section">
         <div className="cust-container">
           <div className="banniner-title">
             <h1>Business Verticals</h1>
@@ -100,68 +121,39 @@ const BusinessVerticals = () => {
         </div>
       </section>
 
-      {/* Our Financial Services Platform Section*/}
       <section className="finance-section">
-        <div className="finance-container">
-          {/* LEFT IMAGE AREA */}
-          <div className="finance-images">
-            <div className="image-main">
+        <div className="cust-container">
+          <div className="finance-sec-inner">
+            <div className="finance-sec-img">
               <img src={mainImg} alt="Financial analysis" />
             </div>
-          </div>
 
-          {/* RIGHT CONTENT */}
-          <div className="finance-content">
-            <span className="finance-subtitle">
-              Multi-Vertical Architecture Backed by Domain Expertise
-            </span>
+            <div className="finance-content">
+              <span className="io-tag">Multi-Vertical Architecture Backed by Domain Expertise</span>
 
-            <h2 className="finance-title">Our Financial Services Platform</h2>
+              <h2 className="common-sec-title mtb20">Our Financial Services Platform</h2>
 
-            <p>
-              Pantomath offers an integrated suite of specialized verticals that
-              deliver end-<br />to-end financial solutions—from capital markets to
-              investment management <br />and fintech innovation.
-            </p>
+              <p className="comon-desc">Pantomath offers an integrated suite of specialized verticals that deliver end-to-end financial solutions—from capital markets to investment management and fintech innovation.</p>
 
-            <p>
-              Pantomath operates through a diversified set of business
-              verticals, each <br />designed to deliver focused and high-impact
-              solutions across the financial<br /> spectrum. Our core verticals
-              include investment banking, asset management, <br />institutional and
-              retail broking, financial research, and technology-driven<br />
-              platforms. These verticals are strategically structured to provide end-to-end <br />capabilities that cater to businesses, investors, and stakeholders across<br /> various stages of the financial lifecycle.
+              <p className="comon-desc">Pantomath operates through a diversified set of business verticals, each designed to deliver focused and high-impact solutions across the financial spectrum. Our core verticals include investment banking, asset management, institutional and retail broking, financial research, and technology-driven platforms. These verticals are strategically structured to provide end-to-end capabilities that cater to businesses, investors, and stakeholders across various stages of the financial lifecycle.</p>
 
-            </p>
-
-            <p>
-              Our multi-vertical structure enables us to create synergies across
-              service lines,<br /> facilitating seamless collaboration and
-              cross-functional insight. Whether it is <br />capital raising, portfolio
-              advisory, market intelligence, or digital investment <br />solutions,
-              each vertical is aligned with our broader objective of delivering<br />
-              sustainable value to clients. This integrated model allows Pantomath to<br /> function as a comprehensive financial partner, capable of addressing complex <br />needs with precision, innovation, and efficiency—ultimately contributing to a<br /> more robust and inclusive financial ecosystem.
-            </p>
+              <p className="comon-desc">Our multi-vertical structure enables us to create synergies across service lines, facilitating seamless collaboration and cross-functional insight. Whether it is capital raising, portfolio advisory, market intelligence, or digital investment solutions, each vertical is aligned with our broader objective of delivering sustainable value to clients. This integrated model allows Pantomath to function as a comprehensive financial partner, capable of addressing complex needs with precision, innovation, and efficiency—ultimately contributing to a more robust and inclusive financial ecosystem.</p>
+            </div>
           </div>
         </div>
       </section>
 
-
-      {/* Explore Our Verticals Section*/}
-      <section className="explore-our-sec">
-        <div className="row">
-          <div className="col-md-6">
+      <section className="explore-our-sec topgap100">
+        <div className="explore-our-sec-inner">
             <div className="side-space">
-              <div className="commcon-head">
-                <h3 className="pinktitle">Explore Our Verticals</h3>
-                <p>
-                  Our verticals work in synergy—offering clients a 360°
-                  perspective across fundraising, investment management, trading
-                  infrastructure, and AI-led analytics. We take pride in
-                  bridging gaps between capital and opportunity using both
-                  traditional expertise and next-gen tech.
-                </p>
-              </div>
+              <h2 className="common-sec-title brandcolor mb-3">Explore Our Verticals</h2>
+              <p className="comon-desc">
+                Our verticals work in synergy—offering clients a 360°
+                perspective across fundraising, investment management, trading
+                infrastructure, and AI-led analytics. We take pride in
+                bridging gaps between capital and opportunity using both
+                traditional expertise and next-gen tech.
+              </p>
               <div className="explore-accordion accordion">
                 {verticalsData.map((item, index) => (
                   <Accordion
@@ -185,8 +177,6 @@ const BusinessVerticals = () => {
                 ))}
               </div>
             </div>
-          </div>
-          <div className="col-md-6">
             <div className="explore-img">
               <img
                 src={exploreOur}
@@ -195,115 +185,137 @@ const BusinessVerticals = () => {
                 height={800}
               />
             </div>
+        </div>
+      </section>
+
+      <section className="multileadfounder-sec topgap100">
+        <div className="cust-container">
+          <div className="csr-layout">
+            <div className="csr-card">
+              <h2 className="common-sec-title text-white mb-3">Market-Leading Founders</h2>
+
+              <p className="comon-desc text-white">Leadership rooted in capital markets expertise and disciplined, long-term thinking.</p>
+              <p className="comon-desc text-white">Pantomath is led by a leadership team that blends regulatory foresight, institutional rigor, and entrepreneurial depth. Co-founder Mahavir Lunawat is a widely respected capital markets leader, serving as Chairman of the Association of Investment Bankers of India (AIBI) and contributing to national policy committees under SEBI, IFSCA, and leading stock exchanges. Co-founder Madhu Lunawat, Founder of The Wealth Company, brings strong financial and strategic leadership from her experience at Infosys, ASREC, and as CFO of Edelweiss ARC.</p>
+            </div>
+
+            <div className="csr-images">
+              <img src={imgCenter} alt="Plant" className="plant-img" />
+            </div>
           </div>
         </div>
       </section>
 
+      {/* Services We Provide section new */}
+      <section className="service-slider-sec topgap100 bottomgap100">
+        <div className="ibf-wrapper">
+          <div className="ibf-grid">
+            <div className="ibf-left">
+              <div className="ibf-head">
+                <p className="pinktitle">Services We Provide</p>
+                <div className="commcon-head">
+                  <h3 className="common-sec-title">Investment Banking & Financial Services</h3>
+                </div>
+                <a href="" className="hero-link comon-cta brandcolor">
+                  <span>Learn More</span>
+                  <span className="arowbtnicn"><img src={branclrarow} /></span>
+                </a>
 
-      {/* Market-Leading Founders Section*/}
-      <section className="mlf csr-wrapper cust-container cust-containering">
-        <div className="csr-layout">
-          {/* Left Text Card */}
-          <div className="csr-card">
-            <div className="csr-card-inner">
-              <h2 className="text-white mt-3">
-                Market-Leading Founders
-              </h2>
+                <div className="custom-pagination desktop-visible">
+                  <button
+                    className="nav-btn prev"
+                    onClick={() => swiperRef.current.slidePrev()}
+                  >
+                    <img src={swiiperleftarw} />
+                  </button>
 
-              <p className="mt-4 small text-white">
-                Leadership rooted in capital markets expertise and disciplined, long-term thinking.
-                <br /><br />
-                Pantomath is led by a leadership team that blends regulatory foresight, institutional rigor, and entrepreneurial depth. Co-founder Mahavir Lunawat is a widely respected capital markets leader, serving as Chairman of the Association of Investment Bankers of India (AIBI) and contributing to national policy committees under SEBI, IFSCA, and leading stock exchanges. Co-founder Madhu Lunawat, Founder of The Wealth Company, brings strong financial and strategic leadership from her experience at Infosys, ASREC, and as CFO of Edelweiss ARC.
-              </p>
+                  {/* <div className="dots">
+                    {ServiceData.map((_, idx) => (
+                      <span
+                        key={idx}
+                        className={`dot ${activeIndex === idx ? "active" : ""}`}
+                        onClick={() => swiperRef.current.slideToLoop(idx)}
+                      />
+                    ))}
+                  </div> */}
+
+                  <button
+                    className="nav-btn next"
+                    onClick={() => swiperRef.current.slideNext()}
+                  >
+                    {" "}
+                    <img src={swiperrightarw} />{" "}
+                  </button>
+                </div>
+              </div>
+
+            </div>
+
+            <div className="ibf-right">
+
+              {/* SLIDER */}
+              <div className="slider-wrapper">
+                <Swiper
+                  modules={[Navigation, Autoplay]}
+                  autoplay={{
+                    delay: 4000,
+                    disableOnInteraction: false,
+                    pauseOnMouseEnter: true,
+                  }}
+                  loop={true}
+                  spaceBetween={24}
+                  slidesPerView={2.5}
+                  onSwiper={(swiper) => (swiperRef.current = swiper)}
+                  onSlideChange={(swiper) => setActiveIndex(swiper.realIndex)}
+                  breakpoints={{
+                    1024: { slidesPerView: 2.5 },
+                    768: { slidesPerView: 2.5 },
+                    0: { slidesPerView: 1.6 },
+                  }}
+                  className="ibf-swiper"
+                >
+                  {ServiceData.map((item, i) => (
+                    <SwiperSlide key={i}>
+                      <div className="card">
+                        <div className="ibf-card-image">
+                          <img src={item.cardimg} />
+                          <div className="ibfcard-icn">
+                            <img src={item.icon} className="card-icon" alt="" />
+                          </div>
+                        </div>
+                        <div className="ibf-card-desc">
+                          {/* <span className="card-category">{item.category}</span> */}
+                          <h3 className="card-title">{item.title}</h3>
+                          <p className="card-desc">{item.desc}</p>
+                          <a className="learn-more mt-0" href="#">
+                            Learn More <img src={arowIcn} />
+                          </a>
+                        </div>
+                      </div>
+                    </SwiperSlide>
+                  ))}
+                </Swiper>
+              </div>
             </div>
           </div>
-          {/* Images */}
-          <div className="csr-images">
-
-            <img
-              src={imgCenter}
-              alt="Plant"
-              className="plant-img"
-            />
-
-            <div className="right-images">
-              <img
-                src={imgTop}
-                alt="Healthcare"
-                className="health-img"
-              />
-
-              <img
-                src={imgBottom}
-                alt="Book"
-                className="book-img"
-              />
-            </div>
-
-          </div>
-
-        </div>
-      </section>
-
-      <section className="services-wrapper">
-        {/* LEFT IMAGE */}
-        <div className="services-image"></div>
-        {/* RIGHT CONTENT */}
-        <div className="services-content">
-          <div className="commcon-head">
-            <h5 className="pinktitle">Services We Provide</h5>
-            <h3 className=""> Investment Banking & Financial Services</h3>
-            <p>
-              Comprehensive, strategy-led solutions designed to drive growth,
-              innovation, and long-term value across every stage of your
-              business journey.
-            </p>
-          </div>
-          <div className="services-carousel-wrapper">
-            <Swiper
-              breakpoints={{
-                0: { slidesPerView: 1 },
-                768: { slidesPerView: 2 },
-                1024: { slidesPerView: 3 },
-                1400: { slidesPerView: 5 },
-              }}
-              centeredSlides={true}
-              spaceBetween={30}
-              navigation={{
-                prevEl: ".prev-btn",
-                nextEl: ".next-btn",
-              }}
-              pagination={{
-                el: ".swiper-custom-pagination",
-                clickable: true,
-              }}
-              modules={[Navigation, Pagination]}
-              className="mySwiper"
+          <div className="custom-pagination mobile-visible">
+            <button
+              className="nav-btn prev"
+              onClick={() => swiperRef.current.slidePrev()}
             >
-              {servicesData.map((item, index) => (
-                <SwiperSlide key={index}>
-                  <div className="service-card">
-                    <img src={item.icon} alt="" width={40} /> <br />
-                    <span className="service-badge my-4">{item.badge}</span>
-                    <h4>{item.title}</h4>
-                    <p>{item.desc}</p>
-                    <a href="/" className="learn-more">
-                      Learn More →
-                    </a>
-                  </div>
-                </SwiperSlide>
-              ))}
-            </Swiper>
-          </div>
-          {/* DOTS */}
-          <div className="swiper-wrapper-custom">
-            <button className="swiper-btn prev-btn">←</button>
-            <div className="swiper-custom-pagination"></div>
-            <button className="swiper-btn next-btn">→</button>
+              <img src={swiiperleftarw} />
+            </button>
+
+            <button
+              className="nav-btn next"
+              onClick={() => swiperRef.current.slideNext()}
+            >
+              {" "}
+              <img src={swiperrightarw} />{" "}
+            </button>
           </div>
         </div>
       </section>
     </>
   );
 };
-export default BusinessVerticals;
+export default Businessverticals;

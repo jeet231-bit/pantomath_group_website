@@ -454,12 +454,13 @@
 
 
 /* ================= CONTACT INFO ================= */
-p.contactinfo-row-head{
+p.contactinfo-row-head {
   font-size: 18px;
   line-height: 25px;
   font-weight: 400;
   padding-left: 30px;
 }
+
 .contact-info {
   display: flex;
   flex-direction: column;
@@ -550,7 +551,7 @@ p.contactinfo-row-head{
   margin-top: 40px;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 24px;
+  gap: 18px;
 }
 
 /* CARD */
@@ -593,7 +594,8 @@ p.contactinfo-row-head{
 .card-inner .logo {
   height: 55px;
   transition: opacity 0.3s ease;
-  width: 100%;
+  width: 75%;
+  margin: 0 auto;
 }
 
 .card-inner .logo.hover {
@@ -610,7 +612,7 @@ p.contactinfo-row-head{
 }
 
 .investment-card h3 {
-  font-size: 24px;
+  font-size: 22px;
   line-height: 30px;
   font-weight: 400;
   color: #8B307C;

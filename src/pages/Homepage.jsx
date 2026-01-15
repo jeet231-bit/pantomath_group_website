@@ -7,8 +7,6 @@ import "../assets/css/mystyle.css";
 import "swiper/css";
 import "swiper/css/pagination";
 import "swiper/css/effect-fade";
-import ban1 from "../assets/images/home/ban1.webp";
-import whitearw from "../assets/images/home/whitearw.svg";
 import branclrarow from "../assets/images/home/branclrarow.svg";
 import swiiperleftarw from "../assets/images/home/swiiper-leftarw.svg";
 import swiperrightarw from "../assets/images/home/swiperrightarw.svg";
@@ -18,20 +16,14 @@ import invimg3 from "../assets/images/home/invimg3.webp";
 import arowIcn from "../assets/images/home/brandclrdiagonalarw.svg";
 import servsl1 from "../assets/images/home/ibfic1.svg";
 import servsl2 from "../assets/images/home/ibfic2.svg";
-import servceleft from "../assets/images/home/servceleft.webp";
-import leftarow from "../assets/images/home/leftarow.png";
-import rightarow from "../assets/images/home/rightarow.png";
-import pantocapright from "../assets/images/home/pantocap-right.webp";
-import daigonalarw from "../assets/images/home/daigonalarw.png";
-import background from "../assets/images/home/background.png";
 import Frame1 from "../assets/images/home/Frame 1.png";
 import Frame2 from "../assets/images/home/Frame 2.png";
 import Frame3 from "../assets/images/home/Frame 3.png";
 import Frame4 from "../assets/images/home/Frame 4.png";
 import leftimage from "../assets/images/home/leftimage.png";
-import cap1 from "../assets/images/home/cap1.png";
-import cap2 from "../assets/images/home/cap2.png";
-import cap3 from "../assets/images/home/cap3.png";
+import cap1 from "../assets/images/home/cap1.webp";
+import cap2 from "../assets/images/home/cap2.webp";
+import cap3 from "../assets/images/home/cap3.webp";
 import insight1 from "../assets/images/home/insight1.png";
 import insight2 from "../assets/images/home/insight2.png";
 import insight3 from "../assets/images/home/insight3.png";
@@ -299,7 +291,6 @@ const Homepage = () => {
         <div className="ibf-wrapper">
           <div className="ibf-grid">
             <div className="ibf-left">
-              {/* <img src={servceleft} alt="Finance" /> */}
               <div className="ibf-head">
                 <p className="pinktitle">Services We Provide</p>
                 <div className="commcon-head">

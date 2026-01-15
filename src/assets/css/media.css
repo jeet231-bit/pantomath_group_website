@@ -23,12 +23,27 @@
 
     .key-highlight-sec-inves-bankng .highlight-sec {
         flex-wrap: wrap;
-        gap: 30px !important;
+        gap: 30px;
+    }
+
+    .key-highlight-sec-inves-bankng .highlight-sec .leftimgcont,
+    .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr {
+        width: 100%;
     }
 
     .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card {
         max-width: 100%;
         width: 100%;
+    }
+
+    .explore-our-sec .side-space {
+        margin: 0 40px 0 16px;
+    }
+}
+
+@media only screen and (max-width:1024px) {
+    .finance-sec-inner {
+        align-items: center;
     }
 }
 
@@ -48,9 +63,9 @@
 
     .service-slider-sec .ibf-grid {
         grid-template-columns: 100%;
-        background: url(/src/assets/images/home/raysbg.webp) no-repeat;
+        background: url(/src/assets/images/home/rayss.png) no-repeat;
         background-position: top left;
-        background-size: 100%;
+        background-size: cover;
     }
 
     .service-slider-sec .ibf-right {
@@ -123,6 +138,26 @@
         height: 340px;
     }
 
+    .leader-card-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .leadership-modalbox {
+        width: 95%;
+    }
+
+    .leader-card-grid .leader-desc .leadnameandlinkedin>h3 {
+        font-size: 18px;
+    }
+
+    .leader-modal-header .leader-modal-title h2 {
+        font-size: 28px;
+    }
+
+    .leader-modal-header span {
+        font-size: 16px;
+    }
 
 }
 
@@ -258,6 +293,98 @@
         padding: 18px;
     }
 
+    .our-platform-sec-inv-bank .capital-cards-container {
+        flex-wrap: wrap;
+    }
+
+    .our-platform-sec-inv-bank .capital-cards-container .capital-card {
+        min-width: 100%;
+    }
+
+    .finance-sec-inner {
+        padding-top: 60px;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .finance-sec-inner .finance-sec-img {
+        text-align: center;
+    }
+
+    .finance-sec-inner .finance-content {
+        margin-top: 40px;
+    }
+
+    .explore-our-sec .explore-our-sec-inner {
+        flex-wrap: wrap;
+    }
+
+    .finance-sec-inner .finance-sec-img,
+    .finance-sec-inner .finance-content,
+    .explore-our-sec .side-space,
+    .explore-our-sec .explore-img {
+        width: 100%;
+    }
+
+    .explore-our-sec .explore-img {
+        border-top-right-radius: 16px;
+        border-bottom-right-radius: 16px;
+        margin-right: 16px;
+        margin-top: 20px;
+    }
+
+    .multileadfounder-sec .csr-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .multileadfounder-sec .csr-images {
+        height: 400px;
+        margin: -50px 0 0 0;
+        padding: 0 20px;
+    }
+
+
+}
+
+@media only screen and (max-width:767px) {
+    .leader-card-grid {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 30px;
+    }
+
+    .leadership-modalbox {
+        width: 95%;
+        height: 95vh;
+        overflow: hidden;
+        overflow-y: scroll;
+        padding: 12px;
+    }
+
+    .leader-modal-container {
+        flex-wrap: wrap;
+    }
+
+    .leader-modal-container .leader-modal-image {
+        max-width: 100%;
+    }
+
+    .leader-card-grid .leaderscard .leader-image {
+        border-radius: 12px;
+        width: 100%;
+        height: auto;
+    }
+
+    .leader-card-grid .leader-desc {
+        border-radius: 10px;
+        padding: 10px;
+        bottom: 20px;
+        right: 10px;
+        width: calc(100% - 20px);
+    }
+
+    .leader-modal-header .leader-modal-title h2 {
+        font-size: 24px;
+    }
 }
 
 @media only screen and (max-width:676px) {
@@ -279,6 +406,10 @@
     .comon-cta .arowbtnicn>img {
         width: 22px;
         height: 22px;
+    }
+
+    .card-inner .logo {
+        height: 45px;
     }
 
     .hero-tabs-nav {
@@ -444,6 +575,85 @@
         padding: 16px;
         border-radius: 14px;
     }
+
+    .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card img {
+        width: 35px;
+    }
+
+    .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card .highlight-title {
+        font-size: 15px;
+    }
+
+    .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card .highlight-desc {
+        font-size: 12px;
+    }
+
+    .our-platform-sec-inv-bank .capital-card .capital-card-img {
+        width: 134px;
+    }
+
+    .our-platform-sec-inv-bank .capital-card-desc p {
+        margin-bottom: 50px;
+    }
+
+
+
+    .insights-wrapper .insight-card.investbank-insgihtcard {
+        padding: 8px;
+    }
+
+    .insights-wrapper .insight-card.investbank-insgihtcard .image-wrap {
+        height: 160px;
+    }
+
+    .insights-wrapper .insight-card.investbank-insgihtcard .title {
+        margin: 6px 0 8px 0;
+    }
+
+    .insights-wrapper .insight-card.investbank-insgihtcard .learn-more {
+        font-size: 12px;
+    }
+
+    .insights-wrapper .insight-card.investbank-insgihtcard .learn-more>img {
+        width: 10px;
+    }
+
+    .insights-wrapper .insight-card.investbank-insgihtcard .image-wrap span {
+        top: 10px;
+        left: 5px;
+        font-size: 10px;
+    }
+
+    .finance-section {
+        background-size: 400%;
+    }
+
+    .explore-our-sec .acc-title {
+        font-size: 18px;
+    }
+
+    .explore-accordion .acc-content {
+        font-size: 14px;
+    }
+
+    .explore-accordion .acc-item::after {
+        width: 100%;
+    }
+
+    .explore-our-sec .explore-img img {
+        height: 340px;
+        object-fit: cover;
+    }
+
+    .multileadfounder-sec .csr-card {
+        padding: 24px 14px;
+    }
+
+    .multileadfounder-sec .csr-images {
+        height: 270px;
+        margin: -10px 0 0 0;
+        padding: 0 20px;
+    }
 }
 
 @media only screen and (max-width:375px) {
@@ -455,5 +665,9 @@
         font-size: 20px;
         line-height: 30px;
         margin-left: 10px;
+    }
+
+    .insights-wrapper .insight-card.investbank-insgihtcard .image-wrap span {
+        font-size: 8px;
     }
 }

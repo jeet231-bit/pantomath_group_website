@@ -17,6 +17,7 @@ import pantologo from '../assets/images/investbank/pantologo.svg';
 import pantologowhite from '../assets/images/investbank/panotwhite.svg';
 import equilogo from '../assets/images/investbank/equigini.svg';
 import equigiwhite from '../assets/images/investbank/equigiwhite.svg';
+import InvestmentBankCovrage from '../components/InvestmentBankCovrage';
 
 const InvestmentBanking = () => {
     const [activeTab, setActiveTab] = useState(1);
@@ -27,7 +28,6 @@ const InvestmentBanking = () => {
 
     return (
         <>
-
             <section className="innerbannercontactus innerbaninvest-banking first-section">
                 <div className="cust-container">
                     <div className="banniner-title">
@@ -37,14 +37,13 @@ const InvestmentBanking = () => {
                                 <a href="/">Home</a>
                             </li>
                             <li className="breadcrumb-item">
-                                <a href="/businessVerticals">Business Verticals</a>
+                                <a href="/businessverticals">Business Verticals</a>
                             </li>
                             <li className="breadcrumb-item">Investment Banking</li>
                         </ul>
                     </div>
                 </div>
             </section>
-
 
             <section className="innerpage-des-blk topgap100 lightpinkbg">
                 <div className="cust-container">
@@ -68,7 +67,6 @@ const InvestmentBanking = () => {
                     </div>
                 </div>
             </section>
-
 
             <section className="key-highlight-sec-inves-bankng topgap100">
                 <div className="cust-container">
@@ -153,7 +151,6 @@ const InvestmentBanking = () => {
                 </div>
             </section>
 
-
             <section className="our-platform-sec-inv-bank topgap100">
                 <div className="cust-container">
                     <h2 className="common-sec-title">Our Platforms</h2>
@@ -188,6 +185,8 @@ const InvestmentBanking = () => {
                     </div>
                 </div>
             </section>
+
+            <InvestmentBankCovrage/>
 
 
         </>
