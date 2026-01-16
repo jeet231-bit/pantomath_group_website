@@ -39,6 +39,11 @@
     .explore-our-sec .side-space {
         margin: 0 40px 0 16px;
     }
+
+    .meet-founder-sec .meetfounder-inner .meetfounder-right {
+        padding-right: 16px;
+    }
+
 }
 
 @media only screen and (max-width:1024px) {
@@ -148,7 +153,7 @@
     }
 
     .leader-card-grid .leader-desc .leadnameandlinkedin>h3 {
-        font-size: 18px;
+        font-size: 14px;
     }
 
     .leader-modal-header .leader-modal-title h2 {
@@ -343,7 +348,46 @@
         padding: 0 20px;
     }
 
+    .about-tab-wrapper .tab1-layout .tab1-desc {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
 
+    .meet-founder-sec .meetfounder-inner {
+        flex-wrap: wrap;
+        background: url(../images/about/rightbgofhomeinvst.webp) no-repeat;
+        padding: 0;
+        background-size: cover;
+        background-position: top -100px center;
+    }
+
+    .meetfounder-left,
+    .meet-founder-sec .meetfounder-inner .meetfounder-right {
+        width: 100%;
+    }
+
+    .meet-founder-sec .meetfounder-inner .meetfounder-right {
+        padding-right: 0;
+    }
+
+    .meetfounder-left {
+        padding: 40px 16px;
+    }
+
+    .meet-founder-sec .meetfounder-right .leader-card-grid {
+        padding: 0 16px;
+    }
+
+    .testimonials-grid {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow: hidden;
+        overflow-x: scroll;
+    }
+
+    .testimonials-grid .testimonial-card {
+        min-width: 40%;
+    }
 }
 
 @media only screen and (max-width:767px) {
@@ -476,8 +520,8 @@
         background-position: right -105px top; */
         background-size: cover;
         background-position: right top;
-        border-top-left-radius: 30px;
-        border-bottom-left-radius: 30px;
+        border-top-left-radius: 16px;
+        border-bottom-left-radius: 16px;
         margin-left: 10px;
         overflow: hidden;
     }
@@ -674,6 +718,123 @@
 
     .news-hover-downldimg {
         width: 14px;
+    }
+
+    .myaboutthreecolinnercardcontainer .newAboutbox {
+        min-width: 80%;
+    }
+
+    .myaboutthreecolinnercardcontainer .newAboutbox .three-col-item {
+        padding: 20px;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper {
+        margin-left: 15px;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-shadow {
+        bottom: -18px;
+        right: 15px;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-card {
+        padding: 40px 20px;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-content h3 {
+        font-size: 25px;
+        margin-bottom: 8px;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-content p {
+        font-size: 16px;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-card.expvisioncard .vision-icon {
+        width: 100%;
+        margin: 0 0 10px 0;
+        padding: 0 0 10px 0;
+        border-right: none;
+        border-bottom: 4px solid var(--head-hover-bgclr);
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-card .vision-icon img {
+        width: 40%;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-card.expvisioncard .pantalogovisioncontent {
+        width: 100%;
+        border-radius: 5px;
+    }
+
+    .about-tab-wrapper .about-tabs-header {
+        gap: 10px;
+        overflow: hidden;
+        overflow-x: scroll;
+        justify-content: start;
+    }
+
+    .about-tab-wrapper .about-tab-item {
+        min-width: 80%;
+        padding: 10px 16px;
+    }
+
+    .testimonials-header {
+        flex-wrap: wrap;
+    }
+
+    .testimonials-header>a {
+        display: none;
+    }
+
+    .mobilevisible {
+        display: block !important;
+        margin-top: 30px;
+    }
+
+    .testimonials-grid .testimonial-card {
+        min-width: 75%;
+    }
+
+    .testimonials-sec .thumb-wrapper {
+        height: 206px;
+    }
+
+    .testimonial-info h4 {
+        font-size: 18px;
+    }
+
+    .panto-group-ecosystem .logo-slide {
+        width: 42% !important;
+        height: auto;
+    }
+
+    .panto-group-ecosystem .swiper-wrapper {
+        margin-left: 10px;
+    }
+
+    .meet-founder-sec .meetfounder-right .leader-card-grid {
+        gap: 6px;
+    }
+
+    .leader-card-grid .leader-desc {
+        padding: 5px;
+    }
+
+    .leader-card-grid .leader-desc>p {
+        font-size: 14px;
+    }
+    .aboutus-vis-mison-sec .vision-wrapper .vision-card .vision-icon{
+        text-align: right;
+    }
+
+    .meet-founder-sec .meetfounder-right .leader-card-grid .leader-desc h3>img {
+        width: 8px;
+        margin-left: 6px;
+    }
+
+    .leader-desc .leadnameandlinkedin a>img {
+        width: 15px;
     }
 }
 

@@ -122,6 +122,23 @@ ul {
     width: 32px;
 }
 
+.comon-cta.whitecta-link .arowbtnicn::before {
+    background: #fff;
+}
+
+.comon-cta.whitecta-link:hover .arowbtnicn::after {
+    transform: translate(35%, -50%);
+    opacity: 1;
+}
+
+.comon-cta.whitecta-link .arowbtnicn>img {
+    filter: brightness(10);
+}
+
+.comon-cta.whitecta-link:hover .arowbtnicn>img {
+    filter: brightness(1);
+}
+
 .comon-cta.brandcolor .arowbtnicn::after {
     height: 32px;
 }
@@ -779,9 +796,11 @@ ul {
 .leader-desc .leadnameandlinkedin a>img {
     width: 24px;
 }
-.leadership-modalbox{
+
+.leadership-modalbox {
     width: 65%;
 }
+
 .leader-modal-closebtn {
     text-align: right;
     margin-bottom: 15px;
@@ -821,7 +840,8 @@ ul {
     font-size: 18px;
     color: #000;
 }
-.leader-modal-content p{
+
+.leader-modal-content p {
     margin-top: 16px;
     font-size: 15px;
     line-height: 24px;
@@ -829,3 +849,349 @@ ul {
 }
 
 /* =============End Leadership page================= */
+
+/* =============Aboutus page==================== */
+.innerbannercontactus.aboutus-page {
+    background-image: url(../images/about/aboutbaner.webp);
+}
+
+.aboutuspage-three-col-sec {
+    margin-top: 68px;
+}
+
+.myaboutthreecolinnercardcontainer {
+    display: flex;
+    gap: 14px;
+    flex-wrap: nowrap;
+}
+
+.myaboutthreecolinnercardcontainer .newAboutbox {
+    width: 33.33%;
+    transition: .3s;
+}
+
+.myaboutthreecolinnercardcontainer .newAboutbox .three-col-item {
+    padding: 40px 20px 40px 20px;
+    border-radius: 16px;
+    height: 100%;
+}
+
+.myaboutthreecolinnercardcontainer .newAboutbox:hover .three-col-item {
+    background: var(--head-hover-bgclr);
+    transition: .3s;
+
+}
+
+.myaboutthreecolinnercardcontainer .newAboutbox:hover .threecol-itm-img>img {
+    filter: brightness(10);
+}
+
+.myaboutthreecolinnercardcontainer .newAboutbox .threecol-desc h4 {
+    font-size: 20px;
+    line-height: 26px;
+    color: #000;
+    margin: 20px 0 12px 0;
+}
+
+.myaboutthreecolinnercardcontainer .newAboutbox .threecol-desc p {
+    font-size: 14px;
+    color: #000000;
+    font-weight: 300;
+    margin: 0;
+}
+
+.myaboutthreecolinnercardcontainer .newAboutbox:hover h4,
+.myaboutthreecolinnercardcontainer .newAboutbox:hover p {
+    color: #ffffff;
+}
+
+.aboutus-vis-mison-sec .aboutus-vis-mis-inner-sec {
+    position: relative;
+    overflow: visible;
+}
+
+.aboutus-vis-mison-sec .vision-wrapper {
+    position: sticky;
+    top: 100px;
+    margin-bottom: 150px;
+    margin-left: 30px;
+}
+
+.aboutus-vis-mison-sec .vision-wrapper .vision-card {
+    position: relative;
+    z-index: 2;
+    background-color: #F6EEF2;
+    border-radius: 16px;
+    padding: 64px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.aboutus-vis-mison-sec .vision-wrapper .vision-shadow {
+    position: absolute;
+    bottom: -30px;
+    right: 30px;
+    width: 100%;
+    height: 100%;
+    background-color: var(--head-hover-bgclr);
+    border-radius: 16px;
+    z-index: 1;
+}
+
+.aboutus-vis-mison-sec .vision-wrapper .vision-content h3 {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 48px;
+    color: var(--head-hover-bgclr);
+    margin-bottom: 20px;
+}
+
+.aboutus-vis-mison-sec .vision-wrapper .vision-content p {
+    font-size: 18px;
+    line-height: 25px;
+    color: #000000;
+    font-weight: 300;
+    margin: 0;
+}
+
+.aboutus-vis-mison-sec .vision-wrapper .vision-card .vision-icon {
+    position: absolute;
+    right: 0;
+    z-index: -1;
+    top: 0;
+}
+
+.aboutus-vis-mison-sec .vision-wrapper .vision-card .vision-icon img {
+    width: 100%;
+}
+
+.aboutus-vis-mison-sec .vision-wrapper .vision-card .specialhead {
+    font-weight: 700;
+    color: var(--head-hover-bgclr);
+    font-size: 18px;
+    line-height: 25px;
+    margin: 32px 0 0 0;
+}
+
+.aboutus-vis-mison-sec .vision-wrapper .vision-card.expvisioncard .vision-icon {
+    position: relative;
+    z-index: 1;
+    right: unset;
+    width: 25%;
+    padding: 20px;
+    border-right: 4px solid var(--head-hover-bgclr);
+    margin-right: 20px;
+}
+
+.aboutus-vis-mison-sec .vision-wrapper .vision-card.expvisioncard .pantalogovisioncontent {
+    width: 75%;
+}
+
+/* .vision-wrapper:nth-child(1) { z-index: 1; }
+.vision-wrapper:nth-child(2) { z-index: 2; }
+.vision-wrapper:nth-child(3) { z-index: 3; }
+.vision-wrapper:nth-child(4) { z-index: 4; } */
+
+.about-tab-wrapper {
+    width: 100%;
+    padding: 40px 0 60px 0;
+}
+
+.about-tab-wrapper .about-tabs-header {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.about-tab-wrapper .about-tab-item {
+    padding: 16px;
+    width: 50%;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 20px;
+    color: var(--head-hover-bgclr);
+    transition: 0.3s ease;
+    text-align: center;
+    border-radius: 16px;
+    border: 1px solid var(--head-hover-bgclr);
+}
+
+.about-tab-wrapper .about-tab-item.active {
+    font-weight: 400 !important;
+    background-color: var(--head-hover-bgclr);
+    color: #fff !important;
+}
+
+.about-tab-wrapper .about-tab-content {
+    margin-top: 48px;
+}
+
+.about-tab-wrapper .tab1-layout {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    flex-direction: column;
+}
+
+.about-tab-wrapper .tab1-layout .tab1-desc {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 60px;
+}
+
+.about-tab-wrapper .tab1-layout .tab1-desc .about-tab-desc p {
+    font-size: 16px;
+    color: #000;
+    margin: 0;
+    font-weight: 300;
+    line-height: 24px;
+}
+
+.about-tab-wrapper .tab1-layout .tab1-image {
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.about-tab-wrapper .tab1-layout .tab1-image img {
+    width: 100%;
+}
+
+.integrated-sec .three-col-inner {
+    margin-top: 48px;
+}
+
+.integrated-sec .newAboutbox .three-col-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.integrated-sec .newAboutbox .three-col-item .threecol-desc {
+    flex-grow: 1;
+    margin-bottom: 25px;
+}
+
+.integrated-sec .newAboutbox .three-col-item a {
+    margin-top: auto;
+}
+
+.integrated-sec .newAboutbox .three-col-item a img {
+    margin-left: 5px;
+}
+
+.integrated-sec .newAboutbox .three-col-item:hover a {
+    color: #fff;
+}
+
+.integrated-sec .newAboutbox .three-col-item:hover a img {
+    filter: brightness(10);
+}
+
+.meet-founder-sec .meetfounder-right .leader-card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+
+.meet-founder-sec .meetfounder-right .leader-card-grid .leader-desc h3>img {
+    width: 12px;
+    margin-left: 10px;
+    position: relative;
+    top: 0px;
+}
+
+.meet-founder-sec .meetfounder-inner .meetfounder-right {
+    width: 60%;
+    padding-right: 7vw;
+}
+
+.meet-founder-sec .meetfounder-inner {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    position: relative;
+    background: url(/src/assets/images/about/aboutbg.webp) no-repeat;
+    padding: 80px 0px;
+    background-size: contain;
+    background-position: left center;
+}
+
+.panto-group-ecosystem .logo-slider-wrapper {
+    width: 100%;
+    overflow: hidden;
+    margin-top: 48px;
+}
+
+.panto-group-ecosystem .logo-slider-wrapper .logo-swiper .swiper-slide {
+    text-align: center;
+}
+
+.panto-group-ecosystem .logo-slide {
+    width: 300px !important;
+    height: 175px;
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #0000001F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.panto-group-ecosystem .logo-slide img {
+    max-width: 80%;
+    object-fit: contain;
+}
+
+.aboutus-stack-swiperslid .swiper-wrapper .swiper-slide {
+    position: relative;
+    height: 400px;
+}
+
+.aboutus-stack-swiperslid .swiper-wrapper .swiper-slide.swiper-slide-active {
+    z-index: 1;
+    position: relative;
+}
+
+.aboutus-stack-swiperslid .swiper-wrapper .swiper-slide.swiper-slide-next {
+    padding: 40px 0;
+    z-index: -1;
+    position: relative;
+    margin-left: -55px;
+}
+
+.about-swiper-stack-slide {
+    display: flex;
+    background-size: cover !important;
+    background-position: center center !important;
+    height: 100%;
+}
+
+.about-swiper-stack-slide .card-content {
+    width: 40%;
+    background: url(../images/about/stacksldbg.png) no-repeat;
+    background-size: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 20px;
+}
+
+.about-swiper-stack-slide .card-content h4 {
+    color: var(--head-hover-bgclr);
+    font-size: 30px;
+    line-height: 38px;
+    font-weight: 400;
+}
+
+.about-swiper-stack-slide .card-content p {
+    color: #4B5963;
+    font-size: 14px;
+    line-height: 18px;
+    font-weight: 300;
+}
+.mobilevisible{
+    display: none !important;
+}
+/* =============End Aboutus page================= */

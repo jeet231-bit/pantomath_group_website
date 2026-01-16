@@ -1,5 +1,5 @@
 import React from "react";
-import arowIcn from "../assets/images/aboutus/anchorarw.png";
+import arowIcn from "../assets/images/about/anchorarw.png";
 import insi1 from "../assets/images/insight/insi1.webp";
 import { Grid } from "@mui/material";
 import indimg from "../assets/images/industries/industriesimg.png"
