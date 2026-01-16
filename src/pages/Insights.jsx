@@ -72,17 +72,25 @@ export default function Insights() {
     } else {
       pages.push(currentPage);
 
-      if (currentPage + 1 <= totalPages)
+      if (currentPage + 1 <= totalPages) {
         pages.push(currentPage + 1);
+      }
 
-      if (currentPage + 2 <= totalPages)
+      if (currentPage + 2 <= totalPages) {
         pages.push(currentPage + 2);
+      }
 
-      pages.push("...");
+      // 👇 IMPORTANT FIX
+      if (currentPage < totalPages - 1) {
+        pages.push("...");
+      }
+
       pages.push(totalPages);
     }
+
     return [...new Set(pages)];
   };
+
 
 
   return (
