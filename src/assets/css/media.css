@@ -788,7 +788,7 @@
     }
 
     .mobilevisible {
-        display: block !important;
+        display: inline-flex !important;
         margin-top: 30px;
     }
 

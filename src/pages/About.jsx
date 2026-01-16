@@ -562,7 +562,7 @@ const About = () => {
 
                     <div className="testimonials-header">
                         <h3 className="common-sec-title">Testimonials</h3>
-                        <a href="" className="hero-link comon-cta brandcolor">
+                        <a href="" className="hero-link comon-cta brandcolor d-inline-flex">
                             <span>View All</span>
                             <span className="arowbtnicn"><img src={branclrarow} /></span>
                         </a>
