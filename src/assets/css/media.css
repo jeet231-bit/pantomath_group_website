@@ -44,12 +44,32 @@
         padding-right: 16px;
     }
 
+    .workplace-card:not(:hover) .workplace-card-overlay .workplace-card-overlay-inner,
+    .workplace-card-overlay .workplace-card-overlay-inner {
+        transform: translateY(0);
+    }
+
+    .workplace-card-overlay .workplace-card-overlay-inner {
+        background: var(--head-hover-bgclr);
+        padding: 20px 12px;
+        height: 115px;
+    }
+
+    .workplace-card-overlay h3 {
+        color: #fff;
+    }
 }
 
 @media only screen and (max-width:1024px) {
     .finance-sec-inner {
         align-items: center;
     }
+
+    .tandc-content-sec .mytermshead {
+        font-size: 30px;
+        line-height: 36px;
+    }
+
 }
 
 @media only screen and (max-width:992px) {
@@ -164,6 +184,37 @@
         font-size: 16px;
     }
 
+    .values-grid {
+        display: flex;
+        gap: 12px;
+        overflow: hidden;
+        overflow-x: scroll;
+    }
+
+    .values-grid .value-card {
+        height: 240px;
+        min-width: 35%;
+        padding: 20px;
+    }
+
+    .value-icon img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .workplace-grid {
+        grid-template-columns: repeat(2, 1fr);
+        margin-top: 35px;
+    }
+
+    .workplace-card {
+        background-size: cover;
+    }
+
+    .myaboutthreecolinnercardcontainer {
+        overflow: hidden;
+        overflow-x: scroll;
+    }
 }
 
 @media only screen and (max-width:768px) {
@@ -387,6 +438,11 @@
 
     .testimonials-grid .testimonial-card {
         min-width: 40%;
+    }
+
+    .workplace-card {
+        min-height: 300px;
+        box-shadow: none;
     }
 }
 
@@ -732,6 +788,10 @@
         margin-left: 15px;
     }
 
+    .aboutus-vis-mison-sec .vision-wrapper:last-child {
+        margin-bottom: 80px;
+    }
+
     .aboutus-vis-mison-sec .vision-wrapper .vision-shadow {
         bottom: -18px;
         right: 15px;
@@ -824,7 +884,8 @@
     .leader-card-grid .leader-desc>p {
         font-size: 14px;
     }
-    .aboutus-vis-mison-sec .vision-wrapper .vision-card .vision-icon{
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-card .vision-icon {
         text-align: right;
     }
 
@@ -836,6 +897,100 @@
     .leader-desc .leadnameandlinkedin a>img {
         width: 15px;
     }
+
+    .tandc-content-sec .comon-desc,
+    .tandc-content-sec .mydivcontterms ul li {
+        font-size: 14px;
+    }
+
+    .tandc-content-sec .mytermshead {
+        font-size: 20px;
+        line-height: 30px;
+        margin-bottom: 8px;
+    }
+
+    .workplace-grid {
+        gap: 10px;
+    }
+
+    .workplace-card-overlay .workplace-card-overlay-inner {
+        padding: 12px;
+        height: 110px;
+    }
+
+    .workplace-card-overlay h3 {
+        font-size: 16px;
+        line-height: 20px;
+        margin-bottom: 8px;
+    }
+
+    .workplace-card-overlay p {
+        font-size: 12px;
+        line-height: 16px;
+    }
+
+    .value-icon img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .values-grid .value-card {
+        height: 214px;
+        min-width: 75%;
+        padding: 20px;
+        gap: 10px;
+    }
+
+    .value-card h3 {
+        font-size: 18px;
+    }
+
+    /* SLider coverflow */
+    .aboutus-stack-swiperslid .swiper-wrapper .swiper-slide {
+        height: auto;
+    }
+
+    .aboutus-stack-swiperslid .swiper-wrapper .swiper-slide.swiper-slide-next {
+        padding: unset;
+        margin-left: unset;
+
+    }
+
+    .aboutus-stack-swiperslid .swiper-slide.swiper-slide-visible.swiper-slide-prev,
+    .aboutus-stack-swiperslid .swiper-slide.swiper-slide-visible.swiper-slide-next {
+        padding: 20px 0;
+    }
+
+    .about-swiper-stack-slide .image-wrap {
+        display: block;
+    }
+
+    .about-swiper-stack-slide .image-wrap>img {
+        width: 100%;
+    }
+
+    .about-swiper-stack-slide {
+        background: none !important;
+        flex-wrap: wrap;
+        background-color: #f4edf1 !important;
+        flex-direction: column-reverse;
+        justify-content: flex-end;
+        border-radius: 10px;
+    }
+
+    .about-swiper-stack-slide .card-content {
+        width: 100%;
+        height: auto;
+        background-size: 100px;
+        padding: 30px 20px;
+    }
+
+    .about-swiper-stack-slide .card-content h4 {
+        font-size: 20px;
+        line-height: 25px;
+    }
+
+    /* End slder coverflow */
 }
 
 @media only screen and (max-width:375px) {
@@ -851,5 +1006,9 @@
 
     .insights-wrapper .insight-card.investbank-insgihtcard .image-wrap span {
         font-size: 8px;
+    }
+
+    .workplace-card-overlay .workplace-card-overlay-inner {
+        height: 135px;
     }
 }

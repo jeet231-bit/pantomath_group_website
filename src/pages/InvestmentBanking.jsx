@@ -2,7 +2,6 @@ import React from 'react'
 import { useState, useRef } from "react";
 import "swiper/css";
 import "swiper/css/navigation";
-// import '../assets/css/myfinalecss.css'
 import imgstruct from '../assets/images/investbank/investstruct.webp';
 import branclrarow from "../assets/images/home/branclrarow.svg";
 import investkeyhigh from '../assets/images/investbank/invest-key-highl.webp';

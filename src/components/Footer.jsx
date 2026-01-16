@@ -33,9 +33,9 @@ const Footer = () => {
                         Company <span className="arrow">{openSection === "company" ? <img src={brandclrtopangle} /> : <img src={brandclrbotmangle} />}</span>
                     </h4>
                     <ul className={openSection === "company" ? "open" : ""}>
-                        <li><a href="#">About Us</a></li>
-                        <li><a href="#">Careers</a></li>
-                        <li><a href="#">Newsroom</a></li>
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/carrers">Careers</a></li>
+                        <li><a href="/pantonews">Newsroom</a></li>
                         <li><a href="/gallery">Gallery</a></li>
                     </ul>
                 </div>
@@ -46,7 +46,7 @@ const Footer = () => {
                         Legal and Compliance <span className="arrow">{openSection === "legal" ? <img src={brandclrtopangle} /> : <img src={brandclrbotmangle} />}</span>
                     </h4>
                     <ul className={openSection === "legal" ? "open" : ""}>
-                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="/terms-and-condition">Terms of Use</a></li>
                         <li><a href="#">Privacy Policy</a></li>
                         <li><a href="#">Disclaimer</a></li>
                     </ul>

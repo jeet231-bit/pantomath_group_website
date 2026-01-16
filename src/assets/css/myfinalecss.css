@@ -36,14 +36,6 @@ p.my-diagonal-arr>a {
         align-items: start;
     }
 
-
-    .threecol-sec.myaboutthreecolsec {
-        margin: 60px 0px;
-    }
-
-    .left-col>.left-col-inner.aboutleftcolinner {
-        padding: 0px;
-    }
     .myaboutthreecolinnercardcontainer{
         overflow: hidden;
         overflow-x: scroll;
@@ -76,10 +68,6 @@ p.my-diagonal-arr>a {
 
     .slide-content-wrapper.aboutslidecontwrap {
         gap: 40px;
-    }
-
-    .threecol-sec.myaboutthreecolsec {
-        margin: 20px 0px;
     }
 
     .row.myaboutthreecolinnercardcontainer {
@@ -473,56 +461,3 @@ img.myemptycart {
 }
 
 /* industries ends here  */
-
-/* term of use start here  */
-
-.myinnerbannerterm {
-    position: relative;
-    background-image: url('../images/termofuse/banner.png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-
-.mytermscontainer {
-    margin: 100px;
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
-.mytermspara {
-    font-weight: 300;
-    line-height: 27px;
-    font-size: 18px;
-}
-
-.mydivcontterms {
-    display: flex;
-    gap: 12px;
-    display: flex;
-    flex-direction: column;
-}
-
-.mytermshead {
-    line-height: 39px;
-    color: #8B307C;
-}
-
-.mytermsinnerpara {
-    font-weight: 300;
-    font-size: 18px;
-    line-height: 27px;
-}
-
-@media (max-width: 1055px) {
-    .mytermscontainer {
-        margin: 50px;
-    }
-}
-
-@media (max-width: 400px) {
-    .mytermscontainer {
-        margin: 50px 30px 50px 30px;
-    }
-}
