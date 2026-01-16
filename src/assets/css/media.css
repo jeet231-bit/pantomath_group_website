@@ -991,6 +991,10 @@
     }
 
     /* End slder coverflow */
+
+    .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr{
+        gap: 15px;
+    }
 }
 
 @media only screen and (max-width:375px) {

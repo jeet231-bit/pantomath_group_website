@@ -2,7 +2,7 @@ import React from "react";
 import { Routes, Route } from "react-router-dom";
 import Homepage from "../pages/Homepage";
 import Insights from "../pages/Insights";
-import Industries from "../pages/Industries";
+import Industries from "../pages/industries";
 import ContactUs from "../pages/ContactUs";
 import BusinessVerticals from "../pages/BusinessVerticals";
 import Gallery from "../pages/Gallery";
@@ -28,7 +28,7 @@ const AppRoutes = () => {
                 <Route path="/about" element={<About />} />
                 <Route path='/leadership' element = {<Leadership/>} />
                 <Route path='/investment-banking' element = {<InvestmentBanking/>} />
-                {/* <Route path='/consumerTrade' element = {<ConsumerTrade/>} /> */}
+                <Route path='/consumerTrade' element = {<ConsumerTrade/>} />
                 <Route path='/terms-and-condition' element = {<Termofuse/>} />
                 <Route path='/pantonews' element = {<Pantonews/>} />
             </Routes>

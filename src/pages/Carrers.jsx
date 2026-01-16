@@ -9,7 +9,7 @@ import Vector5 from "../assets/images/Carrers/Vector5.svg";
 import Vector6 from "../assets/images/Carrers/Vector6.svg";
 import workwithus from "../assets/images/Carrers/workwithus.svg";
 import branclrarow from "../assets/images/home/branclrarow.svg";
-import AboutusSwiperslide from '../components/AboutusSwiperslide';
+import CarrerSwiperslide from '../components/CarrerSwiperslide';
 
 const Carrers = () => {
 
@@ -29,7 +29,7 @@ const Carrers = () => {
           </div>
         </div>
       </section>
-      {/* <AboutusSwiperslide /> */}
+     
       <section className="innerpage-des-blk topgap100 lightpinkbg">
         <div className="cust-container">
           <div className="slide-content-wrapper">
@@ -171,6 +171,7 @@ const Carrers = () => {
         </div>
       </section>
 
+       <CarrerSwiperslide />
       <section className="aboutus-vis-mison-sec topgap100 bottomgap100">
         <div className="cust-container">
           <div className="aboutus-vis-mis-inner-sec">

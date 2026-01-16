@@ -436,6 +436,7 @@
     .consumerTradeonlyheadingwithanchortag {
         flex-direction: column;
         gap: 20px;
+        padding-right: 18px;
     }
 }
 
