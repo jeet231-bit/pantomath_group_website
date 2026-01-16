@@ -367,25 +367,32 @@ export default function Industries() {
     startIndex + ITEMS_PER_PAGE
   );
 
-  const getPaginationNumbers = () => {
-    const pages = [];
+ const getPaginationNumbers = () => {
+  const pages = [];
 
-    if (totalPages <= 5) {
-      for (let i = 1; i <= totalPages; i++) pages.push(i);
-    } else {
-      pages.push(currentPage);
+  if (totalPages <= 5) {
+    for (let i = 1; i <= totalPages; i++) pages.push(i);
+  } else {
+    pages.push(currentPage);
 
-      if (currentPage + 1 <= totalPages)
-        pages.push(currentPage + 1);
-
-      if (currentPage + 2 <= totalPages)
-        pages.push(currentPage + 2);
-
-      pages.push("...");
-      pages.push(totalPages);
+    if (currentPage + 1 <= totalPages) {
+      pages.push(currentPage + 1);
     }
-    return [...new Set(pages)];
-  };
+
+    if (currentPage + 2 <= totalPages) {
+      pages.push(currentPage + 2);
+    }
+
+    if (currentPage < totalPages - 1) {
+      pages.push("...");
+    }
+
+    pages.push(totalPages);
+  }
+
+  return [...new Set(pages)];
+};
+
 
   return (
     <>

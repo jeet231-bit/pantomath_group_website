@@ -122,8 +122,8 @@ const ConsumerTrade = () => {
                 </div>
             </section>
 
-            <section className="threecol-sec myaboutthreecolsec">
-                <div className="cust-container threecolcustcont">
+            <section className="aboutuspage-three-col-sec">
+                <div className="cust-container">
                     <div className='consumerTradeonlyheadingwithanchortag'>
                         <h2 className="common-sec-title">
                             Our Experience Includes:
@@ -133,50 +133,44 @@ const ConsumerTrade = () => {
                             <span className="arowbtnicn"><img src={branclrarow} /></span>
                         </a>
                     </div>
-                    <div className="three-col-inner">
-                        <div className="row myaboutthreecolinnercardcontainer">
-                            <div className="col-md-3 newAboutbox">
-                                <div className="three-col-item lightpink-bg newAboutboxdes">
-                                    <div className="threecol-itm-img">
-                                        <img src={myicon1} className='defapng' alt="" />
-                                        <img src={myicon1hov} className='hovepng' alt="" />
-                                    </div>
-                                    <div className="threecol-desc">
-                                        <p>FMCG IPOs & private capital placements</p>
-                                    </div>
+                    <div className="myaboutthreecolinnercardcontainer">
+                        <div className="newAboutbox">
+                            <div className="three-col-item lightpink-bg consumerTradefourcardflexstyle">
+                                <div className="threecol-itm-img">
+                                    <img src={myicon1} className='defapng' alt="" />
+                                </div>
+                                <div className="threecol-desc">
+                                    <p>FMCG IPOs & private capital placements</p>
                                 </div>
                             </div>
-                            <div className="col-md-3 newAboutbox">
-                                <div className="three-col-item lightpink-bg newAboutboxdes">
-                                    <div className="threecol-itm-img">
-                                        <img src={myicon2} className='defapng' alt="" />
-                                        <img src={myicon2hov} className='hovepng' alt="" />
-                                    </div>
-                                    <div className="threecol-desc">
-                                        <p>Working capital structuring for distributors & aggregators</p>
-                                    </div>
+                        </div>
+                        <div className="newAboutbox">
+                            <div className="three-col-item lightpink-bg consumerTradefourcardflexstyle">
+                                <div className="threecol-itm-img">
+                                    <img src={myicon2} className='defapng' alt="" />
+                                </div>
+                                <div className="threecol-desc">
+                                    <p>Working capital structuring for distributors & aggregators</p>
                                 </div>
                             </div>
-                            <div className="col-md-3 newAboutbox">
-                                <div className="three-col-item lightpink-bg newAboutboxdes">
-                                    <div className="threecol-itm-img">
-                                        <img src={myicon3} className='defapng' alt="" />
-                                        <img src={myicon3hov} className='hovepng' alt="" />
-                                    </div>
-                                    <div className="threecol-desc">
-                                        <p>Deal-making for consumer electronics and retail platforms</p>
-                                    </div>
+                        </div>
+                        <div className="newAboutbox">
+                            <div className="three-col-item lightpink-bg consumerTradefourcardflexstyle">
+                                <div className="threecol-itm-img">
+                                    <img src={myicon3} className='defapng' alt="" />
+                                </div>
+                                <div className="threecol-desc">
+                                    <p>Deal-making for consumer electronics and retail platforms</p>
                                 </div>
                             </div>
-                            <div className="col-md-3 newAboutbox">
-                                <div className="three-col-item lightpink-bg newAboutboxdes">
-                                    <div className="threecol-itm-img">
-                                        <img src={myicon4} className='defapng' alt="" />
-                                        <img src={myicon4hov} className='hovepng' alt="" />
-                                    </div>
-                                    <div className="threecol-desc">
-                                        <p>Growth equity for scalable D2C brands</p>
-                                    </div>
+                        </div>
+                        <div className="newAboutbox">
+                            <div className="three-col-item lightpink-bg consumerTradefourcardflexstyle">
+                                <div className="threecol-itm-img">
+                                    <img src={myicon4} className='defapng' alt="" />
+                                </div>
+                                <div className="threecol-desc">
+                                    <p>Growth equity for scalable D2C brands</p>
                                 </div>
                             </div>
                         </div>
@@ -377,26 +371,31 @@ const ConsumerTrade = () => {
                 </div>
             </section>
 
-            <div className="vision-wrapper consumertradevisionwrapper">
-                <div className="vision-shadow"></div>
-                <div className="vision-card">
-                    <div className="vision-content">
-                        <h3>Connect with Us</h3>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.
-                        </p>
-                        <a href="" className="hero-link comon-cta brandcolor mt-3">
-                            <span>Get in Touch</span>
-                            <span className="arowbtnicn"><img src={branclrarow} /></span>
-                        </a>
-                    </div>
+            <section className="aboutus-vis-mison-sec topgap100">
+                <div className="cust-container">
+                    <div className="aboutus-vis-mis-inner-sec">
+                        <div className="vision-wrapper">
+                            <div className="vision-shadow"></div>
 
-                    <div className="vision-icon">
-                        <img src={contact} alt="" />
+                            <div className="vision-card">
+                                <div className="vision-content">
+                                    <h3>Connect with Us</h3>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.</p>
+                                    <a href="/contactus" className="hero-link comon-cta brandcolor mt-3">
+                                        <span>Get in Touch</span>
+                                        <span className="arowbtnicn"><img src={branclrarow} /></span>
+                                    </a>
+                                </div>
+
+                                <div className="vision-icon">
+                                    <img src={contact} alt="" />
+                                </div>
+                            </div>
+
+                        </div>
                     </div>
                 </div>
-
-            </div>
+            </section>
 
         </>
     )
