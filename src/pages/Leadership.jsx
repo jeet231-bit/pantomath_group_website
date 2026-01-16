@@ -7,7 +7,6 @@ import mahavir from '../assets/images/leadership/mahavir.webp';
 import madhu from '../assets/images/leadership/madhu.webp';
 import ambreesh from '../assets/images/leadership/ambrish.webp';
 import { Grid, Modal, Box } from '@mui/material'
-import '../assets/css/leaders.css'
 
 
 const Leaders = () => {

@@ -1,4 +1,6 @@
 import React, { useState } from "react";
+import React from "react";
+import arowIcn from "../assets/images/about/anchorarw.png";
 import insi1 from "../assets/images/insight/insi1.webp";
 import firstsecimg from '../assets/images/industries/industlandfirs-sec-img.webp'
 

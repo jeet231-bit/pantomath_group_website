@@ -1013,18 +1013,6 @@
 /* ========End Our Financial Services Platform Section  ================*/
 
 /* ========Start Market-Leading Founders page ================*/
-
-/* Left Card (Desktop) */
-
-
-.csr-card-inner {
-  padding: 60px;
-  height: 100%;
-}
-
-/* Images wrapper */
-
-
 .founders-section {
   padding: 100px 0;
   background: #fff;
@@ -1426,37 +1414,6 @@
   overflow: hidden;
 }
 
-.hoempage-banner-sec .left-col span {
-  font-size: 20px;
-  line-height: 26px;
-}
-
-.hoempage-banner-sec .left-col h1 {
-  font-size: 40px;
-  line-height: 48px;
-  color: #000;
-  margin: 20px 0;
-}
-
-.hoempage-banner-sec .left-col p {
-  font-size: 20px;
-  line-height: 26px;
-  color: var(--p-tag-color);
-  margin-bottom: 40px;
-}
-
-.hoempage-banner-sec .left-col a {
-  padding: 16px 32px;
-  background: var(--head-hover-bgclr);
-  border: none;
-  color: #fff;
-  font-size: 16px;
-  border-radius: 0;
-  cursor: pointer;
-  width: fit-content;
-  line-height: 20px;
-}
-
 /* RIGHT COLUMN */
 
 
@@ -1464,47 +1421,6 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-}
-
-/* CUSTOM PAGINATION */
-.hoempage-banner-sec .custom-pagination {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  z-index: 50;
-  width: 50% !important;
-  padding: 0 40px 0 100px;
-  height: 20px;
-}
-
-.hoempage-banner-sec .custom-pagination .swiper-pagination-bullet {
-  width: 50%;
-  height: 4px;
-  background: #bbb;
-  opacity: 1;
-  margin: 0;
-  transition: 0.3s ease;
-  border-radius: 0;
-}
-
-.hoempage-banner-sec .custom-pagination .swiper-pagination-bullet-active {
-  background: var(--head-hover-bgclr);
-  /* transform: scale(1.3); */
-}
-
-/* Hide overlapping slides */
-.hoempage-banner-sec .swiper-fade .swiper-slide {
-  position: absolute !important;
-  top: 0;
-  left: 0;
-  width: 100%;
-  opacity: 0 !important;
-  transition: opacity 0.7s ease;
-}
-
-.hoempage-banner-sec .swiper-fade .swiper-slide-active {
-  opacity: 1 !important;
-  position: relative !important;
 }
 
 /* highlight section */
@@ -1609,10 +1525,12 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background: url(/src/assets/images/home/rightbgofhomeinvst.webp) no-repeat;
+  background: url(/src/assets/images/home/rightbghome.webp) no-repeat;
   padding: 80px 0px;
-  background-size: 100%;
-  background-position: right -100px top;
+  /* background-size: 100%;
+  background-position: right -100px top; */
+  background-size: contain;
+  background-position: right center;
 }
 
 .ibf-right .swiper-backface-hidden .swiper-slide {
@@ -1902,14 +1820,6 @@
 /* ==============End Home page ======================*/
 
 /* ========Start about us CSS ===============*/
-.innerbanner {
-  position: relative;
-  background-image: url('../images/aboutus/aboutbaner.webp');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
 
 .banniner-title>h1 {
   color: #fff;
@@ -2034,131 +1944,16 @@
   margin: 100px 0;
 }
 
-.three-col-item {
-  padding: 40px 20px 40px 20px;
-  border-radius: 16px;
-}
 
 
 .three-col-item.bgwhite {
   background: #fff;
 }
 
-.threecol-itm-img {
-  margin-bottom: 20px;
-}
-
-.threecol-desc h4 {
-  font-size: 20px;
-  line-height: 26px;
-  color: #000;
-}
-
-.threecol-desc p {
-  font-size: 16px;
-  color: var(--p-tag-color);
-  line-height: 20px;
-}
-
-.three-col-item:hover h4,
-.three-col-item:hover p {
-  color: #ffffff;
-}
-
-.three-col-item:hover h4 {
-  font-weight: 400;
-  font-size: 20px;
-}
-
-.three-col-item:hover p {
-  font-weight: 300;
-  font-size: 14px;
-}
-
-
-.our-commitment {
-  position: relative;
-  margin-bottom: 200px;
-}
-
 .ourcommitment-inner>img {
   width: 100%;
 }
 
-.our-commitment-desc {
-  position: absolute;
-  bottom: -100px;
-  width: 1075px;
-  right: 0;
-}
-
-.our-commitment-desc .three-col-item {
-  padding: 50px 100px;
-}
-
-.about-tab-wrapper {
-  width: 100%;
-  padding: 40px 0;
-}
-
-.about-tabs-header {
-  display: flex;
-  justify-content: center;
-  border-bottom: 1px solid var(--p-tag-color);
-  margin: 0 100px;
-}
-
-.about-tab-item {
-  padding: 16px;
-  width: 50%;
-  cursor: pointer;
-  font-size: 16px;
-  line-height: 20px;
-  color: var(--p-tag-color);
-  transition: 0.3s ease;
-  border-bottom: 3px solid transparent;
-  text-align: center;
-}
-
-.about-tab-item.active {
-  color: var(--p-tag-color);
-  font-weight: 600;
-  border-bottom: 3px solid var(--head-hover-bgclr);
-}
-
-.tab1-layout {
-  display: flex;
-  gap: 50px;
-  align-items: center;
-  margin-top: 70px;
-}
-
-.tab1-layout .tab1-desc {
-  width: 50%;
-  padding: 0 70px 0 100px;
-}
-
-.tab1-layout .tab1-desc>h3 {
-  margin-bottom: 40px;
-}
-
-.tab1-layout .tab1-image {
-  width: 50%;
-}
-
-.tab1-image img {
-  width: 100%;
-  height: auto;
-}
-
-.tab2-desc {
-  margin-top: 40px;
-}
-
-.tab2-img {
-  text-align: center;
-  margin-top: 50px;
-}
 
 .pantomath-group-sec {
   margin: 100px 0;
@@ -2342,57 +2137,24 @@
   line-height: 26px;
 }
 
-.integrated-sec {
-  padding: 100px 0;
-}
-
-.integrated-inner .three-col-item {
-  padding-bottom: 20px;
-  height: 410px;
-  display: flex;
-  flex-direction: column;
-}
-
-.integrated-inner .three-col-item .threecol-desc {
-  flex-grow: 1;
-}
-
-.integrated-inner>.commcon-head {
-  margin-bottom: 48px;
-}
-
 .three-col-item .commcon-head a {
   font-weight: 700;
 }
 
 
-.meetfounder-inner {
-  display: flex;
-  align-items: center;
-  width: 100%;
-}
-
 .meetfounder-left {
   width: 40%;
-  padding-left: 100px;
-  padding-right: 65px;
+  padding: 0 4vw 0 6vw;
 }
 
 /* texttimonial */
 /* --------------- Layout --------------- */
-.testimonials-sec {
-  margin: 100px 0;
-}
-
 .testimonials-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-bottom: 35px;
-}
-
-.view-all-comon-head-btn {
-  margin-top: 0 !important;
+  padding-right: 20px;
 }
 
 .testimonials-grid {
@@ -2403,8 +2165,7 @@
 
 /* --------------- Cards --------------- */
 .testimonial-card {
-  background: #fff;
-  border-radius: 0;
+  border-radius: 16px;
   overflow: hidden;
   height: auto;
 }
@@ -2412,6 +2173,8 @@
 .testimonials-sec .thumb-wrapper {
   position: relative;
   height: 294px;
+  border-radius: 16px;
+  overflow: hidden;
 }
 
 .testimonial-img {
@@ -2454,12 +2217,13 @@
   font-size: 20px;
   line-height: 25px;
   color: #000;
+  margin-bottom: 8px;
 }
 
 .testimonial-info p {
   margin-top: 5px;
-  color: var(--p-tag-color);
-  font-size: 16px;
+  color: #000;
+  font-size: 14px;
   line-height: 20px;
   margin-bottom: 0;
 }
@@ -2849,7 +2613,8 @@ p.textpink {
   bottom: 0;
   background-size: 100%;
 }
-.explore-accordion .acc-item:last-child::after{
+
+.explore-accordion .acc-item:last-child::after {
   content: none;
 }
 
