@@ -6,7 +6,7 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 
 import keyinsi1 from "../assets/images/about/slid1.webp";
-import keyinsi2 from "../assets/images/about/slid1.webp";
+import keyinsi2 from "../assets/images/about/slid2.webp";
 import keyinsi3 from "../assets/images/about/slid1.webp";
 
 import branddigonalarw from "../assets/images/investbank/rightdarkarw.svg";
@@ -55,13 +55,15 @@ export default function AboutusSwiperslide() {
           loop={true}
           loopAdditionalSlides={2}
           // modules={[Navigation, Pagination, Autoplay]}
-          modules={[EffectCoverflow, Navigation, Pagination]}
+          modules={[EffectCoverflow, Navigation, Pagination, Autoplay]}
           // effect="coverflow"
           // centeredSlides
           grabCursor
-          slidesPerView={1.3}
+          slidesPerView={1.1}
           slidesPerGroup={1}
-          spaceBetween={-80}
+          initialSlide={0}
+
+          // spaceBetween={-80}
           watchSlidesProgress
           // coverflowEffect={{
           //   rotate: 0,
@@ -70,11 +72,11 @@ export default function AboutusSwiperslide() {
           //   modifier: 1,
           //   slideShadows: false,
           // }}
-          // autoplay={{
-          //   delay: 4000,
-          //   disableOnInteraction: false,
-          //   pauseOnMouseEnter: true,
-          // }}
+          autoplay={{
+            delay: 4000,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true,
+          }}
           navigation={{
             nextEl: ".swiper-next",
             prevEl: ".swiper-prev",
@@ -85,16 +87,28 @@ export default function AboutusSwiperslide() {
           }}
           breakpoints={{
             0: {
-              slidesPerView: 1.7,
+              loop:true,
+              initialSlide: 1,
+              slidesPerView: 1.2,
               spaceBetween: 0,
+              spaceBetween: -60,
+              centeredSlides: true,
+              effect: "coverflow",
+              coverflowEffect: {
+                rotate: 0,
+                stretch: 0,
+                depth: 150,
+                modifier: 1,
+                slideShadows: false,
+              }
             },
             768: {
-              slidesPerView: 2,
-              spaceBetween: 0,
+              slidesPerView: 1.1,
+              spaceBetween: 20,
             },
             1025: {
-              slidesPerView: 1.3,
-              spaceBetween: 0,
+              slidesPerView: 1.1,
+              spaceBetween: 20,
             },
           }}
           onSlideChange={(swiper) => {
@@ -115,14 +129,14 @@ export default function AboutusSwiperslide() {
         >
           {data.map((item, i) => (
             <SwiperSlide key={i}>
-              <article className="about-swiper-stack-slide" style={{background:`url(${item.image})`}}>
+              <article className="about-swiper-stack-slide" style={{ background: `url(${item.image})` }}>
                 <div className="card-content">
                   <h4>{item.title}</h4>
                   <p>{item.description}</p>
                 </div>
-                {/* <div className="image-wrap">
+                <div className="image-wrap">
                   <img src={item.image} alt={item.title} />
-                </div> */}
+                </div>
               </article>
             </SwiperSlide>
           ))}
@@ -142,6 +156,6 @@ export default function AboutusSwiperslide() {
           </div>
         </div>
       </div>
-    </section>
+    </section >
   );
 }

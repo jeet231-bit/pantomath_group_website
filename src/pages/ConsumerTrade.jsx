@@ -2,7 +2,6 @@ import React, { useState, useRef } from 'react'
 
 import "swiper/css";
 import "swiper/css/navigation";
-import '../assets/css/myfinalecss.css'
 import icon from '../assets/images/about/Icon.png'
 import emptycart from '../assets/images/industries/EmptyCart.webp'
 import svg1 from '../assets/images/industries/settingwithdollar.svg'

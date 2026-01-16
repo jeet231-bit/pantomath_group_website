@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay, EffectFade, Navigation } from "swiper/modules";
 import "../assets/css/mystyle.css";
+import "../assets/css/myfinalecss.css";
 import "swiper/css";
 import "swiper/css/pagination";
 import "swiper/css/effect-fade";
@@ -41,7 +42,6 @@ import slid1 from '../assets/images/about/slid1.webp';
 import { Grid, Modal, Box } from '@mui/material';
 import AboutusSwiperslide from '../components/AboutusSwiperslide';
 
-import '../assets/css/myfinalecss.css'
 
 const About = () => {
     const [activeTab, setActiveTab] = useState(1);
@@ -448,7 +448,7 @@ const About = () => {
                     </Swiper>
                 </div>
             </section>
-            {/* <AboutusSwiperslide /> */}
+            <AboutusSwiperslide />
 
             <section className="meet-founder-sec topgap100">
                 <div className="meetfounder-inner">
