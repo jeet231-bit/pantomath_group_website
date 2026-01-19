@@ -47,8 +47,8 @@ const Footer = () => {
                     </h4>
                     <ul className={openSection === "legal" ? "open" : ""}>
                         <li><a href="/terms-and-condition">Terms of Use</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Disclaimer</a></li>
+                        <li><a href="/privacy-policy">Privacy Policy</a></li>
+                        <li><a href="/disclaimer">Disclaimer</a></li>
                     </ul>
                 </div>
 

@@ -449,11 +449,6 @@
     background-image: url('../images/Gallery/gallarybanner.webp');
 }
 
-
-.mygallerypage-section {
-    padding: 60px 0;
-}
-
 /* Grid Layout */
 .mygallerypage-grid {
     display: grid;

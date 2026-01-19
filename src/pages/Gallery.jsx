@@ -104,7 +104,7 @@ const Gallery = () => {
         </div>
       </section>
 
-      <section className="mygallerypage-section">
+      <section className="mygallerypage-section bottomgap100 topgap100">
         <div className="cust-container">
           <div className="mygallerypage-grid">
             {currentItems.map((item) => (

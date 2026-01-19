@@ -13,6 +13,12 @@ import InvestmentBanking from "../pages/InvestmentBanking";
 import ConsumerTrade from "../pages/ConsumerTrade";
 import Termofuse from "../pages/Termofuse";
 import Pantonews from "../pages/Pantonews";
+import Privacypolicy from "../pages/Privacypolicy";
+import Disclaimer from "../pages/Disclaimer";
+import AssetManagement from "../pages/AssetManagement";
+import FintechAi from "../pages/FintechAi";
+import InstitutionalEquities from "../pages/InstitutionalEquitites";
+import StockBroking from "../pages/StockBroking";
 
 const AppRoutes = () => {
     return (
@@ -31,6 +37,12 @@ const AppRoutes = () => {
                 <Route path='/consumerTrade' element = {<ConsumerTrade/>} />
                 <Route path='/terms-and-condition' element = {<Termofuse/>} />
                 <Route path='/pantonews' element = {<Pantonews/>} />
+                <Route path='/privacy-policy' element = {<Privacypolicy/>} />
+                <Route path='/disclaimer' element = {<Disclaimer/>} />
+                <Route path='/asset-management' element = {<AssetManagement/>} />
+                <Route path='/fintech-ai' element = {<FintechAi/>} />
+                <Route path='/institutional-equities' element = {<InstitutionalEquities/>} />
+                <Route path='/stock-broking' element = {<StockBroking/>} />
             </Routes>
         </>
     );
