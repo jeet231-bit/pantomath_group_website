@@ -339,6 +339,12 @@
 }
 
 /* ================= MOBILE MENU ================= */
+.header.absolute  .navbar .hamburger>img{
+  filter: brightness(10) invert(1);
+}
+.header.absolute.not-home .navbar .hamburger>img{
+  filter: brightness(0) invert(0);
+}
 .mobile-menu {
   background: #fff;
   /* padding: 20px; */

@@ -58,11 +58,11 @@ const Footer = () => {
                         Business Verticals <span className="arrow">{openSection === "business" ? <img src={brandclrtopangle} /> : <img src={brandclrbotmangle} />}</span>
                     </h4>
                     <ul className={openSection === "business" ? "open" : ""}>
-                        <li><a href="#">Investment Banking</a></li>
-                        <li><a href="#">Asset Management</a></li>
-                        <li><a href="#">Stock Broking</a></li>
-                        <li><a href="#">Institutional Equities</a></li>
-                        <li><a href="#">Fintech & AI</a></li>
+                        <li><a href="/investment-banking">Investment Banking</a></li>
+                        <li><a href="/asset-management">Asset Management</a></li>
+                        <li><a href="/stock-broking">Stock Broking</a></li>
+                        <li><a href="/institutional-equities">Institutional Equities</a></li>
+                        <li><a href="/fintech-ai">Fintech & AI</a></li>
                     </ul>
                 </div>
 

@@ -85,7 +85,7 @@ const ConsumerTrade = () => {
             <section className="innerbannercontactus innerbanindustryconsumerandtrade first-section">
                 <div className="cust-container">
                     <div className="banniner-title">
-                        <h1>Industries</h1>
+                        <h1>Consumer & Trade</h1>
                         <ul className="breadcrumb">
                             <li className="breadcrumb-item">
                                 <a href="/">Home</a>

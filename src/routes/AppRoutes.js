@@ -34,7 +34,7 @@ const AppRoutes = () => {
                 <Route path="/about" element={<About />} />
                 <Route path='/leadership' element = {<Leadership/>} />
                 <Route path='/investment-banking' element = {<InvestmentBanking/>} />
-                <Route path='/consumerTrade' element = {<ConsumerTrade/>} />
+                <Route path='/consumertrade' element = {<ConsumerTrade/>} />
                 <Route path='/terms-and-condition' element = {<Termofuse/>} />
                 <Route path='/pantonews' element = {<Pantonews/>} />
                 <Route path='/privacy-policy' element = {<Privacypolicy/>} />

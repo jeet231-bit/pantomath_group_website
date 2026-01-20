@@ -115,7 +115,7 @@ const Header = () => {
                             <div className="dropdown">
                                 <div className="dropdown-inner">
                                     <a href="/industry" className="dropdownfstchld">Industries <img src={DiagArrowicn} alt="" /></a>
-                                    <a href="/consumerTrade">Consumer & Trade</a>
+                                    <a href="/consumertrade">Consumer & Trade</a>
                                     <a href="/industrial-manufacturing">Industrial & Manufacturing</a>
                                     <a href="/energy-material">Energy & Material</a>
                                     <a href="/healthcare">Healthcare</a>
@@ -148,7 +148,7 @@ const Header = () => {
                                 </span>
                             </div>
                             <div className={`mobile-submenu ${openMenu === "about" ? "show" : ""}`}>
-                                <a href="/who-we-are">Who We Are</a>
+                                <a href="/about">Who We Are</a>
                                 <a href="/leadership">Leadership</a>
                             </div>
                         </div>
@@ -162,7 +162,7 @@ const Header = () => {
                                 </span>
                             </div>
                             <div className={`mobile-submenu ${openMenu === "verticals" ? "show" : ""}`}>
-                                <a href="/" className="dropdownfstchld mobdropdownfirst">Business Verticals <img src={greyarrowicn} alt="" /></a>
+                                <a href="/businessverticals" className="dropdownfstchld mobdropdownfirst">Business Verticals <img src={greyarrowicn} alt="" /></a>
                                 <a href="/investment-banking">Investment Banking</a>
                                 <a href="/asset-management">Asset Management</a>
                                 <a href="/stock-broking">Stock Broking</a>
@@ -179,8 +179,8 @@ const Header = () => {
                                 </span>
                             </div>
                             <div className={`mobile-submenu ${openMenu === "industries" ? "show" : ""}`}>
-                                <a href="/" className="dropdownfstchld mobdropdownfirst">Industries <img src={greyarrowicn} alt="" /></a>
-                                <a href="/consumer-trade">Consumer & Trade</a>
+                                <a href="/industry" className="dropdownfstchld mobdropdownfirst">Industries <img src={greyarrowicn} alt="" /></a>
+                                <a href="/consumertrade">Consumer & Trade</a>
                                 <a href="/industrial-manufacturing">Industrial & Manufacturing</a>
                                 <a href="/energy-material">Energy & Material</a>
                                 <a href="/healthcare">Healthcare</a>
@@ -190,10 +190,10 @@ const Header = () => {
                         </div>
 
                         <div className="mobile-item-outer">
-                            <a className="mobile-item" href="/insights">Insights</a>
+                            <a className="mobile-item" href="/insight">Insights</a>
                         </div>
                         <div className="mobile-item-outer">
-                            <a className="mobile-item" href="/contact">Contact Us</a>
+                            <a className="mobile-item" href="/contactus">Contact Us</a>
                         </div>
 
                     </div>
