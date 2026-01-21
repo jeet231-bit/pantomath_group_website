@@ -259,6 +259,7 @@
     .homepagepowering-modal.show .modal {
         width: 90vw;
         padding: 20px 16px;
+        height: 60vh;
     }
 
     .homepagepowering-modal-right .modal-link {
