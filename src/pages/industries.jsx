@@ -1,7 +1,9 @@
 import React, { useState } from "react";
 import arowIcn from "../assets/images/about/anchorarw.png";
-import insi1 from "../assets/images/insight/insi1.webp";
-import firstsecimg from '../assets/images/industries/industlandfirs-sec-img.webp'
+// ❌ REMOVED: invalid & unused import
+// import insi1 from "../assets/images/insight/insi1.webp";
+
+import firstsecimg from "../assets/images/industries/industlandfirs-sec-img.webp";
 
 import keyinsi1 from "../assets/images/investbank/investit1.webp";
 import keyinsi2 from "../assets/images/investbank/investit2.webp";
@@ -13,6 +15,7 @@ import leftarrowpag from "../assets/images/industries/leftarrpagination.svg";
 import rightarrowpag from "../assets/images/industries/rightarrpagination.svg";
 
 import branddigonalarw from "../assets/images/investbank/rightdarkarw.svg";
+
 const ITEMS_PER_PAGE = 6;
 
 const data = [

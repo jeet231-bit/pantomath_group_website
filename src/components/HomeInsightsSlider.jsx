@@ -1,67 +1,32 @@
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
 
-import keyinsi1 from "../assets/images/home/keyinsi1.webp";
-import keyinsi2 from "../assets/images/home/keyinsi2.webp";
-import keyinsi3 from "../assets/images/home/keyinsi3.webp";
+import insights from "../pages/insights/insightsdata.json";
 
 import branddigonalarw from "../assets/images/home/branddigonalarw.svg";
 import brandleftarw from "../assets/images/home/brand-left-arw.svg";
 import brandrightarw from "../assets/images/home/brand-right-arw.svg";
 
-const data = [
-  {
-    image: keyinsi1,
-    date: "20 May 2023",
-    title: "Investment Banking",
-    description:
-      "Understanding the IPO Journey: A Complete Guide for Entrepreneurs",
-  },
-  {
-    image: keyinsi2,
-    date: "22 May 2023",
-    title: "Investment Banking",
-    description:
-      "AI and Technology Transformation in Investment Banking",
-  },
-  {
-    image: keyinsi3,
-    date: "26 May 2023",
-    title: "Investment Banking",
-    description:
-      "Valuation Methodologies in Investment Banking: From DCF to Comparable Analysis",
-  },
-  {
-    image: keyinsi1,
-    date: "20 May 2023",
-    title: "Investment Banking",
-    description:
-      "Understanding the IPO Journey: A Complete Guide for Entrepreneurs",
-  },
-  {
-    image: keyinsi2,
-    date: "22 May 2023",
-    title: "Investment Banking",
-    description:
-      "AI and Technology Transformation in Investment Banking",
-  },
-  {
-    image: keyinsi3,
-    date: "26 May 2023",
-    title: "Investment Banking",
-    description:
-      "Valuation Methodologies in Investment Banking: From DCF to Comparable Analysis",
-  },
-];
+export default function HomeInsightsSlider({
+  relatedData = null,
+  hideTitle = false,
+}) {
+  // ✅ use related insights if passed, else default to home insights
+  const data = Array.isArray(relatedData)
+    ? relatedData
+    : insights.articles.slice(0, 6);
 
-export default function HomeInsightsSlider() {
+  if (!data || data.length === 0) return null;
+
   return (
     <section className="insights-wrapper topgap100 bottomgap100">
       <div className="cust-container">
-        <h2 className="common-sec-title brandcolor">Key Insights</h2>
+        {!hideTitle && (
+          <h2 className="common-sec-title brandcolor">Key Insights</h2>
+        )}
 
         <Swiper
-          loop={true}
+          loop={data.length > 3}
           loopAdditionalSlides={2}
           modules={[Navigation, Pagination, Autoplay]}
           slidesPerView={3}
@@ -83,7 +48,7 @@ export default function HomeInsightsSlider() {
           }}
           breakpoints={{
             0: {
-              slidesPerView: 1.7,
+              slidesPerView: 1.2,
               spaceBetween: 16,
             },
             768: {
@@ -99,7 +64,6 @@ export default function HomeInsightsSlider() {
             const total = swiper.slides.length;
             const current = swiper.realIndex + 1;
             const progress = (current / total) * 100;
-
             const bar = document.querySelector(".swiper-progress span");
             if (bar) bar.style.width = `${progress}%`;
           }}
@@ -112,19 +76,22 @@ export default function HomeInsightsSlider() {
           className="insights-swiper"
         >
           {data.map((item, i) => (
-            <SwiperSlide key={i}>
+            <SwiperSlide key={item.url || i}>
               <article className="insight-card">
                 <div className="image-wrap">
-                  <img src={item.image} alt={item.title} />
+                  <img
+                    src={`/images/${item.featuredImage}.webp`}
+                    alt={item.name}
+                  />
                 </div>
 
                 <div className="card-content">
                   <span className="date">{item.date}</span>
-                  <h4 className="title">{item.title}</h4>
-                  <p className="description">{item.description}</p>
+                  <h4 className="title">{item.tag}</h4>
+                  <p className="description">{item.name}</p>
 
-                  <a href="#" className="learn-more">
-                    Learn More <img src={branddigonalarw} />
+                  <a href={item.url} className="learn-more">
+                    Learn More <img src={branddigonalarw} alt="" />
                   </a>
                 </div>
               </article>
@@ -133,18 +100,24 @@ export default function HomeInsightsSlider() {
         </Swiper>
 
         {/* Controls */}
-        <div className="swiper-controls">
-          <div className="swiper-fraction"></div>
+        {data.length > 3 && (
+          <div className="swiper-controls">
+            <div className="swiper-fraction"></div>
 
-          <div className="swiper-progress">
-            <span />
-          </div>
+            <div className="swiper-progress">
+              <span />
+            </div>
 
-          <div className="nav-buttons">
-            <button className="swiper-prev"><img src={brandleftarw} /></button>
-            <button className="swiper-next"><img src={brandrightarw} /></button>
+            <div className="nav-buttons">
+              <button className="swiper-prev">
+                <img src={brandleftarw} alt="Prev" />
+              </button>
+              <button className="swiper-next">
+                <img src={brandrightarw} alt="Next" />
+              </button>
+            </div>
           </div>
-        </div>
+        )}
       </div>
     </section>
   );

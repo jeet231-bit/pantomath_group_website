@@ -24,6 +24,7 @@ import trophy from '../assets/images/about/tab2.webp';
 import ifsic1 from '../assets/images/about/ifsic1.svg';
 import ifsic2 from '../assets/images/about/ifsic2.svg';
 import ifsic3 from '../assets/images/about/ifsic3.svg';
+import ifsic4 from '../assets/images/about/ifsic4.svg';
 import branddigonalarw from "../assets/images/home/branddigonalarw.svg";
 import whiteplybtn from "../assets/images/about/whiteplybtn.png";
 import icon2 from '../assets/images/about/xyz.svg';
@@ -49,6 +50,7 @@ const About = () => {
 
     const [open, setOpen] = useState(false)
     const [selectedLeader, setSelectedLeader] = useState(null)
+    const [hoveredFounder, setHoveredFounder] = useState(null)
 
     const handleOpen = (leader) => {
         setSelectedLeader(leader)
@@ -136,13 +138,13 @@ const About = () => {
 
                             <h2 className="common-sec-title mtb20">Who we are</h2>
 
-                            <p className="comon-desc">India’s most integrated & fastest growing mid-market financial services group, built for Bharat & Beyond.</p>
+                            <p className="comon-desc">India’s most integrated & fastest growing financial services group, built for Bharat & Beyond.</p>
 
-                            <p className="comon-desc">Pantomath Group is a diversified financial institution built on the conviction that capital, when deployed with insight and intent, can shape enduring institutions and catalyze meaningful economic progress. Founded by Mahavir Lunawat and Madhu Lunawat, the Group brings together institutional discipline with entrepreneurial drive.</p>
+                            <p className="comon-desc">Pantomath Group is a diversified financial institution built on the conviction that capital, when deployed with insight and intent, can shape enduring institutions and catalyze meaningful economic progress. Founded by <a href="/leadership" onMouseEnter={() => setHoveredFounder('mahavir')} onMouseLeave={() => setHoveredFounder(null)} style={{textDecoration: 'none', borderBottom: hoveredFounder === 'mahavir' ? '2px solid #8B307C' : 'none', transition: 'border-bottom 0.3s ease', color: 'inherit'}}>Mahavir Lunawat</a> and <a href="/leadership" onMouseEnter={() => setHoveredFounder('madhu')} onMouseLeave={() => setHoveredFounder(null)} style={{textDecoration: 'none', borderBottom: hoveredFounder === 'madhu' ? '2px solid #8B307C' : 'none', transition: 'border-bottom 0.3s ease', color: 'inherit'}}>Madhu Lunawat</a>, the Group brings together institutional discipline with entrepreneurial drive.</p>
 
-                            <p className="comon-desc">At Pantomath, we don’t just manage capital—we build enduring partnerships with entrepreneurs, HNIs, and family offices who are shaping the future. For us, your ambition is personal—and so is our commitment to help it thrive.</p>
+                            <p className="comon-desc">At Pantomath, we don’t just manage capital—we build enduring partnerships with entrepreneurs, HNIs, Family Offices and Individuals who are shaping the future. For us, your ambition is personal—and so is our commitment to help it thrive.</p>
 
-                            <a href="" className="hero-link comon-cta brandcolor mt-3 mt-md-5">
+                            <a href="/assets/files/Pantomath Group Corporate Profile.pdf" download className="hero-link comon-cta brandcolor mt-3 mt-md-5">
                                 <span>View Corporate Profile</span>
                                 <span className="arowbtnicn"><img src={branclrarow} /></span>
                             </a>
@@ -172,7 +174,7 @@ const About = () => {
                                 </div>
                                 <div className="threecol-desc">
                                     <h4>Group Ecosystem</h4>
-                                    <p>From Pantomath Capital Advisors to TWC AIF and ACMIIL, our group of entities work in synergy to serve businesses, investors, and institutions with precision, scale, and trust.</p>
+                                    <p>From Pantomath Capital Advisors to The Wealth Company AIF, The Wealh Company Mutual Fund and ACMIIL, our group works in synergy to serve businesses, investors, individuals and institutions with precision, scale, and trust.</p>
                                 </div>
                             </div>
                         </div>
@@ -228,6 +230,7 @@ const About = () => {
 
                             <div className="vision-card">
                                 <div className="vision-content">
+                                    <h3>Founder's Quote</h3>
                                     <p>“Backed by our deep-rooted local reach and global preface, we are a leading private network aiding progressive business families with customized in-organic strategic support on one hand, and assisting leading investors with curated unexplored opportunities on the other hand.”</p>
 
                                     <h2 className='specialhead'>– Mahavir Lunawat, Group Founder</h2>
@@ -370,7 +373,7 @@ const About = () => {
                                             <h4>Bharat Value Fund & IIOP</h4>
                                             <p>Alternate Investment Fund (AIF Cat II) empowering entrepreneurs and investors through curated private investment opportunities.</p>
                                         </div>
-                                        <a href="#" className="learn-more">
+                                        <a href="https://www.wealthcompany.in/bvf" className="learn-more">
                                             Learn More <img src={branddigonalarw} />
                                         </a>
                                     </div>
@@ -381,10 +384,24 @@ const About = () => {
                                             <img src={ifsic3} className='defapng' alt="" />
                                         </div>
                                         <div className="threecol-desc">
-                                            <h4>TWC Mutual Fund</h4>
+                                            <h4>The Wealth Company Mutual Fund</h4>
                                             <p>Reimagining mutual funds with a focus on Bharat—offering sectoral strategies, value-driven portfolios, and simplified investor access.</p>
                                         </div>
-                                        <a href="#" className="learn-more">
+                                        <a href="https://www.wealthcompanyamc.in/" className="learn-more">
+                                            Learn More <img src={branddigonalarw} />
+                                        </a>
+                                    </div>
+                                </div>
+                                <div className="newAboutbox">
+                                    <div className="three-col-item lightpink-bg">
+                                        <div className="threecol-itm-img">
+                                            <img src={ifsic4} className='defapng' alt="" />
+                                        </div>
+                                        <div className="threecol-desc">
+                                            <h4>ACMIIL</h4>
+                                            <p>India's trusted capital markets platform with over four decades of expertise in institutional equities, stock broking, research, and wealth solutions, delivering disciplined execution, deep market access, and long-term value for investors.</p>
+                                        </div>
+                                        <a href="https://acmiilpms.com/" className="learn-more">
                                             Learn More <img src={branddigonalarw} />
                                         </a>
                                     </div>

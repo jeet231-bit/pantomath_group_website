@@ -2,42 +2,48 @@ import React, { useState, useRef } from 'react'
 
 import "swiper/css";
 import "swiper/css/navigation";
-import icon from '../assets/images/about/Icon.png'
-import emptycart from '../assets/images/industries/EmptyCart.webp'
-import svg1 from '../assets/images/industries/settingwithdollar.svg'
-import svg2 from '../assets/images/industries/svg2.svg'
-import svg3 from '../assets/images/industries/svg3.svg'
-import svg4 from '../assets/images/industries/svg4.svg'
-// import buildding from '../assets/images/businessv/collagebuilding.png'
-import grow from '../assets/images/businessv/grow.png'
-import hand from '../assets/images/businessv/hand.png'
-import people from '../assets/images/businessv/people.png'
-import handshake from '../assets/images/businessv/handshake.png'
-import cycle from '../assets/images/businessv/cycle.png'
-import puzzle from '../assets/images/businessv/puzzle.png'
-import contact from '../assets/images/industries/bxs_contact.svg'
-import myicon1 from '../assets/images/industries/myicon1.svg'
-import myicon1hov from '../assets/images/industries/myicon1hov.svg'
-import myicon2 from '../assets/images/industries/myicon2.svg'
-import myicon2hov from '../assets/images/industries/myicon2hov.svg'
-import myicon3 from '../assets/images/industries/myicon3.svg'
-import myicon3hov from '../assets/images/industries/myicon3hov.svg'
-import myicon4 from '../assets/images/industries/myicon4.svg'
-import myicon4hov from '../assets/images/industries/myicon4hov.svg'
+
+import icon from '../../assets/images/about/Icon.png'
+import heroImg from '../../assets/images/industries/energymaterials-services-hero.webp'
+import svg1 from '../../assets/images/industries/settingwithdollar.svg'
+import svg2 from '../../assets/images/industries/svg2.svg'
+import svg3 from '../../assets/images/industries/svg3.svg'
+import svg4 from '../../assets/images/industries/svg4.svg'
+
+import grow from '../../assets/images/businessv/grow.png'
+import hand from '../../assets/images/businessv/hand.png'
+import people from '../../assets/images/businessv/people.png'
+import handshake from '../../assets/images/businessv/handshake.png'
+import cycle from '../../assets/images/businessv/cycle.png'
+import puzzle from '../../assets/images/businessv/puzzle.png'
+
+import contact from '../../assets/images/industries/bxs_contact.svg'
+
+import myicon1 from '../../assets/images/industries/myicon1.svg'
+import myicon1hov from '../../assets/images/industries/myicon1hov.svg'
+import myicon2 from '../../assets/images/industries/myicon2.svg'
+import myicon2hov from '../../assets/images/industries/myicon2hov.svg'
+import myicon3 from '../../assets/images/industries/myicon3.svg'
+import myicon3hov from '../../assets/images/industries/myicon3hov.svg'
+import myicon4 from '../../assets/images/industries/myicon4.svg'
+import myicon4hov from '../../assets/images/industries/myicon4hov.svg'
+
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay, EffectFade, Navigation } from "swiper/modules";
-import branclrarow from "../assets/images/home/branclrarow.svg";
-import swiiperleftarw from "../assets/images/home/swiiper-leftarw.svg";
-import swiperrightarw from "../assets/images/home/swiperrightarw.svg";
-import invimg1 from "../assets/images/home/invimg1.webp";
-import invimg2 from "../assets/images/home/invimg2.webp";
-import invimg3 from "../assets/images/home/invimg3.webp";
-import arowIcn from "../assets/images/home/brandclrdiagonalarw.svg";
-import servsl1 from "../assets/images/home/ibfic1.svg";
-import servsl2 from "../assets/images/home/ibfic2.svg";
-import investkeyhigh from '../assets/images/investbank/invest-key-highl.webp';
 
-const ConsumerTrade = () => {
+import branclrarow from "../../assets/images/home/branclrarow.svg";
+import swiiperleftarw from "../../assets/images/home/swiiper-leftarw.svg";
+import swiperrightarw from "../../assets/images/home/swiperrightarw.svg";
+import invimg1 from "../../assets/images/home/invimg1.webp";
+import invimg2 from "../../assets/images/home/invimg2.webp";
+import invimg3 from "../../assets/images/home/invimg3.webp";
+import arowIcn from "../../assets/images/home/brandclrdiagonalarw.svg";
+import servsl1 from "../../assets/images/home/ibfic1.svg";
+import servsl2 from "../../assets/images/home/ibfic2.svg";
+
+import investkeyhigh from '../../assets/images/investbank/invest-key-highl.webp';
+
+const EnergyMaterial = () => {
 
     const swiperRef = useRef(null);
     const [activeIndex, setActiveIndex] = useState(0);
@@ -82,10 +88,10 @@ const ConsumerTrade = () => {
 
     return (
         <>
-            <section className="innerbannercontactus innerbanindustryconsumerandtrade first-section">
+            <section className="innerbannercontactus innerbanindustryenergymaterials first-section">
                 <div className="cust-container">
                     <div className="banniner-title">
-                        <h1>Consumer & Trade</h1>
+                        <h1>Energy & Materials</h1>
                         <ul className="breadcrumb">
                             <li className="breadcrumb-item">
                                 <a href="/">Home</a>
@@ -93,7 +99,7 @@ const ConsumerTrade = () => {
                             <li className="breadcrumb-item">
                                 <a href="/industry">Industries</a>
                             </li>
-                            <li className="breadcrumb-item">Consumer & Trade</li>
+                            <li className="breadcrumb-item">Energy & Materials</li>
                         </ul>
                     </div>
                 </div>
@@ -105,18 +111,18 @@ const ConsumerTrade = () => {
                         <div className="left-col">
                             <div className="left-col-inner">
                                 <h2 className="common-sec-title">
-                                    Fueling Consumer Growth <br /> and Market Expansion
+                                    Powering Progress Through <br /> Resources & Resilience
                                 </h2>
-                                <p className="comon-desc">India’s consumption-led growth trajectory presents significant opportunities across FMCG, retail, e-commerce, and traditional distribution businesses. Pantomath has worked extensively with brands driving demand in Tier II–III markets, rural India, and urban consumer segments.</p>
+                                <p className="comon-desc">We support companies across traditional and emerging segments in the energy and materials value chain. From renewable energy to specialty chemicals, our transaction capabilities extend across fundraising, joint ventures, and asset restructuring.</p>
 
                                 <a href="" className="hero-link comon-cta brandcolor mt-3">
-                                    <span>Explore How We Support Consumer Businesses</span>
+                                    <span>Unlock Capital for Energy & Resources Growth</span>
                                     <span className="arowbtnicn"><img src={branclrarow} /></span>
                                 </a>
                             </div>
                         </div>
                         <div className="right-col">
-                            <img src={emptycart} alt="slide visual" />
+                            <img src={heroImg} alt="slide visual" />
                         </div>
                     </div>
                 </div>
@@ -140,7 +146,7 @@ const ConsumerTrade = () => {
                                     <img src={myicon1} className='defapng' alt="" />
                                 </div>
                                 <div className="threecol-desc">
-                                    <p>FMCG IPOs & private capital placements</p>
+                                    <p>Energy/Infrastructure Companies Enabled to Scale Beyond Regional Limitations</p>
                                 </div>
                             </div>
                         </div>
@@ -150,7 +156,7 @@ const ConsumerTrade = () => {
                                     <img src={myicon2} className='defapng' alt="" />
                                 </div>
                                 <div className="threecol-desc">
-                                    <p>Working capital structuring for distributors & aggregators</p>
+                                    <p>Ongoing Support Through Complex Commissioning and Operations Phases</p>
                                 </div>
                             </div>
                         </div>
@@ -160,7 +166,7 @@ const ConsumerTrade = () => {
                                     <img src={myicon3} className='defapng' alt="" />
                                 </div>
                                 <div className="threecol-desc">
-                                    <p>Deal-making for consumer electronics and retail platforms</p>
+                                    <p>Capital Access For Chemical Producers and EPC Contractors</p>
                                 </div>
                             </div>
                         </div>
@@ -170,7 +176,7 @@ const ConsumerTrade = () => {
                                     <img src={myicon4} className='defapng' alt="" />
                                 </div>
                                 <div className="threecol-desc">
-                                    <p>Growth equity for scalable D2C brands</p>
+                                    <p>Advisory For ESG-Aligned Energy Ventures</p>
                                 </div>
                             </div>
                         </div>
@@ -300,10 +306,10 @@ const ConsumerTrade = () => {
                                 <img src={grow} alt="" />
                                 <div>
                                     <h3 className="highlight-title">
-                                        110+ IPOs successfully executed
+                                        7+ Energy & Materials Companies
                                     </h3>
                                     <p className="highlight-desc">
-                                        Initial Public Offerings (IPOs)
+                                        Active Institutional Research Coverage
                                     </p>
                                 </div>
                             </div>
@@ -312,10 +318,10 @@ const ConsumerTrade = () => {
                                 <img src={hand} alt="" />
                                 <div>
                                     <h3 className="highlight-title">
-                                        Private Capital Advisory
+                                        5+ Ongoing/Pipeline Transactions
                                     </h3>
                                     <p className="highlight-desc">
-                                        PE & VC Transactions
+                                        Robust Energy Transition Pipeline
                                     </p>
                                 </div>
                             </div>
@@ -323,10 +329,10 @@ const ConsumerTrade = () => {
                                 <img src={people} alt="" />
                                 <div>
                                     <h3 className="highlight-title">
-                                        Buy-Sell Transactions
+                                        Pre-IPO Investment
                                     </h3>
                                     <p className="highlight-desc">
-                                        Mergers & Acquisitions
+                                        In Advanced Materials 
                                     </p>
                                 </div>
                             </div>
@@ -335,10 +341,10 @@ const ConsumerTrade = () => {
                                 <img src={handshake} alt="" />
                                 <div>
                                     <h3 className="highlight-title">
-                                        Public Market Structuring
+                                        ₹150 Cr Deployed
                                     </h3>
                                     <p className="highlight-desc">
-                                        Pre-IPO Readiness
+                                        Materials Sector Growth
                                     </p>
                                 </div>
                             </div>
@@ -347,10 +353,10 @@ const ConsumerTrade = () => {
                                 <img src={cycle} alt="" />
                                 <div>
                                     <h3 className="highlight-title">
-                                        Institutional Research Analysis
+                                        Positioned As Gateway to Growth
                                     </h3>
                                     <p className="highlight-desc">
-                                        Research & Due Diligence
+                                        Energy/Infrastructure Companies Enabled to Scale Beyond Regional Limitations
                                     </p>
                                 </div>
                             </div>
@@ -359,10 +365,10 @@ const ConsumerTrade = () => {
                                 <img src={puzzle} alt="" />
                                 <div>
                                     <h3 className="highlight-title">
-                                        SEBI Category I
+                                        High Profile & Value Clients
                                     </h3>
                                     <p className="highlight-desc">
-                                        Post-Deal Execution
+                                        Direct Expertise in India's Largest Energy Conglomerate
                                     </p>
                                 </div>
                             </div>
@@ -380,7 +386,7 @@ const ConsumerTrade = () => {
                             <div className="vision-card">
                                 <div className="vision-content">
                                     <h3>Connect with Us</h3>
-                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.</p>
+                                    <p>We're here to support your investment, advisory, technology, and partnership needs. Reach out to us for inquiries, collaborations or to join our network.</p>
                                     <a href="/contactus" className="hero-link comon-cta brandcolor mt-3">
                                         <span>Get in Touch</span>
                                         <span className="arowbtnicn"><img src={branclrarow} /></span>
@@ -400,4 +406,4 @@ const ConsumerTrade = () => {
         </>
     )
 }
-export default ConsumerTrade
+export default EnergyMaterial

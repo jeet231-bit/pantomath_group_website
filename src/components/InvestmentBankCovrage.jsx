@@ -34,23 +34,23 @@ const data = [
   {
     image: keyinsi1,
     date: "20 May 2023",
-    categ:"Powering Resource-Driven Growth",
-    title: "Consumer & Trade",
-    description:"FMCG, retail, D2C, and distribution strategy across Tier II–III and urban markets, with a focus on capital structuring and private equity.",
+    categ:"Advancing Health & Access",
+    title: "Healthcare",
+    description:"Diagnostics, pharma, and healthtech firms partner with us for IPOs, PE deals, equipment financing, and capital advisory.",
   },
   {
     image: keyinsi2,
     date: "22 May 2023",
-    categ:"Scaling Core Industries",
-    title: "Industrial & Manufacturing",
-    description:"Supporting engineering, electronics, and component manufacturers with IPOs, capex financing, and M&A in PLI-linked sectors.",
+    categ:"Backing Digital Disruptors",
+    title: "Digital & Technology",
+    description:"Capital raising and growth strategy for SaaS, fintech, enterprise AI, and marketplace platforms from early to IPO stages.",
   },
   {
     image: keyinsi3,
     date: "26 May 2023",
-    categ:"Powering Resource-Driven Growth",
-    title: "Energy & Materials",
-    description:"Renewables, chemicals, mining, and steel players benefit from our fundraising, joint ventures, and asset restructuring support.",
+    categ:"Scaling Service-led Models",
+    title: "Business Services",
+    description:"IPO and M&A advisory for logistics, HR, education, outsourcing, and tech-enabled business service platforms.",
   },
  
 ];

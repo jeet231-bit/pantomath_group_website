@@ -8,7 +8,7 @@ const blocks = [
     id: 0,
     title: "Our Group Company",
     desc: "Learn more about our group portfolio",
-    linkurl:'',
+    linkurl:'http://localhost:3000/about',
     linktitle:'Learn More',
   },
   {
@@ -22,7 +22,7 @@ const blocks = [
     id: 2,
     title: "Pantopath Gallery",
     desc: "Our past events",
-    linkurl:'',
+    linkurl:'http://localhost:3000/gallery',
     linktitle:'View Events',
   },
 ];

@@ -2,21 +2,21 @@ import React from 'react'
 import { useState, useRef } from "react";
 import "swiper/css";
 import "swiper/css/navigation";
-import imgstruct from '../assets/images/investbank/investstruct.webp';
-import branclrarow from "../assets/images/home/branclrarow.svg";
-import investkeyhigh from '../assets/images/investbank/invest-key-highl.webp';
-import grow from '../assets/images/investbank/grow.svg';
-import hand from '../assets/images/investbank/capital.svg';
-import people from '../assets/images/investbank/buysell.svg';
-import handshake from '../assets/images/investbank/pmstructre.svg';
-import cycle from '../assets/images/investbank/reaserchanly.svg';
-import puzzle from '../assets/images/investbank/sebi.svg';
+import imgstruct from '../../assets/images/investbank/investstruct.webp';
+import branclrarow from "../../assets/images/home/branclrarow.svg";
+import investkeyhigh from '../../assets/images/investbank/invest-key-highl.webp';
+import grow from '../../assets/images/investbank/grow.svg';
+import hand from '../../assets/images/investbank/capital.svg';
+import people from '../../assets/images/investbank/buysell.svg';
+import handshake from '../../assets/images/investbank/pmstructre.svg';
+import cycle from '../../assets/images/investbank/reaserchanly.svg';
+import puzzle from '../../assets/images/investbank/sebi.svg';
 
-import pantologo from '../assets/images/investbank/pantologo.svg';
-import pantologowhite from '../assets/images/investbank/panotwhite.svg';
-import equilogo from '../assets/images/investbank/equigini.svg';
-import equigiwhite from '../assets/images/investbank/equigiwhite.svg';
-import InvestmentBankCovrage from '../components/InvestmentBankCovrage';
+import pantologo from '../../assets/images/investbank/pantologo.svg';
+import pantologowhite from '../../assets/images/investbank/panotwhite.svg';
+import equilogo from '../../assets/images/investbank/equigini.svg';
+import equigiwhite from '../../assets/images/investbank/equigiwhite.svg';
+import InvestmentBankCovrage from '../../components/InvestmentBankCovrage';
 
 const InvestmentBanking = () => {
     const [activeTab, setActiveTab] = useState(1);
@@ -166,21 +166,7 @@ const InvestmentBanking = () => {
                             </div>
                             <a href="#" className="capital-link">Visit Website</a>
                         </div>
-                        <div className="capital-card" onMouseEnter={() => setHovered2(true)}
-                                    onMouseLeave={() => setHovered2(false)} >
-                            <div className="capital-card-img">
-                                <img src={hovered2 ? equigiwhite : equilogo} alt="icon"/>
-                            </div>
-
-                            <div className="capital-card-desc">
-                                <h3>Private Markets Platform</h3>
-
-                                <p>EquiGini is a digital-first investment banking interface, curating high-quality deal flow and enabling faster execution through real-time intelligence.</p>
-
-                            </div>
-
-                            <a href="#" className="capital-link">Explore Equigini</a>
-                        </div>
+                        
                     </div>
                 </div>
             </section>

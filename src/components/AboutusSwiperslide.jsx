@@ -7,7 +7,11 @@ import "swiper/css/pagination";
 
 import keyinsi1 from "../assets/images/about/slid1.webp";
 import keyinsi2 from "../assets/images/about/slid2.webp";
-import keyinsi3 from "../assets/images/about/slid1.webp";
+import keyinsi3 from "../assets/images/about/slid3.webp";
+import keyinsi4 from "../assets/images/about/slid4.webp";
+import keyinsi5 from "../assets/images/about/slid5.webp";
+import keyinsi6 from "../assets/images/about/slid6.webp";
+
 
 import branddigonalarw from "../assets/images/investbank/rightdarkarw.svg";
 import brandleftarw from "../assets/images/home/brand-left-arw.svg";
@@ -21,28 +25,28 @@ const data = [
   },
   {
     image: keyinsi2,
-    title: "5,000+ Corporate Connect",
-    description: "One of the largest private networks—we provide curated strategic fits to investors and business owners. Within a short span, we have cultivated direct relationships with CXOs of 5000+ Indian businesses, owing to our unparalleled on-ground efforts.",
+    title: "Fastest Growing Fund House",
+    description: "Our global presence enables us to bring best-in-class international experience with innovative solutions. We provide strategic advice and serve corporate finance and M&A needs holistically.",
   },
   {
     image: keyinsi3,
-    title: "5,000+ Corporate Connect",
-    description: "One of the largest private networks—we provide curated strategic fits to investors and business owners. Within a short span, we have cultivated direct relationships with CXOs of 5000+ Indian businesses, owing to our unparalleled on-ground efforts.",
+    title: "Leading Financial Services House",
+    description: "We advise growth-oriented enterprises and investors through bespoke, insight-led strategies and disciplined execution, delivering superior outcomes across capital markets and strategic transactions.",
   },
   {
-    image: keyinsi1,
-    title: "5,000+ Corporate Connect",
-    description: "One of the largest private networks—we provide curated strategic fits to investors and business owners. Within a short span, we have cultivated direct relationships with CXOs of 5000+ Indian businesses, owing to our unparalleled on-ground efforts.",
+    image: keyinsi4,
+    title: "Pan-India Geographic Reach",
+    description: "A 114‑city, 20‑state physical and franchised network, supported by a 400+‑member HQ, ensures unmatched mid‑market access and seamless capital‑market execution.",
   },
   {
-    image: keyinsi2,
-    title: "5,000+ Corporate Connect",
-    description: "One of the largest private networks—we provide curated strategic fits to investors and business owners. Within a short span, we have cultivated direct relationships with CXOs of 5000+ Indian businesses, owing to our unparalleled on-ground efforts.",
+    image: keyinsi5,
+    title: "AI-Powered Technology & Deal Intelligence",
+    description: "Five proprietary AI platforms—including LeadZen.ai, Analystt, and EquiGini—automate prospecting, analytics, and deal discovery, delivering decision‑ready intelligence and lowering transaction costs.",
   },
   {
-    image: keyinsi3,
-    title: "5,000+ Corporate Connect",
-    description: "One of the largest private networks—we provide curated strategic fits to investors and business owners. Within a short span, we have cultivated direct relationships with CXOs of 5000+ Indian businesses, owing to our unparalleled on-ground efforts.",
+    image: keyinsi6,
+    title: "Proven Execution & Market Leadership",
+    description: "Proven capital‑markets leadership backed by eminent independent directors, world‑class governance, and strong financials—48.8% PAT profitability and 93% revenue CAGR reflecting sustainable, disciplined growth.",
   },
 
 ];

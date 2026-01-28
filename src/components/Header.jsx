@@ -9,7 +9,6 @@ import greyarrowicn from "../assets/images/diagonalarw.svg";
 import hamburger from "../assets/images/hamburgericn.svg";
 import hamburgerclose from "../assets/images/hamburgerclose.svg";
 
-
 const Header = () => {
     const [mobileOpen, setMobileOpen] = useState(false);
     const [openMenu, setOpenMenu] = useState(null);
@@ -18,7 +17,6 @@ const Header = () => {
     const headerRef = useRef(null);
     const { pathname } = useLocation();
     const isNotHome = pathname !== "/";
-
 
     useEffect(() => {
         if (!headerRef.current) return;
@@ -30,10 +28,7 @@ const Header = () => {
 
         const updateHeaderHeight = () => {
             const height = headerRef.current.offsetHeight;
-            document.documentElement.style.setProperty(
-                "--header-height",
-                `${height}px`
-            );
+            document.documentElement.style.setProperty("--header-height", `${height}px`);
         };
 
         updateHeaderHeight();
@@ -47,11 +42,7 @@ const Header = () => {
 
     useEffect(() => {
         const handleScroll = () => {
-            if (window.scrollY > 0) {
-                setIsFixed(true);
-            } else {
-                setIsFixed(false);
-            }
+            setIsFixed(window.scrollY > 0);
         };
 
         window.addEventListener("scroll", handleScroll);
@@ -63,16 +54,14 @@ const Header = () => {
     };
 
     return (
-        <header ref={headerRef} className={`header ${isFixed ? "fixed" : "absolute"} ${mobileOpen ? "open" : ""} ${isNotHome ? "not-home" : ""} `}>
+        <header
+            ref={headerRef}
+            className={`header ${isFixed ? "fixed" : "absolute"} ${mobileOpen ? "open" : ""} ${isNotHome ? "not-home" : ""}`}
+        >
             <div className="cust-container">
                 <div className="navbar">
 
                     {/* LOGO */}
-                    {/* <div className="head-logo">
-                    <a href="/">
-                        <img src={Headlogo} alt="Logo" />
-                    </a>
-                </div> */}
                     <div className="head-logo">
                         <a href="/">
                             <img src={Headlogo} alt="Logo" className="logo-default" />
@@ -80,7 +69,7 @@ const Header = () => {
                         </a>
                     </div>
 
-                    {/* ---------------- DESKTOP MENU ---------------- */}
+                    {/* DESKTOP MENU */}
                     <nav className="nav-links desktop-only">
 
                         {/* ABOUT US */}
@@ -99,12 +88,14 @@ const Header = () => {
                             Business Verticals <span className="arrow"><img src={bottomangle} alt="" /></span>
                             <div className="dropdown">
                                 <div className="dropdown-inner">
-                                    <a href="/businessverticals" className="dropdownfstchld">Business Verticals <img src={DiagArrowicn} alt="" /></a>
-                                    <a href="/investment-banking">Investment Banking</a>
-                                    <a href="/asset-management">Asset Management</a>
-                                    <a href="/stock-broking">Stock Broking</a>
-                                    <a href="/institutional-equities">Institutional Equities</a>
-                                    <a href="/fintech-ai">Fintech & AI</a>
+                                    <a href="/businessverticals" className="dropdownfstchld">
+                                        Business Verticals <img src={DiagArrowicn} alt="" />
+                                    </a>
+                                    <a href="/business-verticals/investment-banking">Investment Banking</a>
+                                    <a href="/business-verticals/asset-management">Asset Management</a>
+                                    <a href="/business-verticals/stock-broking">Stock Broking</a>
+                                    <a href="/business-verticals/institutional-equities">Institutional Equities</a>
+                                    <a href="/business-verticals/fintech-ai">Fintech & AI</a>
                                 </div>
                             </div>
                         </div>
@@ -114,13 +105,15 @@ const Header = () => {
                             Industries <span className="arrow"><img src={bottomangle} alt="" /></span>
                             <div className="dropdown">
                                 <div className="dropdown-inner">
-                                    <a href="/industry" className="dropdownfstchld">Industries <img src={DiagArrowicn} alt="" /></a>
-                                    <a href="/consumertrade">Consumer & Trade</a>
-                                    <a href="/industrial-manufacturing">Industrial & Manufacturing</a>
-                                    <a href="/energy-material">Energy & Material</a>
-                                    <a href="/healthcare">Healthcare</a>
-                                    <a href="/digital-technology">Digital & Technology</a>
-                                    <a href="/business-services">Business Services</a>
+                                    <a href="/industry" className="dropdownfstchld">
+                                        Industries <img src={DiagArrowicn} alt="" />
+                                    </a>
+                                    <a href="/industries/consumer-trade">Consumer & Trade</a>
+                                    <a href="/industries/industrial-manufacturing">Industrial & Manufacturing</a>
+                                    <a href="/industries/energy-material">Energy & Material</a>
+                                    <a href="/industries/healthcare">Healthcare</a>
+                                    <a href="/industries/digital-technology">Digital & Technology</a>
+                                    <a href="/industries/business-services">Business Services</a>
                                 </div>
                             </div>
                         </div>
@@ -129,13 +122,13 @@ const Header = () => {
                         <a className="nav-item headerBtn" href="/contactus">Contact Us</a>
                     </nav>
 
-                    {/* ---------------- MOBILE TOGGLE ---------------- */}
+                    {/* MOBILE TOGGLE */}
                     <div className="hamburger" onClick={() => setMobileOpen(!mobileOpen)}>
-                        {mobileOpen ? <img src={hamburgerclose}/> : <img src={hamburger}/>}
+                        {mobileOpen ? <img src={hamburgerclose} /> : <img src={hamburger} />}
                     </div>
                 </div>
 
-                {/* ---------------- MOBILE MENU ---------------- */}
+                {/* MOBILE MENU */}
                 {mobileOpen && (
                     <div className="mobile-menu">
 
@@ -162,14 +155,17 @@ const Header = () => {
                                 </span>
                             </div>
                             <div className={`mobile-submenu ${openMenu === "verticals" ? "show" : ""}`}>
-                                <a href="/businessverticals" className="dropdownfstchld mobdropdownfirst">Business Verticals <img src={greyarrowicn} alt="" /></a>
-                                <a href="/investment-banking">Investment Banking</a>
-                                <a href="/asset-management">Asset Management</a>
-                                <a href="/stock-broking">Stock Broking</a>
-                                <a href="/institutional-equities">Institutional Equities</a>
-                                <a href="/fintech-ai">Fintech & AI</a>
+                                <a href="/businessverticals" className="dropdownfstchld mobdropdownfirst">
+                                    Business Verticals <img src={greyarrowicn} alt="" />
+                                </a>
+                                <a href="/business-verticals/investment-banking">Investment Banking</a>
+                                <a href="/business-verticals/asset-management">Asset Management</a>
+                                <a href="/business-verticals/stock-broking">Stock Broking</a>
+                                <a href="/business-verticals/institutional-equities">Institutional Equities</a>
+                                <a href="/business-verticals/fintech-ai">Fintech & AI</a>
                             </div>
                         </div>
+
                         {/* INDUSTRIES */}
                         <div className="mobile-item-outer">
                             <div className="mobile-item" onClick={() => toggleSubMenu("industries")}>
@@ -179,13 +175,15 @@ const Header = () => {
                                 </span>
                             </div>
                             <div className={`mobile-submenu ${openMenu === "industries" ? "show" : ""}`}>
-                                <a href="/industry" className="dropdownfstchld mobdropdownfirst">Industries <img src={greyarrowicn} alt="" /></a>
-                                <a href="/consumertrade">Consumer & Trade</a>
-                                <a href="/industrial-manufacturing">Industrial & Manufacturing</a>
-                                <a href="/energy-material">Energy & Material</a>
-                                <a href="/healthcare">Healthcare</a>
-                                <a href="/digital-technology">Digital & Technology</a>
-                                <a href="/business-services">Business Services</a>
+                                <a href="/industry" className="dropdownfstchld mobdropdownfirst">
+                                    Industries <img src={greyarrowicn} alt="" />
+                                </a>
+                                <a href="/industries/consumer-trade">Consumer & Trade</a>
+                                <a href="/industries/industrial-manufacturing">Industrial & Manufacturing</a>
+                                <a href="/industries/energy-material">Energy & Material</a>
+                                <a href="/industries/healthcare">Healthcare</a>
+                                <a href="/industries/digital-technology">Digital & Technology</a>
+                                <a href="/industries/business-services">Business Services</a>
                             </div>
                         </div>
 

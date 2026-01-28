@@ -195,7 +195,7 @@ const Businessverticals = () => {
               <h2 className="common-sec-title text-white mb-3">Market-Leading Founders</h2>
 
               <p className="comon-desc text-white">Leadership rooted in capital markets expertise and disciplined, long-term thinking.</p>
-              <p className="comon-desc text-white">Pantomath is led by a leadership team that blends regulatory foresight, institutional rigor, and entrepreneurial depth. Co-founder Mahavir Lunawat is a widely respected capital markets leader, serving as Chairman of the Association of Investment Bankers of India (AIBI) and contributing to national policy committees under SEBI, IFSCA, and leading stock exchanges. Co-founder Madhu Lunawat, Founder of The Wealth Company, brings strong financial and strategic leadership from her experience at Infosys, ASREC, and as CFO of Edelweiss ARC.</p>
+              <p className="comon-desc text-white">Pantomath is led by a leadership team that blends regulatory foresight, institutional rigor, and entrepreneurial depth. Co-founder & CMD Mahavir Lunawat is a widely respected capital markets leader, serving as Chairman of the Association of Investment Bankers of India (AIBI) and contributing to national policy committees under SEBI, IFSCA, and leading stock exchanges. Co-founder Madhu Lunawat, Founder of The Wealth Company, brings strong financial and strategic leadership from her experience at Infosys, ASREC, and as CFO of Edelweiss ARC.</p>
             </div>
 
             <div className="csr-images">

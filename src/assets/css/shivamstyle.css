@@ -416,6 +416,27 @@
     background-image: url('../images/industries/consumertradebanner.webp');
 }
 
+.innerbannercontactus.innerbanindustrydigitaltechnology {
+    background-image: url('../images/industries/digitaltechnologybanner.webp');
+}
+
+.innerbannercontactus.innerbanindustrybusinessservices {
+    background-image: url('../images/industries/businessservicesbanner.webp');
+}
+
+.innerbannercontactus.innerbanindustryhealthcare {
+    background-image: url('../images/industries/healthcarebanner.webp');
+}
+
+.innerbannercontactus.innerbanindustryenergymaterials {
+    background-image: url('../images/industries/energymaterialsbanner.webp');
+}
+
+.innerbannercontactus.innerbanindustryindustrialmanufacturing {
+    background-image: url('../images/industries/industrialmanufacturingbanner.webp');
+}
+
+
 .consumerTradeonlyheadingwithanchortag {
     display: flex;
     justify-content: space-between;

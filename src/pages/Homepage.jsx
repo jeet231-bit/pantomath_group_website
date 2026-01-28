@@ -41,8 +41,7 @@ import logo5 from "../assets/images/home/sicn5.svg";
 import logo6 from "../assets/images/home/sicn6.svg";
 
 import "../assets/css/Homepage.css";
-
-
+import primaryPulsePdf from "../assets/files/Primary-Pulse-2025.pdf";
 
 const Homepage = () => {
   const hasAnimatedRef = useRef(false);
@@ -58,7 +57,6 @@ const Homepage = () => {
 
   const Counter = ({ value, suffix, hasAnimatedRefC }) => {
     const [count, setCount] = useState(hasAnimatedRef.current ? value : 0);
-    
 
     useEffect(() => {
       if (hasAnimatedRef.current) return;
@@ -160,66 +158,17 @@ const Homepage = () => {
     },
     {
       title: "Alternate Investments & Mutual Funds",
-      desc: "Managing SEBI-registered AIFs and MF Schemes that identify high-potential businesses and provide capital for long-term value creation.",
+      desc: "Building diversified investment portfolios across public and private markets that combine disciplined fund management, active risk oversight, and long-term capital appreciation strategies.",
       image: cap2,
     },
     {
       title: "Stock Broking Services",
-      desc: "Managing SEBI-registered AIFs and MF Schemes that identify high-potential businesses and provide capital for long-term value creation.",
+      desc: "Providing institutional-grade stock broking solutions that enable efficient market access and execute trades for optimized portfolio performance.",
       image: cap3,
     },
   ];
 
-  const companies = [
-    {
-      logo: Frame1,
-      title: "Pantomath Capital",
-      desc: [
-        "India’s largest independent investment bank for emerging enterprises.",
-        "Executed IPO, ECM transactions across sectors.",
-        "Strong deal pipeline with global and domestic investors.",
-        "Specialises in IPOs, M&A, QIP, Private Equity transactions.",
-        "Strong research and compliance-driven process infrastructure.",
-      ],
-      link: "Read More Our Investment Banking Vertical →",
-    },
-    {
-      logo: Frame2,
-      title: "The Wealth Company AIF",
-      desc: [
-        "SEBI-registered Category I AIF.",
-        "Curates sector-specific and thematic private investments.",
-        "Successfully managing 10,000 Cr+ AUM through 4 seperate funds",
-        "Focus on mid-market growth capital by hand-picking value-creation opportunities.",
-        "Driven by fundamental research, governance and exit visibility.",
-      ],
-      link: "Read More about Wealth Company →",
-    },
-    {
-      logo: Frame3,
-      title: "The Wealth Company MF",
-      desc: [
-        "Incorporated to drive retail & HNI participation in public markets.",
-        "SEBI application for mutual fund AMC Approved",
-        "Launching Multiple MF schemes in 2025 for retail MF Investors",
-        "AI-enabled portfolio construction & risk management.",
-        "Plans to introduce India’s first thematic, rules-based MF schemes with active management",
-      ],
-      link: "Read More about TWC AMC →",
-    },
-    {
-      logo: Frame4,
-      title: "ACMIL",
-      desc: [
-        "SEBI-registered stockbroker & DP with 40+ years of legacy.",
-        "Retail and institutional brokerage services.",
-        "Led by Asit C. Mehta and Deena Mehta, visionary industry stalwarts",
-        "Digital-first experience across equities, derivatives, commodities.",
-        "Subsidiary of Pantomath Group.",
-      ],
-      link: "Read More about our Broking Vertical →",
-    },
-  ];
+
 
   const swiperRef = useRef(null);
   const [activeIndex, setActiveIndex] = useState(0);
@@ -237,7 +186,7 @@ const Homepage = () => {
       cardimg: invimg2,
       category: "Capital Markets Advisory",
       title: "Investment Banking",
-      desc: "Structuring capital and scaling growth through IPOs, M&A, and private market expertise for mid-market leaders.",
+      desc: "Advising on capital structuring and growth execution through IPOs, M&A, and private market expertise for scaling enterprises.",
     },
     {
       icon: servsl1,
@@ -273,8 +222,12 @@ const Homepage = () => {
             {stats.map((item, index) => (
               <div className="impact-card" key={index}>
                 <img className="impact-icon" src={item.icon} />
-                <Counter key={item.id} value={item.value} suffix={item.suffix} 
-                hasAnimatedRefC={hasAnimatedRef}/>
+                <Counter
+                  key={item.id}
+                  value={item.value}
+                  suffix={item.suffix}
+                  hasAnimatedRefC={hasAnimatedRef}
+                />
                 <p className="impact-label">{item.label}</p>
               </div>
             ))}
@@ -284,8 +237,6 @@ const Homepage = () => {
 
       <PoweringGrowthSection />
 
-
-
       {/* Services We Provide section new */}
       <section className="service-slider-sec topgap100">
         <div className="ibf-wrapper">
@@ -294,11 +245,15 @@ const Homepage = () => {
               <div className="ibf-head">
                 <p className="pinktitle">Services We Provide</p>
                 <div className="commcon-head">
-                  <h3 className="common-sec-title">Investment Banking & Financial Services</h3>
+                  <h3 className="common-sec-title">
+                    Investment Banking & Financial Services
+                  </h3>
                 </div>
                 <a href="" className="hero-link comon-cta brandcolor">
                   <span>Learn More</span>
-                  <span className="arowbtnicn"><img src={branclrarow} /></span>
+                  <span className="arowbtnicn">
+                    <img src={branclrarow} />
+                  </span>
                 </a>
 
                 <div className="custom-pagination desktop-visible">
@@ -309,30 +264,17 @@ const Homepage = () => {
                     <img src={swiiperleftarw} />
                   </button>
 
-                  {/* <div className="dots">
-                    {ServiceData.map((_, idx) => (
-                      <span
-                        key={idx}
-                        className={`dot ${activeIndex === idx ? "active" : ""}`}
-                        onClick={() => swiperRef.current.slideToLoop(idx)}
-                      />
-                    ))}
-                  </div> */}
-
                   <button
                     className="nav-btn next"
                     onClick={() => swiperRef.current.slideNext()}
                   >
-                    {" "}
                     <img src={swiperrightarw} />{" "}
                   </button>
                 </div>
               </div>
-
             </div>
 
             <div className="ibf-right">
-
               {/* SLIDER */}
               <div className="slider-wrapper">
                 <Swiper
@@ -360,11 +302,14 @@ const Homepage = () => {
                         <div className="ibf-card-image">
                           <img src={item.cardimg} />
                           <div className="ibfcard-icn">
-                            <img src={item.icon} className="card-icon" alt="" />
+                            <img
+                              src={item.icon}
+                              className="card-icon"
+                              alt=""
+                            />
                           </div>
                         </div>
                         <div className="ibf-card-desc">
-                          {/* <span className="card-category">{item.category}</span> */}
                           <h3 className="card-title">{item.title}</h3>
                           <p className="card-desc">{item.desc}</p>
                           <a className="learn-more mt-0" href="#">
@@ -390,12 +335,12 @@ const Homepage = () => {
               className="nav-btn next"
               onClick={() => swiperRef.current.slideNext()}
             >
-              {" "}
               <img src={swiperrightarw} />{" "}
             </button>
           </div>
         </div>
       </section>
+
       {/* Investment Banking section new */}
       <section className="investment-outlook">
         <div className="io-container">
@@ -409,26 +354,32 @@ const Homepage = () => {
             <span className="io-tag">Investment Banking</span>
 
             <h2 className="common-sec-title">
-              Investment Banking Outlook <br />
-              2025-2026: Trends Shaping <br />
-              India's Capital Markets
+              Primary Pulse 2025: <br />
+              Exhaustive and Insightful Report on <br />
+              the IPO Market
             </h2>
 
             <p className="comon-desc">
-              A comprehensive outlook on India's investment banking and capital
-              markets landscape for 2025-2026, covering M&A trends, IPO
-              pipelines, regulatory developments, sector opportunities, and
-              strategic imperatives for enterprises.
+              A comprehensive outlook on India’s investment banking and capital
+              markets landscape for 2025–26, covering IPO pipelines, M&A
+              trends, regulatory developments, sector opportunities, and
+              strategic priorities for enterprises.
             </p>
 
-            <a href="" className="hero-link comon-cta brandcolor">
+            <a
+              href={primaryPulsePdf}
+              className="hero-link comon-cta brandcolor"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <span>Learn More</span>
-              <span className="arowbtnicn"><img src={branclrarow} /></span>
+              <span className="arowbtnicn">
+                <img src={branclrarow} alt="arrow" />
+              </span>
             </a>
           </div>
         </div>
       </section>
-
 
       {/* Capital. Advisory. section new */}
       <section className="financial-section topgap100">
@@ -437,8 +388,7 @@ const Homepage = () => {
             Capital. Advisory. Asset Management. Integrated Financial Services
           </h2>
           <p className="comon-desc">
-            From merchant banking to fund management, We deliver value across
-            the full spectrum of financial services.
+            Spanning merchant banking to fund management, we provide end-to-end financial services across the capital markets ecosystem.
           </p>
 
           <div className="financial-cards">
@@ -446,7 +396,9 @@ const Homepage = () => {
               <div className="financial-card" key={index}>
                 <img src={item.image} alt={item.title} />
                 <div className="card-overlay">
-                  <a href="#" className="card-arrow"><img src={branddigonalarw} /></a>
+                  <a href="#" className="card-arrow">
+                    <img src={branddigonalarw} />
+                  </a>
                   <h3>{item.title}</h3>
                   {item.desc && <p>{item.desc}</p>}
                 </div>
@@ -456,6 +408,7 @@ const Homepage = () => {
         </div>
       </section>
 
+      
       <HomePageHOverVideoSec />
       <HomeInsightsSlider />
     </>

@@ -1364,11 +1364,41 @@
 /* ========Start Contactus page ================*/
 .innerbannercontactus {
   position: relative;
-  background-image: url('../images/Contactus/contactusbanner.png');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
+
+/* ===============================
+   BUSINESS VERTICALS – BANNERS
+   =============================== */
+
+/* Investment Banking */
+.innerbaninvest-banking {
+    background-image: url('../images/investbank/investbankbanner.webp');
+}
+
+/* Asset Management */
+.innerbanasset-management {
+    background-image: url('../images/investbank/assetmanagementbanner.webp');
+}
+
+/* Fintech & AI */
+.innerbanfintech-ai {
+    background-image: url('../images/investbank/fintechaibanner.webp');
+}
+
+/* Institutional Equities */
+.innerbaninstitutional-equities {
+    background-image: url('../images/investbank/institutionalequitiesbanner.webp');
+}
+
+/* Stock Broking */
+.innerbanstock-broking {
+    background-image: url('../images/investbank/stockbrokingbanner.webp');
+}
+
+
 
 .textcolor {
   color: #000000 !important;
